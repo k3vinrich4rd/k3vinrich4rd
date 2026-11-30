@@ -1768,11 +1768,11 @@
               },
               {
                 "nome": "JPQL e JOIN FETCH",
-                "status": "andamento"
+                "status": "praticado"
               },
               {
                 "nome": "Paginação e countQuery",
-                "status": "andamento"
+                "status": "praticado"
               },
               {
                 "nome": "H2 x MySQL",
@@ -1863,15 +1863,15 @@
               },
               {
                 "nome": "Pub-Sub e DLQ",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Arquiteturas de software",
-                "status": "andamento"
+                "status": "praticado"
               },
               {
                 "nome": "Síncrono e assíncrono",
-                "status": "andamento"
+                "status": "praticado"
               },
               {
                 "nome": "Cache e cache-aside",
@@ -1919,7 +1919,7 @@
               },
               {
                 "nome": "Perfis do Spring e homologação",
-                "status": "andamento"
+                "status": "praticado"
               },
               {
                 "nome": "Docker e Compose",
@@ -2008,7 +2008,7 @@
             "notas": [
               {
                 "nome": "Spring AI",
-                "status": "planejado"
+                "status": "praticado"
               }
             ]
           },
@@ -2021,11 +2021,11 @@
               },
               {
                 "nome": "Design Doc de arquitetura para IA",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Testes de aplicações com IA (evals)",
-                "status": "referencia"
+                "status": "praticado"
               }
             ]
           },
@@ -2052,7 +2052,7 @@
             "notas": [
               {
                 "nome": "Git Flow e commits semânticos",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Spec-Driven Development",
@@ -2060,7 +2060,7 @@
               },
               {
                 "nome": "ADR",
-                "status": "referencia"
+                "status": "praticado"
               }
             ]
           },
@@ -2069,7 +2069,7 @@
             "notas": [
               {
                 "nome": "Monólito modular",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Spring Modulith",
@@ -2077,7 +2077,7 @@
               },
               {
                 "nome": "Arquitetura hexagonal",
-                "status": "referencia"
+                "status": "praticado"
               }
             ]
           },
@@ -2086,7 +2086,7 @@
             "notas": [
               {
                 "nome": "Next.js",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "BFF (Backend for Frontend)",
@@ -2098,19 +2098,19 @@
               },
               {
                 "nome": "Token de visitante",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "CORS",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Swagger e OpenAPI",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Redocly",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "RFC 9457",
@@ -2135,11 +2135,11 @@
               },
               {
                 "nome": "PostgreSQL",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "SQL e MySQL",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Testcontainers",
@@ -2151,7 +2151,7 @@
               },
               {
                 "nome": "Vitest",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Playwright",
@@ -2164,15 +2164,15 @@
             "notas": [
               {
                 "nome": "Aiven",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Render",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Vercel",
-                "status": "referencia"
+                "status": "praticado"
               }
             ]
           },
@@ -2181,11 +2181,11 @@
             "notas": [
               {
                 "nome": "LGPD",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "BOLA e IDOR",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "OWASP",
@@ -2193,31 +2193,31 @@
               },
               {
                 "nome": "Idempotência e Idempotency-Key",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Webhook e HMAC",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Pix",
-                "status": "referencia"
+                "status": "andamento"
               },
               {
                 "nome": "CodeQL",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "gitleaks",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "CEP com cache e degradação",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Java moderno (8 a 25)",
-                "status": "referencia"
+                "status": "praticado"
               }
             ]
           }
