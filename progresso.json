@@ -1987,11 +1987,11 @@
             "notas": [
               {
                 "nome": "Tool Calling (Function Calling)",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "MCP",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Skills",
@@ -2147,7 +2147,7 @@
               },
               {
                 "nome": "JUnit e Mockito",
-                "status": "referencia"
+                "status": "praticado"
               },
               {
                 "nome": "Vitest",
