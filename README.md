@@ -101,7 +101,7 @@
 |---|---|
 | Quem é? | Dev **Java backend Junior** na **Zup Innovation**, prestando serviço para o **Itaú**, em transição para **Pleno** (**13/15** competências já praticadas) |
 | Em produção? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
-| Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar desde 25/11/2026**: fatias 1 a 14 e 8B, 588 testes no backend, 206 no front e 27 E2E, feita com Spec-Driven Development e IA · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
+| Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar desde 25/11/2026**: fatias 1 a 16 e 8B, 657 testes no backend, 286 no front e 56 E2E (CI de 27/11), feita com Spec-Driven Development, RAG e agentes de IA · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
 | O que está estudando? | inglês → mensageria |
 | Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com) |
@@ -2067,9 +2067,9 @@ mindmap
 
 | Trilha | Praticado no RKF Bank (portfólio) e na Barbearia | ✅ | 🔄 | 📅 | 📘 |
 |---|---|:-:|:-:|:-:|:-:|
-| **☕🌱 Java & Spring** | 🟩🟩🟩🟩⬜<br/>**53/62** | 53 | 7 | 0 | 2 |
-| **🤖 Inteligência Artificial** | 🟩🟩🟩⬜⬜<br/>**8/15** | 8 | 0 | 1 | 6 |
-| **Trilha 3 - Stack dos projetos** | 🟩⬜⬜⬜⬜<br/>**10/36** | 10 | 0 | 0 | 26 |
+| **☕🌱 Java & Spring** | 🟩🟩🟩🟩🟩<br/>**59/62** | 59 | 2 | 0 | 1 |
+| **🤖 Inteligência Artificial** | 🟩🟩🟩🟩⬜<br/>**11/15** | 11 | 0 | 0 | 4 |
+| **Trilha 3 - Stack dos projetos** | 🟩🟩🟩🟩🟩<br/>**33/36** | 33 | 1 | 0 | 2 |
 
 </details>
 
@@ -2081,10 +2081,10 @@ mindmap
 |---|---|---|
 | ① Java moderno (Java 21 / 25) | 🟩🟩🟩🟩🟩<br/>**13/13** | ✅ JVM, JDK e bytecode · ✅ POO e SOLID · ✅ Java moderno (8 a 25) · ✅ Coleções Streams e Optional · ✅ Objetos - equals, hashCode e imutabilidade · ✅ Exceções em Java · ✅ Generics · ✅ BigDecimal e dinheiro · ✅ Value Object · ✅ Máquina de estados · ✅ Concorrência e threads virtuais · ✅ Memória e Garbage Collector · ✅ Maven e build |
 | ② Spring Boot & arquitetura em camadas | 🟩🟩🟩🟩🟩<br/>**4/4** | ✅ Spring Framework - IoC DI e AOP · ✅ Spring Boot - auto-configuração e starters · ✅ Spring Boot e camadas · ✅ Anotações Java e Spring |
-| ③ Banco de dados & sincronização | 🟩🟩🟩🟩⬜<br/>**9/11** | ✅ SQL e MySQL · ✅ Spring Data JPA e relacionamentos · ✅ Carregamento EAGER e LAZY · ✅ N+1 consultas · 🔄 JPQL e JOIN FETCH · 🔄 Paginação e countQuery · ✅ H2 x MySQL · ✅ Flyway · ✅ Lock otimista e transações · ✅ Constraint de exclusão no PostgreSQL · ✅ MongoDB |
+| ③ Banco de dados & sincronização | 🟩🟩🟩🟩🟩<br/>**11/11** | ✅ SQL e MySQL · ✅ Spring Data JPA e relacionamentos · ✅ Carregamento EAGER e LAZY · ✅ N+1 consultas · ✅ JPQL e JOIN FETCH · ✅ Paginação e countQuery · ✅ H2 x MySQL · ✅ Flyway · ✅ Lock otimista e transações · ✅ Constraint de exclusão no PostgreSQL · ✅ MongoDB |
 | ④ Validação e tratamento de erros | 🟩🟩🟩🟩🟩<br/>**3/3** | ✅ Bean Validation · ✅ Tratamento de erros REST · ✅ Swagger e OpenAPI |
 | ⑤ Testes (manuais e automatizados) | 🟩🟩🟩🟩🟩<br/>**6/6** | ✅ TDD e estratégia de testes · ✅ JUnit e Mockito · ✅ Spring Boot Test · ✅ DataJpaTest · ✅ Testcontainers · ✅ Testes manuais de API - Postman e Insomnia |
-| ⑥ Segurança e infraestrutura | 🟩🟩🟩🟩⬜<br/>**18/25** | ✅ Spring Security e JWT · 🔄 OAuth2 e OIDC · ✅ LGPD · ✅ Mensageria e Outbox · 📘 Pub-Sub e DLQ · 🔄 Arquiteturas de software · 🔄 Síncrono e assíncrono · ✅ Cache e cache-aside · ✅ Fallback e degradação graciosa · ✅ Rate limiting · ✅ Jobs agendados e ShedLock · ✅ Webhook e HMAC · ✅ Web Push e VAPID · ✅ CSP com nonce · ✅ Anonimização e k-anonimato · ✅ Integração com APIs externas · ✅ Logs e observabilidade · ✅ Spring Boot Actuator · 🔄 Perfis do Spring e homologação · ✅ Docker e Compose · ✅ GitHub Actions · ✅ Git Flow e commits semânticos · ✅ Dependências e CVEs · 📘 Spring Cloud e microsserviços · 🔄 AWS |
+| ⑥ Segurança e infraestrutura | 🟩🟩🟩🟩⬜<br/>**22/25** | ✅ Spring Security e JWT · 🔄 OAuth2 e OIDC · ✅ LGPD · ✅ Mensageria e Outbox · ✅ Pub-Sub e DLQ · ✅ Arquiteturas de software · ✅ Síncrono e assíncrono · ✅ Cache e cache-aside · ✅ Fallback e degradação graciosa · ✅ Rate limiting · ✅ Jobs agendados e ShedLock · ✅ Webhook e HMAC · ✅ Web Push e VAPID · ✅ CSP com nonce · ✅ Anonimização e k-anonimato · ✅ Integração com APIs externas · ✅ Logs e observabilidade · ✅ Spring Boot Actuator · ✅ Perfis do Spring e homologação · ✅ Docker e Compose · ✅ GitHub Actions · ✅ Git Flow e commits semânticos · ✅ Dependências e CVEs · 📘 Spring Cloud e microsserviços · 🔄 AWS |
 
 </details>
 
@@ -2097,8 +2097,8 @@ mindmap
 | ① Fundamentos | 🟩🟩🟩⬜⬜<br/>**1/2** | 📘 LLM · ✅ Prompt e engenharia de contexto |
 | ② Conhecimento: RAG | 🟩🟩🟩⬜⬜<br/>**2/3** | ✅ Embeddings e banco vetorial · ✅ RAG · 📘 Fine-tuning |
 | ③ Ação: ferramentas e agentes | 🟩🟩🟩⬜⬜<br/>**2/4** | 📘 Tool Calling (Function Calling) · 📘 MCP · ✅ Skills · ✅ Agentes de IA |
-| ④ Backend Java | ⬜⬜⬜⬜⬜<br/>**0/1** | 📅 Spring AI |
-| ⑤ Engenharia de software com IA | 🟩🟩⬜⬜⬜<br/>**1/3** | ✅ Spec-Driven Development · 📘 Design Doc de arquitetura para IA · 📘 Testes de aplicações com IA (evals) |
+| ④ Backend Java | 🟩🟩🟩🟩🟩<br/>**1/1** | ✅ Spring AI |
+| ⑤ Engenharia de software com IA | 🟩🟩🟩🟩🟩<br/>**3/3** | ✅ Spec-Driven Development · ✅ Design Doc de arquitetura para IA · ✅ Testes de aplicações com IA (evals) |
 | ⑥ Ferramentas e automação ("vibe coding" com método) | 🟩🟩🟩🟩🟩<br/>**2/2** | ✅ Ferramentas de dev com IA · ✅ Agentes e IA aplicada |
 
 </details>
@@ -2109,12 +2109,12 @@ mindmap
 
 | Módulo | Praticado | Assuntos |
 |---|---|---|
-| ① Como o time trabalha | 🟩🟩⬜⬜⬜<br/>**1/3** | 📘 Git Flow e commits semânticos · ✅ Spec-Driven Development · 📘 ADR |
-| ② Forma do sistema | 🟩🟩⬜⬜⬜<br/>**1/3** | 📘 Monólito modular · ✅ Spring Modulith · 📘 Arquitetura hexagonal |
-| ③ Front, sessão e contrato | 🟩🟩🟩⬜⬜<br/>**5/10** | 📘 Next.js · ✅ BFF (Backend for Frontend) · ✅ Cookie HttpOnly · 📘 Token de visitante · 📘 CORS · 📘 Swagger e OpenAPI · 📘 Redocly · ✅ RFC 9457 · ✅ Web Push e VAPID · ✅ CSP com nonce |
-| ④ Dados e testes | 🟩🟩⬜⬜⬜<br/>**3/7** | ✅ Flyway · 📘 PostgreSQL · 📘 SQL e MySQL · ✅ Testcontainers · 📘 JUnit e Mockito · 📘 Vitest · ✅ Playwright |
-| ⑤ Nuvem (o trio) | ⬜⬜⬜⬜⬜<br/>**0/3** | 📘 Aiven · 📘 Render · 📘 Vercel |
-| ⑥ Risco e pagamento | ⬜⬜⬜⬜⬜<br/>**0/10** | 📘 LGPD · 📘 BOLA e IDOR · 📘 OWASP · 📘 Idempotência e Idempotency-Key · 📘 Webhook e HMAC · 📘 Pix · 📘 CodeQL · 📘 gitleaks · 📘 CEP com cache e degradação · 📘 Java moderno (8 a 25) |
+| ① Como o time trabalha | 🟩🟩🟩🟩🟩<br/>**3/3** | ✅ Git Flow e commits semânticos · ✅ Spec-Driven Development · ✅ ADR |
+| ② Forma do sistema | 🟩🟩🟩🟩🟩<br/>**3/3** | ✅ Monólito modular · ✅ Spring Modulith · ✅ Arquitetura hexagonal |
+| ③ Front, sessão e contrato | 🟩🟩🟩🟩🟩<br/>**10/10** | ✅ Next.js · ✅ BFF (Backend for Frontend) · ✅ Cookie HttpOnly · ✅ Token de visitante · ✅ CORS · ✅ Swagger e OpenAPI · ✅ Redocly · ✅ RFC 9457 · ✅ Web Push e VAPID · ✅ CSP com nonce |
+| ④ Dados e testes | 🟩🟩🟩🟩⬜<br/>**6/7** | ✅ Flyway · ✅ PostgreSQL · ✅ SQL e MySQL · ✅ Testcontainers · 📘 JUnit e Mockito · ✅ Vitest · ✅ Playwright |
+| ⑤ Nuvem (o trio) | 🟩🟩🟩🟩🟩<br/>**3/3** | ✅ Aiven · ✅ Render · ✅ Vercel |
+| ⑥ Risco e pagamento | 🟩🟩🟩🟩⬜<br/>**8/10** | ✅ LGPD · ✅ BOLA e IDOR · 📘 OWASP · ✅ Idempotência e Idempotency-Key · ✅ Webhook e HMAC · 🔄 Pix · ✅ CodeQL · ✅ gitleaks · ✅ CEP com cache e degradação · ✅ Java moderno (8 a 25) |
 
 </details>
 
@@ -2467,8 +2467,8 @@ public void sacar(BigDecimal valor) {
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| ✨ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`51c250b`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/51c250bf3ac430ffe72bf4081d93b7b1643557b4) feat(home): com sessão, o cartão 1 de "Como marcar" leva a "Meus agendam | há 3 dias |
-| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`bf23257`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/bf23257c7a7ab40de74c210a6057746aadb2dbc2) docs(prints): refaz os prints da home do F2 sobre a develop com o F4 e p | há 3 dias |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`5f1f2a8`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/5f1f2a886d2b23ed0febc45e0586235235cd9562) fix(home): textos dos marcos sem inferência (QA do #157) | há 28 min |
+| ✨ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`cbb1ea1`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/cbb1ea1d5efc0e20769739e88b2cbfb3383a7f31) feat(home): foto da moto sem data, fora da linha do tempo, e marcos fala | há 5 h |
 | 📝 | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`664c4f0`](https://github.com/k3vinrich4rd/cpf-utils/commit/664c4f02c74492d8e520af9514600e4e2f7bee4c) docs(readme): adiciona Por que existe e O que aprendi | há 21 dias |
 | 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`8510d19`](https://github.com/k3vinrich4rd/rkf_bank/commit/8510d19697631c6fda2f728aaa4803462ef4a1c5) docs(readme): bloco de revisão técnica em 2 minutos no topo | há 24 dias |
 | 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`4558293`](https://github.com/k3vinrich4rd/rkf_bank/commit/4558293c34c59e797d417b723ac8877ffa1aacd2) docs(deploy): checagem diária de integridade da produção | há 27 dias |
@@ -2476,7 +2476,7 @@ public void sacar(BigDecimal valor) {
 | 📝 | [`dscommerce`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) | [`0849493`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM/commit/0849493f006f8569a3c9a93e9578c3ba795d6921) docs: adiciona README com modelo de dominio, endpoints e exemplos reais | 15/10/2026 |
 | • | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`68de4a9`](https://github.com/k3vinrich4rd/cpf-utils/commit/68de4a91b903988d82c6cddc349121e0c9b9093d) Update README.md | 30/06/2025 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 30/11 às 10:15</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 30/11 às 15:25</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
