@@ -1787,7 +1787,7 @@ quadrantChart
 | Inglês técnico | 🔄 | em andamento |
 | Mensageria e microsserviços | ⏳ | Outbox do comprovante pronto na branch `refactor/monolito-modular` (em revisão); falta o broker |
 
-<sub>✅ praticado em projeto · 🔄 em andamento · ⏳ planejado · gerado do meu Obsidian em 2026-11-27</sub>
+<sub>✅ praticado em projeto · 🔄 em andamento · ⏳ planejado · gerado do meu Obsidian em 2026-11-30</sub>
 <!-- AUTO:regua:END -->
 
 </details>
@@ -2039,7 +2039,7 @@ mindmap
 | 🔄 Idempotência e Idempotency-Key | arquitetura | — |
 | 🔄 ORM e modelo de domínio | spring | — |
 
-<sub>🤖 Lido das notas de estudo do meu Obsidian em 2026-11-27.</sub>
+<sub>🤖 Lido das notas de estudo do meu Obsidian em 2026-11-30.</sub>
 <!-- AUTO:estudos:END -->
 
 </details>
@@ -2051,7 +2051,7 @@ mindmap
 
 <!-- AUTO:cerebro:START -->
 <div align="center">
-  <img src="assets/cerebro.svg" width="100%" alt="Painel do segundo cérebro: 23 dias com registro, 171 notas, 3 trilhas e 53 assuntos praticados; progresso de cada trilha e de cada módulo"/>
+  <img src="assets/cerebro.svg" width="100%" alt="Painel do segundo cérebro: 22 dias com registro, 171 notas, 3 trilhas e 53 assuntos praticados; progresso de cada trilha e de cada módulo"/>
 </div>
 
 <details>
@@ -2059,7 +2059,7 @@ mindmap
 <br/>
 
 <table align="center"><tr>
-<td align="center">🗓️<br/><b>23</b> dias com registro<br/><sub>nos últimos 30</sub></td>
+<td align="center">🗓️<br/><b>22</b> dias com registro<br/><sub>nos últimos 30</sub></td>
 <td align="center">📚<br/><b>171</b> notas de estudo<br/><sub>61 com exemplo com × sem</sub></td>
 <td align="center">🧭<br/><b>3</b> trilhas<br/><sub>18 módulos</sub></td>
 <td align="center">✅<br/><b>53</b> assuntos<br/><sub>praticados em projeto</sub></td>
@@ -2120,7 +2120,7 @@ mindmap
 
 📝 **Estudado por último:** `Spring` @Query e query methods · `Spring` Consultas nativas · `Spring` Entidade e consulta orientada a objeto · `Dados` GROUP BY, HAVING e agregações · `Dados` Índices · `Spring` JOIN e JOIN FETCH · `Dados` JOINs · INNER, LEFT e RIGHT · `Spring` Paginação com Pageable
 
-<sub>✅ praticado em projeto · 🔄 em andamento · 📅 planejado · 📘 estudado na teoria (nota completa, ainda sem projeto) · 🤖 gerado do meu Obsidian em 2026-11-27</sub>
+<sub>✅ praticado em projeto · 🔄 em andamento · 📅 planejado · 📘 estudado na teoria (nota completa, ainda sem projeto) · 🤖 gerado do meu Obsidian em 2026-11-30</sub>
 <!-- AUTO:cerebro:END -->
 
 <details>
@@ -2696,7 +2696,7 @@ gantt
 
 **🧹 Débitos técnicos:** 9/18 resolvidos
 
-<sub>🤖 Sincronizado com o checklist do meu Obsidian em 2026-11-27.</sub>
+<sub>🤖 Sincronizado com o checklist do meu Obsidian em 2026-11-30.</sub>
 <!-- AUTO:checklist:END -->
 
 </details>
