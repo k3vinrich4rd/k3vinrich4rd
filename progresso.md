@@ -27,11 +27,11 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 
 `██████░░░░` 63%
 
-- **63%** · [Java Spring Professional](https://devsuperior.club/courses/5/lessons?lessonId=248) · DevSuperior (atualizado em 2026-11-27)
+- **63%** · [Java Spring Professional](https://devsuperior.club/courses/5/lessons?lessonId=248) · DevSuperior (atualizado em 2026-11-30)
   - [x] Componentes e injeção de dependência (14/14)
   - [x] Modelo de domínio e ORM (15/15)
   - [x] API REST, camadas, CRUD, exceções, validações (23/23)
-  - [ ] JPA, consultas SQL e JPQL (37/38)
+  - [x] JPA, consultas SQL e JPQL (38/38)
   - [ ] Login e controle de acesso (0/34)
   - [ ] Homologação e implantação com CI/CD (opcional) (0/18)
 - **a atualizar** · Java Spring Expert · DevSuperior
@@ -48,7 +48,7 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 
 - **a atualizar** · [Formação Inteligência Artificial: Do Zero ao Avançado (2026)](https://www.udemy.com/course/inteligencia-artificial-para-iniciantes/) · Udemy
 
-<sub>Dados de 2026-11-27</sub>
+<sub>Dados de 2026-11-30</sub>
 
 ## 📓 Diário de hoje
 
