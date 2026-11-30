@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="516" viewBox="0 0 1200 516" role="img" aria-label="Segundo cérebro: 22 dias com registro (nos últimos 30), 171 notas de estudo (61 com exemplo com × sem), 3 trilhas (18 módulos), 53 assuntos (praticados em projeto). ☕🌱 Java &amp; Spring: 59 de 62 praticados; 🤖 Inteligência Artificial: 11 de 15 praticados; Trilha 3 - Stack dos projetos: 33 de 36 praticados">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="516" viewBox="0 0 1200 516" role="img" aria-label="Segundo cérebro: 22 dias com registro (nos últimos 30), 171 notas de estudo (61 com exemplo com × sem), 3 trilhas (18 módulos), 53 assuntos (praticados em projeto). ☕🌱 Java &amp; Spring: 59 de 62 praticados; 🤖 Inteligência Artificial: 13 de 15 praticados; Trilha 3 - Stack dos projetos: 34 de 36 praticados">
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->
   <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#003D74"/><stop offset="1" stop-color="#EC7000"/></linearGradient></defs>
   <style>
@@ -78,11 +78,11 @@
     <rect x="610" y="160" width="570" height="326" rx="14" fill="#161b22" stroke="#30363d"/>
     <circle cx="680" cy="226" r="42" fill="none" stroke="#21262d" stroke-width="10"/>
     <circle cx="680" cy="226" r="42" fill="none" stroke="#58a6ff" stroke-width="10" stroke-linecap="round"
-      stroke-dasharray="263.9" stroke-dashoffset="263.9" transform="rotate(-90 680 226)" class="anel" style="--alvo:70.4"/>
-    <text x="680" y="232" text-anchor="middle" style="font: 800 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">73%</text>
+      stroke-dasharray="263.9" stroke-dashoffset="263.9" transform="rotate(-90 680 226)" class="anel" style="--alvo:35.2"/>
+    <text x="680" y="232" text-anchor="middle" style="font: 800 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">87%</text>
     <text x="742" y="212" style="font: 800 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">🤖 Inteligência Artificial</text>
-    <text x="742" y="236" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">11 de 15 assuntos praticados no RKF Bank (portfólio) e na Barbearia Altas Horas</text>
-    <text x="742" y="260" style="font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">✅ 11   🔄 0   📅 0   📘 4</text>
+    <text x="742" y="236" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">13 de 15 assuntos praticados no RKF Bank (portfólio) e na Barbearia Altas Horas</text>
+    <text x="742" y="260" style="font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">✅ 13   🔄 0   📅 0   📘 2</text>
     <text x="634" y="306" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">① Fundamentos</text>
     <rect x="910" y="296" width="210" height="10" rx="5" fill="#21262d"/>
     <rect x="910" y="296" width="105" height="10" rx="5" fill="#d29922" class="barra" style="animation-delay:0.80s"/>
@@ -93,8 +93,8 @@
     <text x="1166" y="336" text-anchor="end" style="font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">2/3</text>
     <text x="634" y="366" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">③ Ação: ferramentas e agentes</text>
     <rect x="910" y="356" width="210" height="10" rx="5" fill="#21262d"/>
-    <rect x="910" y="356" width="105" height="10" rx="5" fill="#d29922" class="barra" style="animation-delay:1.04s"/>
-    <text x="1166" y="366" text-anchor="end" style="font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">2/4</text>
+    <rect x="910" y="356" width="210" height="10" rx="5" fill="#3fb950" class="barra" style="animation-delay:1.04s"/>
+    <text x="1166" y="366" text-anchor="end" style="font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">4/4</text>
     <text x="634" y="396" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">④ Backend Java</text>
     <rect x="910" y="386" width="210" height="10" rx="5" fill="#21262d"/>
     <rect x="910" y="386" width="210" height="10" rx="5" fill="#3fb950" class="barra" style="animation-delay:1.16s"/>
@@ -112,11 +112,11 @@
     <rect x="1200" y="160" width="570" height="326" rx="14" fill="#161b22" stroke="#30363d"/>
     <circle cx="1270" cy="226" r="42" fill="none" stroke="#21262d" stroke-width="10"/>
     <circle cx="1270" cy="226" r="42" fill="none" stroke="#58a6ff" stroke-width="10" stroke-linecap="round"
-      stroke-dasharray="263.9" stroke-dashoffset="263.9" transform="rotate(-90 1270 226)" class="anel" style="--alvo:22.0"/>
-    <text x="1270" y="232" text-anchor="middle" style="font: 800 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">92%</text>
+      stroke-dasharray="263.9" stroke-dashoffset="263.9" transform="rotate(-90 1270 226)" class="anel" style="--alvo:14.7"/>
+    <text x="1270" y="232" text-anchor="middle" style="font: 800 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">94%</text>
     <text x="1332" y="212" style="font: 800 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Trilha 3 - Stack dos projetos</text>
-    <text x="1332" y="236" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">33 de 36 assuntos praticados no RKF Bank (portfólio) e na Barbearia Altas Horas</text>
-    <text x="1332" y="260" style="font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">✅ 33   🔄 1   📅 0   📘 2</text>
+    <text x="1332" y="236" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">34 de 36 assuntos praticados no RKF Bank (portfólio) e na Barbearia Altas Horas</text>
+    <text x="1332" y="260" style="font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">✅ 34   🔄 1   📅 0   📘 1</text>
     <text x="1224" y="306" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">① Como o time trabalha</text>
     <rect x="1500" y="296" width="210" height="10" rx="5" fill="#21262d"/>
     <rect x="1500" y="296" width="210" height="10" rx="5" fill="#3fb950" class="barra" style="animation-delay:0.80s"/>
@@ -131,8 +131,8 @@
     <text x="1756" y="366" text-anchor="end" style="font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">10/10</text>
     <text x="1224" y="396" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">④ Dados e testes</text>
     <rect x="1500" y="386" width="210" height="10" rx="5" fill="#21262d"/>
-    <rect x="1500" y="386" width="180" height="10" rx="5" fill="#3fb950" class="barra" style="animation-delay:1.16s"/>
-    <text x="1756" y="396" text-anchor="end" style="font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">6/7</text>
+    <rect x="1500" y="386" width="210" height="10" rx="5" fill="#3fb950" class="barra" style="animation-delay:1.16s"/>
+    <text x="1756" y="396" text-anchor="end" style="font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">7/7</text>
     <text x="1224" y="426" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">⑤ Nuvem (o trio)</text>
     <rect x="1500" y="416" width="210" height="10" rx="5" fill="#21262d"/>
     <rect x="1500" y="416" width="210" height="10" rx="5" fill="#3fb950" class="barra" style="animation-delay:1.28s"/>

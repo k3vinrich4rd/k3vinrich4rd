@@ -2068,8 +2068,8 @@ mindmap
 | Trilha | Praticado no RKF Bank (portfólio) e na Barbearia | ✅ | 🔄 | 📅 | 📘 |
 |---|---|:-:|:-:|:-:|:-:|
 | **☕🌱 Java & Spring** | 🟩🟩🟩🟩🟩<br/>**59/62** | 59 | 2 | 0 | 1 |
-| **🤖 Inteligência Artificial** | 🟩🟩🟩🟩⬜<br/>**11/15** | 11 | 0 | 0 | 4 |
-| **Trilha 3 - Stack dos projetos** | 🟩🟩🟩🟩🟩<br/>**33/36** | 33 | 1 | 0 | 2 |
+| **🤖 Inteligência Artificial** | 🟩🟩🟩🟩⬜<br/>**13/15** | 13 | 0 | 0 | 2 |
+| **Trilha 3 - Stack dos projetos** | 🟩🟩🟩🟩🟩<br/>**34/36** | 34 | 1 | 0 | 1 |
 
 </details>
 
@@ -2096,7 +2096,7 @@ mindmap
 |---|---|---|
 | ① Fundamentos | 🟩🟩🟩⬜⬜<br/>**1/2** | 📘 LLM · ✅ Prompt e engenharia de contexto |
 | ② Conhecimento: RAG | 🟩🟩🟩⬜⬜<br/>**2/3** | ✅ Embeddings e banco vetorial · ✅ RAG · 📘 Fine-tuning |
-| ③ Ação: ferramentas e agentes | 🟩🟩🟩⬜⬜<br/>**2/4** | 📘 Tool Calling (Function Calling) · 📘 MCP · ✅ Skills · ✅ Agentes de IA |
+| ③ Ação: ferramentas e agentes | 🟩🟩🟩🟩🟩<br/>**4/4** | ✅ Tool Calling (Function Calling) · ✅ MCP · ✅ Skills · ✅ Agentes de IA |
 | ④ Backend Java | 🟩🟩🟩🟩🟩<br/>**1/1** | ✅ Spring AI |
 | ⑤ Engenharia de software com IA | 🟩🟩🟩🟩🟩<br/>**3/3** | ✅ Spec-Driven Development · ✅ Design Doc de arquitetura para IA · ✅ Testes de aplicações com IA (evals) |
 | ⑥ Ferramentas e automação ("vibe coding" com método) | 🟩🟩🟩🟩🟩<br/>**2/2** | ✅ Ferramentas de dev com IA · ✅ Agentes e IA aplicada |
@@ -2112,7 +2112,7 @@ mindmap
 | ① Como o time trabalha | 🟩🟩🟩🟩🟩<br/>**3/3** | ✅ Git Flow e commits semânticos · ✅ Spec-Driven Development · ✅ ADR |
 | ② Forma do sistema | 🟩🟩🟩🟩🟩<br/>**3/3** | ✅ Monólito modular · ✅ Spring Modulith · ✅ Arquitetura hexagonal |
 | ③ Front, sessão e contrato | 🟩🟩🟩🟩🟩<br/>**10/10** | ✅ Next.js · ✅ BFF (Backend for Frontend) · ✅ Cookie HttpOnly · ✅ Token de visitante · ✅ CORS · ✅ Swagger e OpenAPI · ✅ Redocly · ✅ RFC 9457 · ✅ Web Push e VAPID · ✅ CSP com nonce |
-| ④ Dados e testes | 🟩🟩🟩🟩⬜<br/>**6/7** | ✅ Flyway · ✅ PostgreSQL · ✅ SQL e MySQL · ✅ Testcontainers · 📘 JUnit e Mockito · ✅ Vitest · ✅ Playwright |
+| ④ Dados e testes | 🟩🟩🟩🟩🟩<br/>**7/7** | ✅ Flyway · ✅ PostgreSQL · ✅ SQL e MySQL · ✅ Testcontainers · ✅ JUnit e Mockito · ✅ Vitest · ✅ Playwright |
 | ⑤ Nuvem (o trio) | 🟩🟩🟩🟩🟩<br/>**3/3** | ✅ Aiven · ✅ Render · ✅ Vercel |
 | ⑥ Risco e pagamento | 🟩🟩🟩🟩⬜<br/>**8/10** | ✅ LGPD · ✅ BOLA e IDOR · 📘 OWASP · ✅ Idempotência e Idempotency-Key · ✅ Webhook e HMAC · 🔄 Pix · ✅ CodeQL · ✅ gitleaks · ✅ CEP com cache e degradação · ✅ Java moderno (8 a 25) |
 
@@ -2467,8 +2467,8 @@ public void sacar(BigDecimal valor) {
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`5f1f2a8`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/5f1f2a886d2b23ed0febc45e0586235235cd9562) fix(home): textos dos marcos sem inferência (QA do #157) | há 28 min |
-| ✨ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`cbb1ea1`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/cbb1ea1d5efc0e20769739e88b2cbfb3383a7f31) feat(home): foto da moto sem data, fora da linha do tempo, e marcos fala | há 5 h |
+| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`0fa4452`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/0fa445245a6a9a6fa5f072bc73cc860db8667515) docs(estudos): MCP, Tool Calling, JUnit e Mockito; corrige linhas 🔜 que | há 16 min |
+| ✨ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`bb8c527`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/bb8c52792961a06ab36269a37f20862f63d97f08) feat(rag): servidor MCP por stdio com ferramentas @Tool sobre o Buscador | há 16 min |
 | 📝 | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`664c4f0`](https://github.com/k3vinrich4rd/cpf-utils/commit/664c4f02c74492d8e520af9514600e4e2f7bee4c) docs(readme): adiciona Por que existe e O que aprendi | há 21 dias |
 | 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`8510d19`](https://github.com/k3vinrich4rd/rkf_bank/commit/8510d19697631c6fda2f728aaa4803462ef4a1c5) docs(readme): bloco de revisão técnica em 2 minutos no topo | há 24 dias |
 | 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`4558293`](https://github.com/k3vinrich4rd/rkf_bank/commit/4558293c34c59e797d417b723ac8877ffa1aacd2) docs(deploy): checagem diária de integridade da produção | há 27 dias |
@@ -2476,7 +2476,7 @@ public void sacar(BigDecimal valor) {
 | 📝 | [`dscommerce`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) | [`0849493`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM/commit/0849493f006f8569a3c9a93e9578c3ba795d6921) docs: adiciona README com modelo de dominio, endpoints e exemplos reais | 15/10/2026 |
 | • | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`68de4a9`](https://github.com/k3vinrich4rd/cpf-utils/commit/68de4a91b903988d82c6cddc349121e0c9b9093d) Update README.md | 30/06/2025 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 30/11 às 15:25</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 30/11 às 15:47</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
