@@ -67,20 +67,22 @@
 
 <!-- AUTO:indice:START -->
 <details>
-<summary><b>🗺️ Índice do perfil</b> · 17 seções (clique para abrir)</summary>
+<summary><b>📓 Sumário do caderno · 🗺️ Índice do perfil</b> · 17 seções (clique para abrir)</summary>
 <br/>
+
+> 📝 *Anotação de margem: cada seção abaixo é um capítulo deste caderno de estudos, com folha pautada e número de página.*
 
 | | |
 |---|---|
-| <a href="#-escolha-a-sua-trilha">01 · 🎮 Escolha a sua trilha</a> | <a href="#-ao-vivo">10 · 📡 Ao vivo</a> |
-| <a href="#-rkf-bank--em-produção">02 · 🏦 RKF Bank · projeto de portfólio — em produção</a> | <a href="#️-últimos-commits-e-metas">11 · ⏱️ Últimos commits e metas</a> |
-| <a href="#️-barbearia-altas-horas--beta-no-ar">03 · ✂️ Barbearia Altas Horas — beta no ar</a> | <a href="#-pdi--roadmap-2026">12 · 🎯 PDI — Roadmap 2026</a> |
-| <a href="#-atuação-profissional">04 · 💼 Atuação profissional</a> | <a href="#-cursos-em-andamento">13 · 📚 Cursos em andamento</a> |
-| <a href="#️-projetos-em-destaque">05 · 🗂️ Projetos em destaque</a> | <a href="#-formação-e-certificações">14 · 🎓 Formação e certificações</a> |
-| <a href="#-junior--pleno--onde-estou">06 · 📈 Junior → Pleno — onde estou</a> | <a href="#-github-stats">15 · 📊 GitHub Stats</a> |
-| <a href="#️-tecnologias">07 · 🛠️ Tecnologias</a> | <a href="#-pergunte-ao-kevin">16 · 💬 Pergunte ao Kevin</a> |
-| <a href="#-sobre-mim">08 · 🚀 Sobre mim</a> | <a href="#️-livro-de-visitas">17 · ✍️ Livro de visitas</a> |
-| <a href="#-trajetória">09 · 🧭 Trajetória</a> |  |
+| <a href="#-escolha-a-sua-trilha">Cap. 01 · 🎮 Escolha a sua trilha</a> | <a href="#-ao-vivo">Cap. 10 · 📡 Ao vivo</a> |
+| <a href="#-rkf-bank--em-produção">Cap. 02 · 🏦 RKF Bank · projeto de portfólio — em produção</a> | <a href="#️-últimos-commits-e-metas">Cap. 11 · ⏱️ Últimos commits e metas</a> |
+| <a href="#️-barbearia-altas-horas--beta-no-ar">Cap. 03 · ✂️ Barbearia Altas Horas — beta no ar</a> | <a href="#-pdi--roadmap-2026">Cap. 12 · 🎯 PDI — Roadmap 2026</a> |
+| <a href="#-atuação-profissional">Cap. 04 · 💼 Atuação profissional</a> | <a href="#-cursos-em-andamento">Cap. 13 · 📚 Cursos em andamento</a> |
+| <a href="#️-projetos-em-destaque">Cap. 05 · 🗂️ Projetos em destaque</a> | <a href="#-formação-e-certificações">Cap. 14 · 🎓 Formação e certificações</a> |
+| <a href="#-junior--pleno--onde-estou">Cap. 06 · 📈 Junior → Pleno — onde estou</a> | <a href="#-github-stats">Cap. 15 · 📊 GitHub Stats</a> |
+| <a href="#️-tecnologias">Cap. 07 · 🛠️ Tecnologias</a> | <a href="#-pergunte-ao-kevin">Cap. 16 · 💬 Pergunte ao Kevin</a> |
+| <a href="#-sobre-mim">Cap. 08 · 🚀 Sobre mim</a> | <a href="#️-livro-de-visitas">Cap. 17 · ✍️ Livro de visitas</a> |
+| <a href="#-trajetória">Cap. 09 · 🧭 Trajetória</a> |  |
 
 </details>
 <!-- AUTO:indice:END -->

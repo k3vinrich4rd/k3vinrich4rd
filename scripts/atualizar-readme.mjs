@@ -694,10 +694,13 @@ const VOLTAR = '<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></
   });
   const metade = Math.ceil(titulos.length / 2);
   const rotuloIndice = (t) => t.includes('RKF Bank') ? t.replace('RKF Bank', 'RKF Bank · projeto de portfólio') : t;
-  const item = (t, i) => (t ? `<a href="${ancora(t)}">${String(i + 1).padStart(2, '0')} · ${rotuloIndice(t)}</a>` : '');
+  const item = (t, i) => (t ? `<a href="${ancora(t)}">Cap. ${String(i + 1).padStart(2, '0')} · ${rotuloIndice(t)}</a>` : '');
   const indice = `<details>
-<summary><b>🗺️ Índice do perfil</b> · ${titulos.length} seções (clique para abrir)</summary>
+<summary><b>📓 Sumário do caderno · 🗺️ Índice do perfil</b> · ${titulos.length} seções (clique para abrir)</summary>
 <br/>
+
+> 📝 *Anotação de margem: cada seção abaixo é um capítulo deste caderno de estudos, com folha pautada e número de página.*
+
 
 | | |
 |---|---|

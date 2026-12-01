@@ -414,33 +414,37 @@ ${cards.join('\n')}
 `;
 }
 
-// ---------- 🖥️ cabeçalho de seção (estilo terminal de site) ----------
+// ---------- 📓 cabeçalho de capítulo (folha de caderno pautada) ----------
 
-/** Faixa de navegação da seção: o comando "cd" digitando, cursor piscando e a posição da seção na página. */
+const MANUSCRITO = "'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive";
+
+/** Faixa de capítulo: folha pautada (linhas azuis, margem vermelha), "Cap. N" manuscrito e a página do caderno. Tema claro/escuro dentro do SVG. */
 export function secao(indice, total, caminho, titulo) {
-  const comando = `cd ~/${caminho}`;
-  const largura = comando.length * 10.2;
-  const pontos = Array.from({ length: total }, (_, i) =>
-    `<circle cx="${1180 - (total - 1 - i) * 16}" cy="26" r="${i === indice ? 5 : 3.5}" fill="${i === indice ? LARANJA : i < indice ? AZUL : BORDA}"${i === indice ? ' class="atual"' : ''}/>`).join('');
-  return `${cabecalho(1200, 52, `Seção ${indice + 1} de ${total}: ${titulo}`)}
-  <defs>${gradientes}</defs>
+  const cap = String(indice + 1).padStart(2, '0');
+  const pag = `pág. ${cap}/${String(total).padStart(2, '0')}`;
+  return `${cabecalho(1200, 52, `Capítulo ${indice + 1} de ${total}: ${titulo}`)}
   <style>
-    .digita { clip-path: inset(0 100% 0 0); animation: digita 1.1s steps(${comando.length}) .25s forwards; }
-    @keyframes digita { to { clip-path: inset(0 0 0 0); } }
-    .cursor { animation: pisca 1s steps(1) infinite; }
-    @keyframes pisca { 50% { opacity: 0; } }
-    .linha { transform: scaleX(0); transform-origin: left; animation: cresce 1.4s cubic-bezier(.2,.8,.2,1) .2s forwards; }
-    @keyframes cresce { to { transform: scaleX(1); } }
-    .atual { animation: pulsa 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes pulsa { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.35); } }
+    .papel { fill: #fffdf5; stroke: #d9d2bd; }
+    .pauta { stroke: #a9c7ea; stroke-width: 1; }
+    .margem { stroke: #e0605a; stroke-width: 1.6; }
+    .tinta { fill: #1f3a5f; }
+    .leve { fill: #7a7566; }
+    .furo { fill: #e9e4d2; stroke: #cfc8b0; }
+    @media (prefers-color-scheme: dark) {
+      .papel { fill: #1b2230; stroke: #2d3748; }
+      .pauta { stroke: #2f4a6e; }
+      .margem { stroke: #c25550; }
+      .tinta { fill: #dbe7fb; }
+      .leve { fill: #8b97ab; }
+      .furo { fill: #0d1117; stroke: #2d3748; }
+    }
   </style>
-  <rect y="49" width="1200" height="2" rx="1" fill="url(#marca)" class="linha"/>
-  <text x="4" y="32" style="font: 600 15px ${MONO}" fill="${VERDE}">kevin@portfolio</text>
-  <text x="152" y="32" style="font: 600 15px ${MONO}" fill="${APAGADO}">:~$</text>
-  <text x="192" y="32" class="digita" style="font: 600 15px ${MONO}" fill="${TEXTO}">${xml(comando)}</text>
-  <rect x="${Math.round(196 + largura)}" y="18" width="9" height="17" fill="${LARANJA}" class="cursor"/>
-  <text x="${1180 - total * 16 - 8}" y="31" text-anchor="end" style="font: 600 12px ${MONO}" fill="${APAGADO}">${String(indice + 1).padStart(2, '0')}/${String(total).padStart(2, '0')}</text>
-  ${pontos}
+  <rect x=".5" y=".5" width="1199" height="51" rx="6" class="papel"/>
+  <path class="pauta" d="M0 17H1200M0 33H1200M0 49H1200" fill="none"/>
+  <line class="margem" x1="64" y1="0" x2="64" y2="52"/>
+  <circle cx="30" cy="26" r="7" class="furo"/>
+  <text x="84" y="32" class="tinta" style="font: 700 21px ${MANUSCRITO}">Cap. ${cap} · ${xml(titulo)}</text>
+  <text x="1180" y="32" text-anchor="end" class="leve" style="font: 400 15px ${MANUSCRITO}">${pag}</text>
 </svg>
 `;
 }
