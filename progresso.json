@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "regua": {
     "praticadas": 13,
     "total": 15,
@@ -1657,7 +1657,7 @@
     }
   ],
   "biblioteca": {
-    "notas": 171,
+    "notas": 175,
     "comSem": 61,
     "sessoes": [
       "IA, Spring e LGPD",
