@@ -44,7 +44,7 @@
   <a href="https://github.com/k3vinrich4rd/rkf_bank#-arquitetura">🧱 arquitetura</a> ·
   <a href="https://github.com/k3vinrich4rd/rkf_bank#-qualidade-e-testes">🧪 testes</a> ·
   <a href="diario/">📓 diário de estudos</a><br/>
-  ✂️ <b>Beta 100% no ar (release de 30/11/2026):</b> <a href="https://barbearia-altas-horas.vercel.app">Barbearia Altas Horas</a>: a agenda online da barbearia do meu pai · Java 25 + Spring Boot 4.2 · Spring Modulith · PostgreSQL 18 · Next.js · pagamento 100% antecipado (Pix simulado no beta) · <code>EXCLUDE USING gist</code> contra horário duplicado · 673 testes no backend, 302 no front e 76 E2E · Spec-Driven Development · <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas">📂 código</a> · <b>próximo (planejado):</b> levar para produção e disponibilizar na Play Store
+  ✂️ <b>Beta 100% no ar (release de 30/11/2026):</b> <a href="https://barbearia-altas-horas.vercel.app">Barbearia Altas Horas</a>: a agenda online da barbearia do meu pai · Java 25 + Spring Boot 4.2 · Spring Modulith · PostgreSQL 18 · Next.js · pagamento 100% antecipado (Pix simulado no beta) · <code>EXCLUDE USING gist</code> contra horário duplicado · 673 testes no backend, 319 no front e 77 E2E · Spec-Driven Development · <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas">📂 código</a> · <b>próximo (planejado):</b> levar para produção e disponibilizar na Play Store
 </p>
 
 <!-- Botões gerados por scripts/svgs.mjs. Cada um leva a uma seção. -->
@@ -104,7 +104,7 @@
 |---|---|
 | Quem é? | Dev **Java backend Junior** na **Zup Innovation**, prestando serviço para o **Itaú**, em transição para **Pleno** (**13/15** competências já praticadas) |
 | Em produção? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
-| Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #161 de 30/11/2026)**: fatias 1 a 16 na main e as 17 e 18 já na develop, 8 módulos no Spring Modulith, 673 testes no backend (CI da develop, 01/12), 302 no front e 76 E2E (CI de 30/11, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
+| Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
 | O que está estudando? | inglês → mensageria |
 | Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com) |
@@ -775,7 +775,7 @@ Cada entrega começa por uma **especificação** (Spec-Driven Development), cada
 
 </details>
 
-**O que já roda** (beta 100% no ar desde 25/11/2026, release #161 de 30/11/2026 com as fatias 1 a 16; as fatias 17 e 18 (WhatsApp com horários livres, hora cheia e limite de datas) já estão na `develop`, a caminho da `main`: [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [como testar](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/guia-testes.md) — no beta o pagamento (Pix) é simulado). **Próximo passo (planejado, ainda não feito):** levar a agenda de beta para produção e disponibilizar na Play Store.
+**O que já roda** (beta 100% no ar desde 25/11/2026, release #166 de 01/12/2026 com as fatias 1 a 18, incluindo o WhatsApp com horários livres, a hora cheia e o limite de datas: [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [como testar](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/guia-testes.md) — no beta o pagamento (Pix) é simulado). **Próximo passo (planejado, ainda não feito):** levar a agenda de beta para produção e disponibilizar na Play Store.
 
 <details>
 <summary><b>🧭 O problema e os 3 jeitos de marcar</b></summary>
@@ -833,7 +833,7 @@ Cookie `HttpOnly` via BFF, refresh rotativo (token copiado derruba a sessão), l
 <summary><b>✅ Testes e CI (30/11/2026)</b></summary>
 <br/>
 
-**673** testes no backend (PostgreSQL 18 real com Testcontainers; CI da `develop` de 01/12/2026), **302** no front (Vitest) e **76** E2E (Playwright com axe), **0 falhas**. Pelo **SDD**, cada critério de aceite da spec vira um teste, e o script `conferir-spec` quebra o build no CI se faltar algum. Mockito entra onde faz sentido isolar um colaborador.
+**673** testes no backend (PostgreSQL 18 real com Testcontainers; CI da `develop` de 01/12/2026), **319** no front (Vitest) e **77** E2E (Playwright com axe), **0 falhas**. Pelo **SDD**, cada critério de aceite da spec vira um teste, e o script `conferir-spec` quebra o build no CI se faltar algum. Mockito entra onde faz sentido isolar um colaborador.
 
 </details>
 
@@ -862,7 +862,7 @@ Planejado, ainda não feito: **produção na web com pagamento real** e, depois,
 | 🔒 **Horário duplicado barrado no banco** | `EXCLUDE USING gist` com `tstzrange`; 12 conexões disputando o mesmo horário e só uma vence |
 | 🔑 **Contas e sessão** | cadastro, login, refresh rotativo (token copiado derruba a sessão), troca de senha e admin que nasce sem senha no repositório |
 | 🧪 **673 testes no backend, 0 falhas** | com PostgreSQL 18 de verdade (Testcontainers), cobertura de instruções de 95% (JaCoCo); CI da `develop` de 01/12/2026 e guia de testes em [guia de testes](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/guia-testes.md) |
-| 🖥️ **302 testes no front (Vitest) e 76 E2E (Playwright)** | Vitest nas telas e Playwright contra a API real, com checagem de acessibilidade (axe) |
+| 🖥️ **319 testes no front (Vitest) e 77 E2E (Playwright)** | Vitest nas telas e Playwright contra a API real, com checagem de acessibilidade (axe) |
 | 📐 **Um teste por critério da spec** | cada critério de aceite da spec vira um teste; um script no CI quebra o build se faltar algum |
 | 🔎 **RAG da documentação** | Spring AI + pgvector com embeddings locais; busca híbrida acerta 15 de 17 perguntas (só vetor: 10) |
 | 💳 **Reserva e pagamento** | reserva com prazo de 3 min; no beta o pagamento é simulado (Pix) |
@@ -922,7 +922,7 @@ Um deploy só e 8 módulos do Spring Modulith, com fronteiras verificadas por te
 - [x] Fatia 8 e 8B · deploy: site na Vercel, API no Render e banco na Aiven, só com CI verde (beta 100% no ar desde 25/11/2026)
 - [x] Fatias 10 a 14 · convite de barbeiro, alcance por nível, site mais fluido, notificação Web Push e experiência premium
 - [x] Fatias 15 e 16 · MCP + Tool Calling sobre a documentação e fluxo de marcação sem repetição de passos (release #161, 30/11/2026)
-- [x] Fatias 17 e 18 · home sem numeração, WhatsApp com horários livres e mensagem pronta, horários em hora cheia, limite de datas e aviso "Confira a data" (já na `develop`)
+- [x] Fatias 17 e 18 · home sem numeração, WhatsApp com horários livres e mensagem pronta, horários em hora cheia, limite de datas e aviso "Confira a data" (no ar desde 01/12/2026, release #166)
 - [ ] Fatia 9 · assistente de dúvidas (planejada, pós-beta)
 - [ ] Produção e publicação na Play Store (planejado — ainda não feito)
 
@@ -985,11 +985,11 @@ Atuo como **Desenvolvedor de Software Junior** contratado pela **[Zup Innovation
 | | 🏦 [RKF Bank](https://github.com/k3vinrich4rd/rkf_bank) | ✂️ [Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas) |
 |---|---|---|
 | **O que é** | banco digital full stack, time de três (Osasco, SP) | a agenda online da barbearia do meu pai, Eduardo Cândido (Osasco, desde 1997) |
-| **Status** | ✅ em produção ([abrir o banco](https://rkfbank.vercel.app)) | ✅ beta 100% no ar desde 25/11/2026 · fatias 1 a 16 na `main` (17 e 18 na `develop`) · release #161 de 30/11/2026 · [abrir a agenda](https://barbearia-altas-horas.vercel.app) (Pix simulado no beta) |
+| **Status** | ✅ em produção ([abrir o banco](https://rkfbank.vercel.app)) | ✅ beta 100% no ar desde 25/11/2026 · fatias 1 a 18 na `main` · release #166 de 01/12/2026 · [abrir a agenda](https://barbearia-altas-horas.vercel.app) (Pix simulado no beta) |
 | **Meu papel** | todo o backend | especificação, backend e deploy; frontend gerado com IA e revisado por mim |
 | **Domínio** | clientes, contas, depósito, saque, transferência, extrato | agenda, serviços, contas e sessão, pagamento 100% antecipado (Pix simulado no beta), painel do barbeiro, Web Push |
 | **O que mostra** | transação atômica, lock otimista, ViaCEP com falha tratada, logs com `X-Request-Id` | horário duplicado barrado no banco (`EXCLUDE` com `tstzrange`), webhook idempotente, erros RFC 9457, LGPD, monólito modular com Spring Modulith |
-| **Qualidade** | 360 testes, JaCoCo, CI com CodeQL e Dependabot | 673 testes no backend com PostgreSQL real (0 falhas, cobertura 95%); 302 no front e 76 E2E |
+| **Qualidade** | 360 testes, JaCoCo, CI com CodeQL e Dependabot | 673 testes no backend com PostgreSQL real (0 falhas, cobertura 95%); 319 no front e 77 E2E |
 | **Stack** | Java 25 · Spring Boot 4 · MySQL · Docker · Next.js | Java 25 · Spring Boot 4.2 · Spring Modulith · PostgreSQL 18 · Testcontainers · Next.js (BFF) · Render, Aiven e Vercel |
 | **README** | [roteiro do projeto](https://github.com/k3vinrich4rd/rkf_bank#readme) | [a história e o projeto](https://github.com/k3vinrich4rd/barbearia-altas-horas#readme) |
 | **Ver primeiro** | [`ContaService`](https://github.com/k3vinrich4rd/rkf_bank) · [roteiro no README](#-rkf-bank--em-produção) | [ADRs](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/docs/adr) · [specs SDD](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/docs/sdd) · [seção no perfil](#️-barbearia-altas-horas--beta-no-ar) |
@@ -1011,7 +1011,7 @@ Atuo como **Desenvolvedor de Software Junior** contratado pela **[Zup Innovation
 
 | | Projeto | Por que vale a pena olhar | Stack |
 |:-:|---|---|---|
-| ✂️ | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** | a agenda online do meu pai, barbeiro desde 1997: pagamento 100% antecipado (Pix simulado no beta), horário duplicado barrado no banco, 673 testes no backend, 302 no front e 76 E2E, feita com Spec-Driven Development, RAG, skills e agentes de IA · [abrir a agenda](https://barbearia-altas-horas.vercel.app) | Java 25 · Spring Boot 4.2 · PostgreSQL 18 · Next.js · Vercel + Render + Aiven (no ar, beta 100%) |
+| ✂️ | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** | a agenda online do meu pai, barbeiro desde 1997: pagamento 100% antecipado (Pix simulado no beta), horário duplicado barrado no banco, 673 testes no backend, 319 no front e 77 E2E, feita com Spec-Driven Development, RAG, skills e agentes de IA · [abrir a agenda](https://barbearia-altas-horas.vercel.app) | Java 25 · Spring Boot 4.2 · PostgreSQL 18 · Next.js · Vercel + Render + Aiven (no ar, beta 100%) |
 
 ### 🧩 Outros projetos que valem o clique
 
