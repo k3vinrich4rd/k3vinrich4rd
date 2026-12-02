@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- O banner é gerado por scripts/atualizar-readme.mjs com os números do progresso.json (régua, testes, MVP). -->
-<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/banner.svg" width="100%" alt="Kevin Richard, desenvolvedor Java backend na Zup Innovation"/></a>
+<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/banner.svg" width="100%" alt="Kevin Richard, desenvolvedor Java backend, 4+ anos na Zup Innovation, aberto a oportunidades"/></a>
 
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/Gmail-kevinrichardve-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/company/zupinnovation/posts/?feedView=all" target="_blank"><img src="https://img.shields.io/badge/Contratado-Zup%20Innovation-003D74?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-Java-003D74?style=for-the-badge"/></a>
 <a href="https://www.itau.com.br/" target="_blank"><img src="https://img.shields.io/badge/Servi%C3%A7o-Ita%C3%BA%20Unibanco-EC7000?style=for-the-badge"/></a>
 <a href="https://www.linkedin.com/school/anhanguera-educacional-sa/" target="_blank"><img src="https://img.shields.io/badge/Forma%C3%A7%C3%A3o-Anhanguera-6A1B9A?style=for-the-badge"/></a>
 
@@ -35,7 +35,7 @@
 
 <!-- Vitrine · GitHub: resumo de 30 segundos (bloco manual, fora dos marcadores AUTO) -->
 <p align="center">
-  <b>Dev Java backend</b> · Spring Boot · Spring Data JPA/Hibernate · Spring Security · +4 anos na Zup Innovation (grupo Itaú)<br/>
+  <b>Dev Java backend</b> · Spring Boot · Spring Data JPA/Hibernate · Spring Security · +4 anos na Zup Innovation (2022–2026, serviço para o Itaú) · aberto a oportunidades<br/>
   🏦 <b>Em produção:</b> <a href="https://rkfbank.vercel.app">RKF Bank</a> · projeto de portfólio: Java 25 + Spring Boot 4.1 · JWT · <code>Idempotency-Key</code> · lock otimista (<code>@Version</code>) · Flyway · CI com CodeQL<br/>
   <a href="https://github.com/k3vinrich4rd/rkf_bank"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.rkf.testes&label=testes%20no%20RKF%20Bank&color=22C55E&style=flat-square&logo=junit5&logoColor=white" alt="Testes no RKF Bank"/></a>
   <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml/badge.svg?branch=develop" alt="CI do RKF Bank"/></a><br/>
@@ -102,7 +102,7 @@
 <!-- AUTO:recrutador:START -->
 | Pergunta | Resposta rápida |
 |---|---|
-| Quem é? | Dev **Java backend Junior** na **Zup Innovation**, prestando serviço para o **Itaú**, em transição para **Pleno** (**13/15** competências já praticadas) |
+| Quem é? | Dev **Java backend**, **4+ anos na Zup Innovation** (serviço para o **Itaú**, 2022–2026), em transição para **Pleno** e **aberto a novas oportunidades** (**13/15** competências já praticadas) |
 | Em produção? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
 | Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
@@ -944,7 +944,7 @@ Um deploy só e 8 módulos do Spring Modulith, com fronteiras verificadas por te
 
 ## 💼 Atuação profissional
 
-Atuo como **Desenvolvedor de Software Junior** contratado pela **[Zup Innovation](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)**, empresa do grupo **Itaú**, prestando serviço diretamente para o maior banco privado do Brasil.
+Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** (mai/2023 a dez/2026), empresa do grupo **Itaú**, prestando serviço diretamente para o maior banco privado do Brasil. Antes, de jun/2022 a dez/2023, fui Developer Assistant Backend no Programa Catalisa. Hoje estou **aberto a oportunidades** como Desenvolvedor Java (Junior/Pleno).
 
 <div align="center">
   <img src="assets/atuacao.svg" width="100%" alt="Atuação profissional em cards: técnico, colaboração, entregas, evolução e inglês"/>
@@ -1697,7 +1697,7 @@ endsolid repositorios_por_ano
 </p>
 <p align="center"><sub>Evolução profissional com método: registro meus estudos em público no <a href="diario/">diario/</a> (desde 30/10/2026) e, quando cabe, viram código testado no <a href="https://github.com/k3vinrich4rd/rkf_bank">RKF Bank</a>. As porcentagens dos cursos vêm do <code>cursos.json</code>.</sub></p>
 
-> Trabalho como **Java backend na Zup**, prestando serviço para o **Itaú**, e **estudo com constância** com um objetivo claro: **chegar a Pleno**. O que separa um Junior de um Pleno não é só saber mais tecnologia: é **entregar com autonomia, qualidade e visão do todo**. Abaixo, o que estou fazendo **agora**, na ordem, e a minha régua com evidências.
+> Por mais de 4 anos atuei como **Java backend na Zup**, prestando serviço para o **Itaú**, e sigo **estudando com constância** com um objetivo claro: **chegar a Pleno**. O que separa um Junior de um Pleno não é só saber mais tecnologia: é **entregar com autonomia, qualidade e visão do todo**. Abaixo, o que estou fazendo **agora**, na ordem, e a minha régua com evidências.
 
 ### 🎯 Agora, em ordem
 
@@ -2131,7 +2131,7 @@ mindmap
 <a name="-segundo-cérebro-estudo-contínuo-prática-no-rkf-bank"></a>
 ### 🧠 Segundo cérebro: estudo contínuo, prática no RKF Bank e na Barbearia Altas Horas
 
-> De dia, entrego como **Java backend na Zup**, prestando serviço para o **Itaú**. Fora do expediente, sigo **duas trilhas de estudo** e transformo cada assunto em uma nota no meu Obsidian, com diagrama, exemplo **com × sem** usando o **RKF Bank** (projeto de portfólio) e a **Barbearia Altas Horas**, e como testar. Depois levo o que aprendi para o projeto. Este painel se atualiza sozinho a cada commit.
+> Por mais de 4 anos atuei como **Java backend na Zup**, prestando serviço para o **Itaú**. Hoje sigo **duas trilhas de estudo** e transformo cada assunto em uma nota no meu Obsidian, com diagrama, exemplo **com × sem** usando o **RKF Bank** (projeto de portfólio) e a **Barbearia Altas Horas**, e como testar. Depois levo o que aprendi para o projeto. Este painel se atualiza sozinho a cada commit.
 
 <!-- AUTO:cerebro:START -->
 <div align="center">
@@ -2331,9 +2331,10 @@ public class Kevin extends Developer implements AprendizContinuo {
 
     String nome     = "Kevin Richard";
     String cidade   = "Osasco, SP";
-    String empresa  = "Zup Innovation (grupo Itaú)";
+    String empresa  = "Zup Innovation (grupo Itaú), 2022–2026";
     String nivel    = "Junior -> Pleno (em progresso)";
     String entrada  = "Programa Catalisa - Zup Innovation";
+    String agora    = "aberto a novas oportunidades";
 
     List<String> foco       = List.of("Java", "Spring Boot", "APIs REST", "JPA/Hibernate", "Testes", "MongoDB");
     List<String> aprendendo = List.of("AWS", "AI Agents", "Spec-Driven Development", "Skill em IA");
@@ -2369,7 +2370,7 @@ public class Kevin extends Developer implements AprendizContinuo {
 
 Tenho 24 anos, sou homem negro, pessoa com deficiência física e moro em Osasco, SP.
 
-Entrei na tecnologia pelo **[Programa Catalisa](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** da **Zup Innovation**. Hoje sou **Desenvolvedor de Software Junior na Zup**, empresa do grupo **[Itaú](https://www.itau.com.br/)**, e presto serviço para o maior banco privado do Brasil. Estudo todos os dias para chegar ao nível **Pleno**.
+Entrei na tecnologia pelo **[Programa Catalisa](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** da **Zup Innovation**. Por mais de 4 anos fui **Desenvolvedor de Software Junior na Zup** (2022–2026), empresa do grupo **[Itaú](https://www.itau.com.br/)**, e prestei serviço para o maior banco privado do Brasil. Hoje estou **aberto a oportunidades** como Desenvolvedor Java e estudo todos os dias para chegar ao nível **Pleno**.
 
 > *Conhecimento não tem teto. Código não tem limite. Só tem próximo nível.*
 
@@ -3325,7 +3326,7 @@ Não: registros financeiros têm guarda obrigatória por outras leis. O certo é
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/chamada.svg" width="100%" alt="Vamos conversar? Desenvolvedor Java backend na Zup Innovation. Falar no LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/chamada.svg" width="100%" alt="Vamos conversar? Desenvolvedor Java backend, 4+ anos na Zup Innovation, aberto a oportunidades. Falar no LinkedIn"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC7000,50:003D74,100:1a1a1a&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="footer"/>
 

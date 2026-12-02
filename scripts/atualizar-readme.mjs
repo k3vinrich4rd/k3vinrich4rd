@@ -47,7 +47,7 @@ function blocoAgora() {
 function blocoRecrutador() {
   return `| Pergunta | Resposta rápida |
 |---|---|
-| Quem é? | Dev **Java backend Junior** na **Zup Innovation**, prestando serviço para o **Itaú**, em transição para **Pleno** (**${regua.praticadas}/${regua.total}** competências já praticadas) |
+| Quem é? | Dev **Java backend**, **4+ anos na Zup Innovation** (serviço para o **Itaú**, 2022–2026), em transição para **Pleno** e **aberto a novas oportunidades** (**${regua.praticadas}/${regua.total}** competências já praticadas) |
 | Em produção? | **[RKF Bank](https://github.com/${USUARIO}/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **${rkf.testes} testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
 | Construindo agora? | **[Barbearia Altas Horas](https://github.com/${USUARIO}/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
@@ -261,7 +261,7 @@ function svgBanner() {
   }).join('\n    ');
   const linhas = [
     ['nível', 'Junior → Pleno', ''],
-    ['empresa', 'Zup Innovation · Itaú', ''],
+    ['empresa', 'Zup Innovation · 2022–2026', ''],
     ['stack', 'Java 25 · Spring Boot 4', ''],
     ['projeto', 'RKF Bank · projeto de portfólio', ''],
     ['testes', `${rkf.testes} ✔ BUILD SUCCESS`, 'ok'],
@@ -316,7 +316,7 @@ function svgBanner() {
     <text x="40" y="150" font-size="64" font-weight="800" fill="#ffffff" class="entra" style="animation-delay:.3s">Kevin Richard</text>
     <text x="42" y="196" font-size="28" font-weight="700" fill="url(#marca)" class="entra" style="animation-delay:.5s">Java Backend Developer</text>
     <text x="42" y="230" font-size="17" fill="#c9d1d9" class="entra" style="animation-delay:.7s">Spring Boot · JPA/Hibernate · Testes · CI/CD · Cloud</text>
-    <text x="42" y="258" font-size="15" fill="#8b949e" class="entra" style="animation-delay:.9s">Zup Innovation · serviço para o Itaú Unibanco · Osasco, SP</text>
+    <text x="42" y="258" font-size="15" fill="#8b949e" class="entra" style="animation-delay:.9s">4+ anos na Zup (Itaú, 2022–2026) · aberto a oportunidades · Osasco, SP</text>
 
     <g class="entra" style="animation-delay:1.1s">
       <rect x="40" y="296" width="170" height="58" rx="10" fill="#0d1117" stroke="#30363d"/>
