@@ -44,6 +44,36 @@ function blocoAgora() {
   return `**🔥 Esta semana**\n\n${linhas.join('\n')}`;
 }
 
+/** "Para recrutadores (30 segundos)": logo abaixo do banner. Currículo em assets/curriculo/ (sem nada confidencial). */
+function blocoParaRecrutadores() {
+  const R = `https://github.com/${USUARIO}`;
+  const btn = (rotulo, cor, logo, url) =>
+    `<a href="${url}"><img src="https://img.shields.io/badge/${rotulo}-${cor}?style=for-the-badge&logo=${logo}&logoColor=white" alt="${decodeURIComponent(rotulo.replace(/--/g, '-'))}"/></a>`;
+  return `<p align="center"><sub><b>Desenvolvedor Java Backend Júnior/Pleno</b> · Spring Boot · APIs REST · Microsserviços (em estudo) · PcD · Osasco/SP</sub></p>
+
+<table>
+  <tr><td>
+
+### 🎯 Para recrutadores (30 segundos)
+
+- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que presta serviço para o **Itaú**.
+- ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java, **remoto ou Grande SP**.
+- 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
+- 🧪 **Provas, não promessas:**
+  - **[RKF Bank](${R}/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (\`Idempotency-Key\`), lock otimista (\`@Version\`) e **350+ testes** automatizados.
+  - **[Barbearia Altas Horas](${R}/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint \`EXCLUDE\` no PostgreSQL contra horário duplicado e **650+ testes**.
+  - **4+ anos em produção** num squad do Itaú, com code review, CI/CD e testes no dia a dia.
+
+</td></tr>
+</table>
+
+<p align="center">
+  ${btn('LinkedIn-Kevin%20Richard', '0A66C2', 'linkedin', 'https://www.linkedin.com/in/kevinrichard-java/')}
+  ${btn('E--mail-falar%20comigo', 'D14836', 'gmail', 'mailto:kevinrichardve@gmail.com')}
+  ${btn('Curr%C3%ADculo-PDF', '003D74', 'adobeacrobatreader', 'assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf')}
+</p>`;
+}
+
 function blocoRecrutador() {
   return `| Pergunta | Resposta rápida |
 |---|---|
@@ -614,6 +644,7 @@ const arquivoReadme = path.join(RAIZ, 'README.md');
 let readme = ler(arquivoReadme);
 readme = substituirBloco(readme, 'status', blocoStatus());
 readme = substituirBloco(readme, 'recrutador', blocoRecrutador());
+readme = substituirBloco(readme, 'paraRecrutadores', blocoParaRecrutadores());
 readme = substituirBloco(readme, 'regua', blocoRegua());
 readme = substituirBloco(readme, 'checklist', blocoChecklist());
 readme = substituirBloco(readme, 'diario', blocoDiario());

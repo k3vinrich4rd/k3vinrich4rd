@@ -3,6 +3,32 @@
 <!-- O banner é gerado por scripts/atualizar-readme.mjs com os números do progresso.json (régua, testes, MVP). -->
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/banner.svg" width="100%" alt="Kevin Richard, desenvolvedor Java backend, 4+ anos na Zup Innovation, aberto a oportunidades"/></a>
 
+<!-- AUTO:paraRecrutadores:START -->
+<p align="center"><sub><b>Desenvolvedor Java Backend Júnior/Pleno</b> · Spring Boot · APIs REST · Microsserviços (em estudo) · PcD · Osasco/SP</sub></p>
+
+<table>
+  <tr><td>
+
+### 🎯 Para recrutadores (30 segundos)
+
+- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que presta serviço para o **Itaú**.
+- ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java, **remoto ou Grande SP**.
+- 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
+- 🧪 **Provas, não promessas:**
+  - **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (`Idempotency-Key`), lock otimista (`@Version`) e **350+ testes** automatizados.
+  - **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint `EXCLUDE` no PostgreSQL contra horário duplicado e **650+ testes**.
+  - **4+ anos em produção** num squad do Itaú, com code review, CI/CD e testes no dia a dia.
+
+</td></tr>
+</table>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn-Kevin Richard"/></a>
+  <a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail-falar comigo"/></a>
+  <a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-003D74?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo-PDF"/></a>
+</p>
+<!-- AUTO:paraRecrutadores:END -->
+
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/Gmail-kevinrichardve-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-Java-003D74?style=for-the-badge"/></a>
