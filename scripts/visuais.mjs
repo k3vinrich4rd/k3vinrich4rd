@@ -266,7 +266,9 @@ ${bolhas}
 // ---------- aplicação no README ----------
 
 const secao = (md, titulo) => {
-  const ini = md.indexOf(`\n## ${titulo}`);
+  // Aceita o título como seção (##) ou subseção (###), como o PDI dentro de "Estudos e PDI".
+  let ini = md.indexOf(`\n## ${titulo}`);
+  if (ini < 0) ini = md.indexOf(`\n### ${titulo}`);
   if (ini < 0) return '';
   const fim = md.indexOf('\n## ', ini + 4);
   return md.slice(ini, fim < 0 ? undefined : fim);

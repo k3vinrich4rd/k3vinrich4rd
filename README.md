@@ -29,6 +29,44 @@
 </p>
 <!-- AUTO:paraRecrutadores:END -->
 
+<p align="center">
+  👔 <b>Sou recrutador</b> → <a href="#-atuação-profissional">Atuação</a> · <a href="#️-tecnologias">Tecnologias</a> · <a href="#-vaga--evidência">Vaga → evidência</a> · <a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf">Currículo</a>
+  &nbsp;|&nbsp; 🧑‍💻 <b>Sou tech lead</b> → <a href="#-rkf-bank--em-produção">RKF Bank</a> · <a href="#️-barbearia-altas-horas--beta-no-ar">Barbearia</a> · <a href="#-junior--pleno--onde-estou">Junior → Pleno</a>
+  &nbsp;|&nbsp; 🔍 <b>Só curiosidade</b> → <a href="#-trajetória">Trajetória</a> · <a href="#-pergunte-ao-kevin">Pergunte ao Kevin</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?title=Convite%20para%20entrevista&body=Ol%C3%A1%2C%20Kevin%21%20Sou%20%5Bseu%20nome%5D%2C%20da%20%5Bempresa%5D.%20Gostaria%20de%20conversar%20sobre%20a%20vaga%20%5Bt%C3%ADtulo%20e%20link%5D.%0A%0AModelo%3A%20%5Bremoto%20%2F%20h%C3%ADbrido%20%2F%20presencial%5D%0AMelhor%20dia%20e%20hor%C3%A1rio%3A%20%5B%20%20%20%5D%0AContato%20preferido%3A%20%5BLinkedIn%20%2F%20e-mail%5D%0A%0A%28Esta%20issue%20%C3%A9%20p%C3%BAblica%3A%20n%C3%A3o%20coloque%20telefone%20nem%20dados%20pessoais%20aqui%3B%20combinamos%20o%20contato%20por%20LinkedIn%20ou%20e-mail.%29"><img src="https://img.shields.io/badge/%F0%9F%93%A8%20Convidar%20para%20entrevista-abre%20uma%20issue%20pronta-EC7000?style=for-the-badge" alt="Convidar para entrevista: abre uma issue já preenchida"/></a><br/>
+  <sub>A issue é pública: para dados pessoais, prefira o LinkedIn ou o e-mail acima.</sub>
+</p>
+
+</div>
+
+<!-- AUTO:indice:START -->
+<details>
+<summary><b>📓 Sumário do caderno · 🗺️ Índice do perfil</b> · 17 seções (clique para abrir)</summary>
+<br/>
+
+> 📝 *Anotação de margem: cada seção abaixo é um capítulo deste caderno de estudos, com folha pautada e número de página.*
+
+
+| | |
+|---|---|
+| <a href="#-atuação-profissional">Cap. 01 · 💼 Atuação profissional</a> | <a href="#-formação-e-certificações">Cap. 10 · 🎓 Formação e certificações</a> |
+| <a href="#️-tecnologias">Cap. 02 · 🛠️ Tecnologias</a> | <a href="#-estudos-e-pdi">Cap. 11 · 📚 Estudos e PDI</a> |
+| <a href="#-vaga--evidência">Cap. 03 · 🧩 Vaga → evidência</a> | <a href="#-trajetória">Cap. 12 · 🧭 Trajetória</a> |
+| <a href="#-rkf-bank--em-produção">Cap. 04 · 🏦 RKF Bank · projeto de portfólio — em produção</a> | <a href="#-escolha-a-sua-trilha">Cap. 13 · 🎮 Escolha a sua trilha</a> |
+| <a href="#️-barbearia-altas-horas--beta-no-ar">Cap. 05 · ✂️ Barbearia Altas Horas — beta no ar</a> | <a href="#-ao-vivo">Cap. 14 · 📡 Ao vivo</a> |
+| <a href="#️-projetos-em-destaque">Cap. 06 · 🗂️ Projetos em destaque</a> | <a href="#️-últimos-commits-e-metas">Cap. 15 · ⏱️ Últimos commits e metas</a> |
+| <a href="#-junior--pleno--onde-estou">Cap. 07 · 📈 Junior → Pleno — onde estou</a> | <a href="#-github-stats">Cap. 16 · 📊 GitHub Stats</a> |
+| <a href="#-pergunte-ao-kevin">Cap. 08 · 💬 Pergunte ao Kevin</a> | <a href="#️-livro-de-visitas">Cap. 17 · ✍️ Livro de visitas</a> |
+| <a href="#-sobre-mim">Cap. 09 · 🚀 Sobre mim</a> |  |
+
+</details>
+<!-- AUTO:indice:END -->
+
+<div align="center">
+
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/Gmail-kevinrichardve-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-Java-003D74?style=for-the-badge"/></a>
@@ -91,114 +129,115 @@
 
 </div>
 
-<!-- AUTO:indice:START -->
+<img src="assets/secoes/atuacao-profissional.svg" width="100%" alt=""/>
+
+## 💼 Atuação profissional
+
+Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** (mai/2023 a dez/2026), empresa do grupo **Itaú**, prestando serviço diretamente para o maior banco privado do Brasil. Antes, de jun/2022 a dez/2023, fui Developer Assistant Backend no Programa Catalisa. Hoje estou **aberto a oportunidades** como Desenvolvedor Java (Junior/Pleno).
+
+<div align="center">
+  <img src="assets/atuacao.svg" width="100%" alt="Atuação profissional em cards: técnico, colaboração, entregas, evolução e inglês"/>
+</div>
+
 <details>
-<summary><b>📓 Sumário do caderno · 🗺️ Índice do perfil</b> · 17 seções (clique para abrir)</summary>
-<br/>
+<summary><b>📋 As competências em tabela</b></summary>
 
-> 📝 *Anotação de margem: cada seção abaixo é um capítulo deste caderno de estudos, com folha pautada e número de página.*
+<div align="center">
 
-
-| | |
+| Área | Competência |
 |---|---|
-| <a href="#-escolha-a-sua-trilha">Cap. 01 · 🎮 Escolha a sua trilha</a> | <a href="#-ao-vivo">Cap. 10 · 📡 Ao vivo</a> |
-| <a href="#-rkf-bank--em-produção">Cap. 02 · 🏦 RKF Bank · projeto de portfólio — em produção</a> | <a href="#️-últimos-commits-e-metas">Cap. 11 · ⏱️ Últimos commits e metas</a> |
-| <a href="#️-barbearia-altas-horas--beta-no-ar">Cap. 03 · ✂️ Barbearia Altas Horas — beta no ar</a> | <a href="#-pdi--roadmap-2026">Cap. 12 · 🎯 PDI — Roadmap 2026</a> |
-| <a href="#-atuação-profissional">Cap. 04 · 💼 Atuação profissional</a> | <a href="#-cursos-em-andamento">Cap. 13 · 📚 Cursos em andamento</a> |
-| <a href="#️-projetos-em-destaque">Cap. 05 · 🗂️ Projetos em destaque</a> | <a href="#-formação-e-certificações">Cap. 14 · 🎓 Formação e certificações</a> |
-| <a href="#-junior--pleno--onde-estou">Cap. 06 · 📈 Junior → Pleno — onde estou</a> | <a href="#-github-stats">Cap. 15 · 📊 GitHub Stats</a> |
-| <a href="#️-tecnologias">Cap. 07 · 🛠️ Tecnologias</a> | <a href="#-pergunte-ao-kevin">Cap. 16 · 💬 Pergunte ao Kevin</a> |
-| <a href="#-sobre-mim">Cap. 08 · 🚀 Sobre mim</a> | <a href="#️-livro-de-visitas">Cap. 17 · ✍️ Livro de visitas</a> |
-| <a href="#-trajetória">Cap. 09 · 🧭 Trajetória</a> |  |
+| Técnico | Java, Spring Boot, APIs REST, JPA/Hibernate, MongoDB, testes |
+| Colaboração | trabalho em equipe, comunicação técnica, code review |
+| Entregas | responsabilidade, proatividade, foco em qualidade |
+| Evolução | aprendizado contínuo, mentoria, adaptação a desafios |
+| Inglês | básico — em desenvolvimento ativo |
 
-</details>
-<!-- AUTO:indice:END -->
-
-<img src="assets/secoes/escolha-a-sua-trilha.svg" width="100%" alt=""/>
-
-## 🎮 Escolha a sua trilha
-
-> Clique na trilha que mais combina com você. Cada uma abre um caminho diferente pelo meu perfil.
-> 👇 Os botões abrem e fecham.
-
-<details>
-<summary><img src="assets/botoes/trilha-recrutador.svg" height="64" alt="🧑‍💼 Sou recrutador(a) e tenho 1 minuto"/></summary>
-<br/>
-
-<!-- AUTO:recrutador:START -->
-| Pergunta | Resposta rápida |
-|---|---|
-| Quem é? | Dev **Java backend**, **4+ anos na Zup Innovation** (serviço para o **Itaú**, 2022–2026), em transição para **Pleno** e **aberto a novas oportunidades** (**13/15** competências já praticadas) |
-| Em produção? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
-| Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
-| Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
-| O que está estudando? | inglês → mensageria |
-| Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com) |
-<!-- AUTO:recrutador:END -->
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/botoes/linkedin.svg" alt="📩 Vamos conversar? Chamar no LinkedIn" height="46"/></a>
-  <a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="assets/botoes/email.svg" alt="✉️ Enviar e-mail" height="46"/></a>
-</p>
-
-<details>
-<summary>👉 Quero ver evidências</summary>
-<br/>
-
-- Régua de competências com evidência por projeto: [📈 Junior → Pleno](#-junior--pleno--onde-estou)
-- Regras de negócio e qualidade do RKF Bank · projeto de portfólio: [🏦 Projeto atual](#-rkf-bank--em-produção)
-- Perguntas técnicas respondidas: [💬 Pergunte ao Kevin](#-pergunte-ao-kevin)
+</div>
 
 </details>
 
-</details>
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/tecnologias.svg" width="100%" alt=""/>
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,kotlin,spring,mysql,postgres,mongodb,docker,aws,githubactions,git,github,maven,idea,postman,linux&perline=8" alt="Skills"/>
+
+</div>
 
 <details>
-<summary><img src="assets/botoes/trilha-dev.svg" height="64" alt="👩‍💻 Sou dev e quero ver código"/></summary>
+<summary><b>🧠 Mapa mental da stack</b></summary>
 <br/>
-
-Sugestão de leitura, do mais simples ao mais completo:
-
-1. 🪪 **[cpf-utils](https://github.com/k3vinrich4rd/cpf-utils)**: algoritmo do CPF em Java puro.
-2. 👥 **[CRUD de Clientes](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes)**: API em camadas com validação e paginação.
-3. 🌐 **[Workshop JPA](https://github.com/k3vinrich4rd/workshop-springboot4-jpa)**: todos os relacionamentos JPA e chave composta.
-4. 📚 **[BookMarket](https://github.com/k3vinrich4rd/BookMarket)**: Kotlin, Spring Security e eventos de domínio.
-5. 🏦 **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: transações, lock otimista, Flyway, Spring Security + JWT, logs com `X-Request-Id`, testes `@DataJpaTest` e CI com CodeQL.
-6. ✂️ **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: o passo seguinte. Monólito modular (Spring Modulith), concorrência resolvida no PostgreSQL, Resource Server com refresh rotativo, RAG da documentação com Spring AI, e cada fatia especificada antes do código.
-
-<details>
-<summary>👉 Onde olhar primeiro no RKF Bank · projeto de portfólio</summary>
-<br/>
-
-| Arquivo | Por que é interessante |
-|---|---|
-| `services/ContaService.java` | transferência atômica, validação de saldo e regra de dono (404 → 403 → 422) |
-| `config/ConfiguracaoSeguranca.java` | `SecurityFilterChain`, JWT HS256 com algoritmo fixo e BCrypt |
-| `resources/db/migration/` | Flyway: `V1`–`V15`, uma tabela por versão e cada evolução numa versão nova (idempotência, LGPD, limite de login, refresh token), com callbacks de seed |
-| `entities/Conta.java` | `@Version` para lock otimista |
-| `controllers/handlers/TratadorGlobalDeErros.java` | cada exceção vira o status certo, com o `codigo` do `CodigoErroEnum` |
-| `config/FiltroLogRequisicao.java` | `X-Request-Id` em todos os logs, com proteção contra log forjado |
-| `repositories/*Test.java` | testes de JPA de verdade: consultas, constraints, `@Version` e a prova de que a conta **não** se apaga (o extrato sobrevive) |
-| `ConsultasSqlIntegracaoTest.java` | conta as consultas do Hibernate: as listas do ADMIN fazem o mesmo número de SQL com 5 ou 15 linhas (sem N+1) |
-
-</details>
-
-</details>
-
-<details>
-<summary><img src="assets/botoes/trilha-iniciante.svg" height="64" alt="🌱 Também estou começando na área"/></summary>
-<br/>
-
-Eu comecei pelo **Programa Catalisa** da Zup em 2022, com exercícios de lógica. O caminho que funcionou para mim:
 
 ```mermaid
-flowchart LR
-    A[Lógica e<br/>exercícios] --> B[POO e<br/>SOLID] --> C[Spring Boot<br/>CRUD] --> D[JPA e<br/>relacionamentos] --> E[Testes com<br/>Mockito] --> F[Projeto real<br/>com CI]
+mindmap
+  root((☕ Kevin))
+    Backend
+      Java 25
+      Spring Boot 4
+      Spring Data JPA
+      Spring Security
+      Bean Validation
+    Dados
+      MySQL
+      PostgreSQL
+      MongoDB
+      H2 nos testes
+    Qualidade
+      JUnit 5
+      Mockito
+      DataJpaTest
+      Testcontainers
+      JaCoCo
+    DevOps
+      Docker Compose
+      GitHub Actions
+      CodeQL e Dependabot
+      AWS em estudo
+    Observabilidade
+      Log4j2
+      X-Request-Id
 ```
 
-Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 criei 53 repositórios; em 2026, 4. E os de 2026 contam muito mais sobre mim.
+</details>
+
+<details>
+<summary><b>Ver a stack por categoria</b></summary>
+<br/>
+
+| Categoria | Tecnologias |
+|---|---|
+| Linguagens | [![](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/backend/src/main/java/com/br/rkfbank) [![](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://github.com/k3vinrich4rd/BookMarket) |
+| Frameworks | [![](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank) [![](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)](https://github.com/k3vinrich4rd/workshop-springboot4-jpa) [![](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/ConfiguracaoSeguranca.java) [![](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/ConsultasSqlIntegracaoTest.java) |
+| Bancos | [![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/backend/src/main/resources/db/migration) [![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/backend/src/main/resources/db/migration) [![](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb) [![](https://img.shields.io/badge/H2-003545?style=flat-square)](https://github.com/k3vinrich4rd/workshop-springboot4-jpa) |
+| Testes | [![](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/services/IdempotenciaServiceTest.java) [![](https://img.shields.io/badge/Mockito-78A641?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockito) [![](https://img.shields.io/badge/MockMvc-6DB33F?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockMvc) [![](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/PostgresTestcontainers.java) [![](https://img.shields.io/badge/JaCoCo-C21325?style=flat-square)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
+| DevOps | [![](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/Dockerfile) [![](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/.github/workflows) [![](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/pom.xml) [![](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](#-cursos-em-andamento) |
+| Observabilidade | [![](https://img.shields.io/badge/Log4j2-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/FiltroLogRequisicao.java) |
+| Ferramentas | [![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/pulls?q=is%3Apr+is%3Amerged) [![](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/.run) [![](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank) [![](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
 
 </details>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/vaga-evidencia.svg" width="100%" alt=""/>
+
+## 🧩 Vaga → evidência
+
+> Leu um requisito na vaga? Cada linha leva ao arquivo real que o prova, nos dois projetos (código, teste ou pipeline).
+
+| Requisito típico da vaga | 🏦 Prova no RKF Bank | ✂️ Prova na Barbearia Altas Horas |
+|---|---|---|
+| ☕ **Java e Spring Boot** (API REST em camadas) | [`ContaService`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/services/ContaService.java) · [`ContaController`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/controllers/ContaController.java) | [monólito modular e ADR 0001](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/adr/0001-monolito-modular-com-spring-modulith.md) |
+| 🗃️ **JPA/Hibernate e SQL** (migrações versionadas) | [Flyway `V1`–`V15`](https://github.com/k3vinrich4rd/rkf_bank/tree/main/backend/src/main/resources/db/migration) · [`ConsultasSqlIntegracaoTest`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/ConsultasSqlIntegracaoTest.java) (sem N+1) | [migrações do PostgreSQL](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/backend/src/main/resources/db/migration) · [`SobreposicaoConstraintIT`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/banco/SobreposicaoConstraintIT.java) |
+| 🧪 **Testes** (JUnit, Mockito, Testcontainers) | [`IdempotenciaServiceTest`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/services/IdempotenciaServiceTest.java) · [`ConcorrenciaMySqlTest`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/mysql/ConcorrenciaMySqlTest.java) (MySQL real) | [`PostgresTestcontainers`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/PostgresTestcontainers.java) · [`ModulithTest`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/ModulithTest.java) |
+| 🔐 **Segurança** (JWT, perfis, BCrypt) | [`ConfiguracaoSeguranca`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/ConfiguracaoSeguranca.java) · [`TokenService`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/services/TokenService.java) | [`JwtConfig`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/main/java/io/github/k3vinrich4rd/altashoras/plataforma/seguranca/JwtConfig.java) · [ADR 0006: sessão, refresh e cookie](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/adr/0006-sessao-jwt-refresh-cookie-bff.md) |
+| ⚡ **Concorrência e idempotência** | [`IdempotenciaService`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/services/IdempotenciaService.java) · [`Conta`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/entities/Conta.java) com `@Version` | [ADR 0003: horário duplicado barrado no banco](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/adr/0003-anti-double-booking-no-banco.md) · [`CobrancaIdempotenciaIT`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/pagamento/cobranca/CobrancaIdempotenciaIT.java) |
+| 🚀 **CI/CD** (GitHub Actions) | [`backend-ci.yml`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) · [`backend-codeql.yml`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-codeql.yml) | [`backend-ci.yml`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/.github/workflows/backend-ci.yml) · [`seguranca.yml`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/.github/workflows/seguranca.yml) |
+| 🐳 **Docker** | [`Dockerfile`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/Dockerfile) · [`docker-compose.yml`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/docker-compose.yml) | [`Dockerfile`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/Dockerfile) · [`compose.yaml`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/compose.yaml) |
+| 🧱 **Arquitetura modular e decisões registradas** | [`planing/decisoes.md`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/planing/decisoes.md) | [Spring Modulith e ADRs](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/docs/adr) |
 
 <p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
 
@@ -240,6 +279,8 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <div align="center">
   <img src="assets/terminal.svg" width="100%" alt="Terminal rodando os testes do RKF Bank, BUILD SUCCESS"/>
 </div>
+
+<p align="center"><b>🌐 <a href="https://rkfbank.vercel.app">abrir o banco no ar</a></b> · <a href="https://github.com/k3vinrich4rd/rkf_bank">📂 código</a> · <a href="https://github.com/k3vinrich4rd/rkf_bank#readme">📖 README do projeto</a> · <a href="https://github.com/k3vinrich4rd/rkf_bank/blob/develop/VISITANTES.md">⚡ guia de visitantes</a></p>
 
 ### 📣 Briefing para o mercado
 
@@ -348,6 +389,10 @@ no perfil visitante a chave nem existe fora da memória da API: é sorteada a ca
 </details>
 
 </details>
+
+<details>
+<summary><b>🏛️ Arquitetura · Spring Boot 4 · 350+ testes</b> · a nossa história, a equipe, os diagramas e o fluxo de PR (clique para abrir)</summary>
+<br/>
 
 ### 📖 A nossa história
 
@@ -727,6 +772,8 @@ sequenceDiagram
 
 </details>
 
+</details>
+
 <p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
 
 <img src="assets/secoes/barbearia-altas-horas.svg" width="100%" alt=""/>
@@ -802,6 +849,18 @@ Cada entrega começa por uma **especificação** (Spec-Driven Development), cada
 </details>
 
 **O que já roda** (beta 100% no ar desde 25/11/2026, release #166 de 01/12/2026 com as fatias 1 a 18, incluindo o WhatsApp com horários livres, a hora cheia e o limite de datas: [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [como testar](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/guia-testes.md) — no beta o pagamento (Pix) é simulado). **Próximo passo (planejado, ainda não feito):** levar a agenda de beta para produção e disponibilizar na Play Store.
+
+<div align="center">
+
+<a href="https://barbearia-altas-horas.vercel.app"><b>✂️ abrir a agenda no ar</b></a><br/>
+<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas" target="_blank"><img src="assets/botoes/ver-codigo.svg" alt="📂 Ver o repositório da Barbearia Altas Horas" height="46"/></a>
+<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas#readme" target="_blank"><img src="assets/botoes/ler-readme.svg" alt="📖 Ler o README da Barbearia Altas Horas" height="46"/></a>
+
+</div>
+
+<details>
+<summary><b>🏛️ Arquitetura · Spring Modulith · 673 testes · fatias 1 a 18</b> · jornada, banco, pagamento, segurança, IA e roadmap (clique para abrir)</summary>
+<br/>
 
 <details>
 <summary><b>🧭 O problema e os 3 jeitos de marcar</b></summary>
@@ -954,44 +1013,13 @@ Um deploy só e 8 módulos do Spring Modulith, com fronteiras verificadas por te
 
 </details>
 
-<div align="center">
+</details>
 
-<a href="https://barbearia-altas-horas.vercel.app"><b>✂️ abrir a agenda</b></a><br/>
-<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas" target="_blank"><img src="assets/botoes/ver-codigo.svg" alt="📂 Ver o repositório da Barbearia Altas Horas" height="46"/></a>
-<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas#readme" target="_blank"><img src="assets/botoes/ler-readme.svg" alt="📖 Ler o README da Barbearia Altas Horas" height="46"/></a>
+<div align="center">
 
 <sub>🖤 <b>Para o meu pai, Eduardo Cândido</b>, que mantém a cadeira girando desde 1997. <b>★ 19 ✂ 97 ★</b></sub>
 
 </div>
-
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/atuacao-profissional.svg" width="100%" alt=""/>
-
-## 💼 Atuação profissional
-
-Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** (mai/2023 a dez/2026), empresa do grupo **Itaú**, prestando serviço diretamente para o maior banco privado do Brasil. Antes, de jun/2022 a dez/2023, fui Developer Assistant Backend no Programa Catalisa. Hoje estou **aberto a oportunidades** como Desenvolvedor Java (Junior/Pleno).
-
-<div align="center">
-  <img src="assets/atuacao.svg" width="100%" alt="Atuação profissional em cards: técnico, colaboração, entregas, evolução e inglês"/>
-</div>
-
-<details>
-<summary><b>📋 As competências em tabela</b></summary>
-
-<div align="center">
-
-| Área | Competência |
-|---|---|
-| Técnico | Java, Spring Boot, APIs REST, JPA/Hibernate, MongoDB, testes |
-| Colaboração | trabalho em equipe, comunicação técnica, code review |
-| Entregas | responsabilidade, proatividade, foco em qualidade |
-| Evolução | aprendizado contínuo, mentoria, adaptação a desafios |
-| Inglês | básico — em desenvolvimento ativo |
-
-</div>
-
-</details>
 
 <p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
 
@@ -1008,6 +1036,10 @@ Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://ww
 
 </div>
 
+<details>
+<summary><b>📊 RKF Bank × Barbearia Altas Horas: comparativo lado a lado</b> (clique para abrir)</summary>
+<br/>
+
 | | 🏦 [RKF Bank](https://github.com/k3vinrich4rd/rkf_bank) | ✂️ [Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas) |
 |---|---|---|
 | **O que é** | banco digital full stack, time de três (Osasco, SP) | a agenda online da barbearia do meu pai, Eduardo Cândido (Osasco, desde 1997) |
@@ -1019,6 +1051,8 @@ Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://ww
 | **Stack** | Java 25 · Spring Boot 4 · MySQL · Docker · Next.js | Java 25 · Spring Boot 4.2 · Spring Modulith · PostgreSQL 18 · Testcontainers · Next.js (BFF) · Render, Aiven e Vercel |
 | **README** | [roteiro do projeto](https://github.com/k3vinrich4rd/rkf_bank#readme) | [a história e o projeto](https://github.com/k3vinrich4rd/barbearia-altas-horas#readme) |
 | **Ver primeiro** | [`ContaService`](https://github.com/k3vinrich4rd/rkf_bank) · [roteiro no README](#-rkf-bank--em-produção) | [ADRs](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/docs/adr) · [specs SDD](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/docs/sdd) · [seção no perfil](#️-barbearia-altas-horas--beta-no-ar) |
+
+</details>
 
 <div align="center">
 
@@ -1035,9 +1069,15 @@ Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://ww
 
 ### 🆕 Projeto mais recente
 
+<details>
+<summary><b>🆕 Por que vale a pena olhar a Barbearia Altas Horas</b> (clique para abrir)</summary>
+<br/>
+
 | | Projeto | Por que vale a pena olhar | Stack |
 |:-:|---|---|---|
 | ✂️ | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** | a agenda online do meu pai, barbeiro desde 1997: pagamento 100% antecipado (Pix simulado no beta), horário duplicado barrado no banco, 673 testes no backend, 319 no front e 77 E2E, feita com Spec-Driven Development, RAG, skills e agentes de IA · [abrir a agenda](https://barbearia-altas-horas.vercel.app) | Java 25 · Spring Boot 4.2 · PostgreSQL 18 · Next.js · Vercel + Render + Aiven (no ar, beta 100%) |
+
+</details>
 
 ### 🧩 Outros projetos que valem o clique
 
@@ -1053,6 +1093,10 @@ Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://ww
 
 <br/>
 
+<details>
+<summary><b>🧩 Os 7 outros projetos: o que cada um mostra e a stack</b> (clique para abrir)</summary>
+<br/>
+
 | | Projeto | Por que vale a pena olhar | Stack |
 |:-:|---|---|---|
 | 🛒 | **[DSCommerce](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM)** | e-commerce da formação Spring Professional: modelo de domínio rico, chave composta (`OrderItemPK`) e erros padronizados | Java · Spring Boot · JPA · H2 |
@@ -1062,6 +1106,8 @@ Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://ww
 | 📚 | **[BookMarket](https://github.com/k3vinrich4rd/BookMarket)** | API em **Kotlin** com segurança, eventos e Swagger | Kotlin · Spring Security · PostgreSQL |
 | 🎓 | **[StudentRegister](https://github.com/k3vinrich4rd/StudentRegister)** | API REST de cadastro de estudantes com Spring Security e `UserDetailsService` | Spring Boot · Spring Security |
 | 🪪 | **[cpf-utils](https://github.com/k3vinrich4rd/cpf-utils)** | validação e geração de CPF pelas regras oficiais | Java puro |
+
+</details>
 
 <!-- AUTO:repos:START -->
 <details>
@@ -1742,7 +1788,15 @@ flowchart LR
 
 <sub>🟩 concluído · 🟧 em andamento agora · ⬛ próximos passos, nessa ordem</sub>
 
-<details open>
+<div align="center">
+  <img src="assets/competencias.svg" width="100%" alt="Competências de Pleno em cards: praticadas, em andamento e planejadas, cada uma com a evidência"/>
+</div>
+
+<details>
+<summary><b>📂 Detalhe: etapas, competências e evidências, estudos da semana e segundo cérebro</b> (clique para abrir)</summary>
+<br/>
+
+<details>
 <summary><b>✅ 1 · RKF Bank: MVP concluído e em produção</b> — 29/10 e 03/11/2026</summary>
 <br/>
 
@@ -1869,10 +1923,6 @@ quadrantChart
 ```
 
 </details>
-
-<div align="center">
-  <img src="assets/competencias.svg" width="100%" alt="Competências de Pleno em cards: praticadas, em andamento e planejadas, cada uma com a evidência"/>
-</div>
 
 <details>
 <summary><b>✅ Competências e evidências</b></summary>
@@ -2276,858 +2326,6 @@ flowchart LR
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/tecnologias.svg" width="100%" alt=""/>
-
-## 🛠️ Tecnologias
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,kotlin,spring,mysql,postgres,mongodb,docker,aws,githubactions,git,github,maven,idea,postman,linux&perline=8" alt="Skills"/>
-
-</div>
-
-<details>
-<summary><b>🧠 Mapa mental da stack</b></summary>
-<br/>
-
-```mermaid
-mindmap
-  root((☕ Kevin))
-    Backend
-      Java 25
-      Spring Boot 4
-      Spring Data JPA
-      Spring Security
-      Bean Validation
-    Dados
-      MySQL
-      PostgreSQL
-      MongoDB
-      H2 nos testes
-    Qualidade
-      JUnit 5
-      Mockito
-      DataJpaTest
-      Testcontainers
-      JaCoCo
-    DevOps
-      Docker Compose
-      GitHub Actions
-      CodeQL e Dependabot
-      AWS em estudo
-    Observabilidade
-      Log4j2
-      X-Request-Id
-```
-
-</details>
-
-<details>
-<summary><b>Ver a stack por categoria</b></summary>
-<br/>
-
-| Categoria | Tecnologias |
-|---|---|
-| Linguagens | ![](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
-| Frameworks | ![](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white) ![](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) |
-| Bancos | ![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![](https://img.shields.io/badge/H2-003545?style=flat-square) |
-| Testes | ![](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white) ![](https://img.shields.io/badge/Mockito-78A641?style=flat-square) ![](https://img.shields.io/badge/MockMvc-6DB33F?style=flat-square) ![](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white) ![](https://img.shields.io/badge/JaCoCo-C21325?style=flat-square) |
-| DevOps | ![](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) |
-| Observabilidade | ![](https://img.shields.io/badge/Log4j2-D22128?style=flat-square&logo=apache&logoColor=white) |
-| Ferramentas | ![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-
-</details>
-
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/sobre-mim.svg" width="100%" alt=""/>
-
-## 🚀 Sobre mim
-
-<img src="assets/sobre-mim.svg" width="100%" alt="Classe Java Kevin aberta numa IDE, linha por linha"/>
-
-<details>
-<summary><b>📄 Ver como texto (para copiar)</b></summary>
-<br/>
-
-```java
-public class Kevin extends Developer implements AprendizContinuo {
-
-    String nome     = "Kevin Richard";
-    String cidade   = "Osasco, SP";
-    String empresa  = "Zup Innovation (grupo Itaú), 2022–2026";
-    String nivel    = "Junior -> Pleno (em progresso)";
-    String entrada  = "Programa Catalisa - Zup Innovation";
-    String agora    = "aberto a novas oportunidades";
-
-    List<String> foco       = List.of("Java", "Spring Boot", "APIs REST", "JPA/Hibernate", "Testes", "MongoDB");
-    List<String> aprendendo = List.of("AWS", "AI Agents", "Spec-Driven Development", "Skill em IA");
-    String ingles           = "Básico (em desenvolvimento ativo)";
-
-    @Override
-    public String proximoPasso() {
-        return "Dominar o ecossistema Spring, evoluir para Pleno e ampliar meu impacto técnico.";
-    }
-
-    public String mentalidade() {
-        return "Informação e conhecimento nunca são demais.";
-    }
-}
-```
-
-</details>
-
-<a name="-projeto-atual--rkf-bank"></a>
-
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/trajetoria.svg" width="100%" alt=""/>
-
-## 🧭 Trajetória
-
-<!-- História em cenas gerada por scripts/svgs.mjs com os números do progresso.json. -->
-<img src="assets/historia.svg" width="100%" alt="Minha história em cenas: 2022 Programa Catalisa, 2023 Kotlin e testes, 2024 Spring Boot Essentials, 2025 Formação Spring Professional, 2026 RKF Bank, agora rumo ao Pleno"/>
-
-<img align="right" width="300" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=k3vinrich4rd&theme=tokyonight" alt="Linguagens"/>
-
-> 24 anos. Osasco, SP. Dev Junior. Sempre estudando. Sempre evoluindo.
-
-Tenho 24 anos, sou homem negro, pessoa com deficiência física e moro em Osasco, SP.
-
-Entrei na tecnologia pelo **[Programa Catalisa](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** da **Zup Innovation**. Por mais de 4 anos fui **Desenvolvedor de Software Junior na Zup** (2022–2026), empresa do grupo **[Itaú](https://www.itau.com.br/)**, e prestei serviço para o maior banco privado do Brasil. Hoje estou **aberto a oportunidades** como Desenvolvedor Java e estudo todos os dias para chegar ao nível **Pleno**.
-
-> *Conhecimento não tem teto. Código não tem limite. Só tem próximo nível.*
-
-<br clear="right"/>
-
-<details>
-<summary><b>📍 De onde eu codo (mapa interativo — arraste e dê zoom)</b></summary>
-<br/>
-
-```geojson
-{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "title": "Osasco, SP",
-        "description": "Kevin Richard — Java Backend Developer",
-        "marker-color": "#EC7000",
-        "marker-size": "large",
-        "marker-symbol": "rocket"
-      },
-      "geometry": { "type": "Point", "coordinates": [-46.7917, -23.5329] }
-    }
-  ]
-}
-```
-
-</details>
-
-<details>
-<summary><b>📅 Ver minha linha do tempo no GitHub (2022 → 2026)</b></summary>
-<br/>
-
-Cada fase abaixo tem repositórios públicos como evidência.
-
-```mermaid
-timeline
-    title De exercícios de lógica a uma aplicação bancária completa
-    2022 : Programa Catalisa (Zup)
-         : Lógica, POO e SOLID (OCP / SRP)
-         : Design Patterns - Factory e State
-         : Spring Boot, Validation e relacionamentos JPA
-         : Testes com Mockito, MockMvc e TDD
-         : Spring Security e criptografia de senhas
-    2023 : Kotlin + Spring Boot (BookMarket)
-         : Testes automatizados e Mockito (Alura)
-         : Spring Boot 3
-    2024 : Spring Boot Essentials (DevDojo)
-         : API REST de cadastro de estudantes
-    2025 : Formação Spring Professional (DevSuperior)
-         : Injeção de dependência e componentes
-         : Projetos colaborativos (LkBank)
-    2026 : Java 25 + Spring Boot 4
-         : Workshops JPA e MongoDB
-         : CRUD DevSuperior (10/10)
-         : RKF Bank - backend completo com CI, testes e logs
-         : Flyway e Spring Security + JWT no RKF Bank
-         : TDD no domínio, MySQL real nos testes e fim do N+1
-```
-
-</details>
-
-### 🔀 2022 × 2026: o mesmo saque, quatro anos depois
-
-> Em 2022, no Catalisa, eu fiz um "banco" pela primeira vez. Em 2026, fiz de novo no RKF Bank. Antes de abrir, tente achar **3 problemas** no código de 2022. 🕵️
-
-<details>
-<summary><b>📼 2022 — <a href="https://github.com/k3vinrich4rd/ContaBancariaSpring">ContaBancariaSpring</a> (clique para ver)</b></summary>
-<br/>
-
-```java
-public class Saque implements CalculoContaBancaria {
-    @Override
-    public BigDecimal calculoDeTransacoes(ContaBancariaModel conta) {
-        return conta.getValorAtualDaConta()
-                .subtract(new BigDecimal(String.valueOf(conta.getValorFonercidoSaqueDeposito())));
-    }
-}
-// e no service: o saldo e o valor do saque vêm no MESMO corpo da requisição
-contaBancariaModel.setValorFinal(resultado);
-return contaBancariaRepository.save(contaBancariaModel);
-```
-
-</details>
-
-<details>
-<summary><b>🏦 2026 — <a href="https://github.com/k3vinrich4rd/rkf_bank">RKF Bank</a> (clique para ver)</b></summary>
-<br/>
-
-```java
-@Transactional
-public void sacar(UUID contaId, SaqueRequestDto request, UsuarioLogado usuario) {
-    Conta conta = buscarDoDono(contaId, usuario);          // 404 se não existe, 403 se não é sua
-    BigDecimal valor = validarValor(request.valor());      // 422 (VALOR_INVALIDO) se for zero ou negativo
-
-    conta.sacar(valor);              // a regra mora na Conta (TDD): sem saldo, 422 SALDO_INSUFICIENTE
-    contaRepository.save(conta);     // @Version na Conta: duas operações ao mesmo tempo, a segunda leva 409
-    salvarLancamento(TipoLancamentoEnum.SAQUE, valor, conta.getId(), null, request.descricao());
-}
-
-// Conta.java: domínio rico, coberto pelo ContaTest antes do código existir (vermelho → verde → refatorar)
-public void sacar(BigDecimal valor) {
-    exigirValorPositivo(valor);
-    if (saldo.compareTo(valor) < 0) {
-        throw new RegraNegocioException(CodigoErroEnum.SALDO_INSUFICIENTE);
-    }
-    saldo = saldo.subtract(valor);
-}
-```
-
-</details>
-
-<details>
-<summary><b>✅ Gabarito: o que mudou (abra depois de tentar)</b></summary>
-<br/>
-
-| Problema em 2022 | Como resolvi em 2026 |
-|---|---|
-| 💸 O **cliente mandava o próprio saldo** no JSON; bastava escrever um saldo maior | o saldo só existe no banco; a requisição traz apenas o valor |
-| 🕳️ **Saldo podia ficar negativo**: não havia regra nenhuma | `Saldo insuficiente` vira `422` antes de debitar |
-| 🔓 **Qualquer pessoa mexia em qualquer conta**: não havia login | JWT + regra de dono: conta de outro cliente vira `403` |
-| ➖ Valor **zero ou negativo** passava (e um saque negativo era um depósito!) | `validarValor` recusa com `422` |
-| 🏃 Dois saques ao mesmo tempo **sobrescreviam** um ao outro | `@Transactional` + lock otimista com `@Version` → `409` |
-| 🧾 Nenhum **histórico**: o valor final só substituía o anterior | cada saque gera um lançamento no extrato |
-| 🔇 Sem log nem teste do caminho de erro | log com `X-Request-Id` e 360 testes automatizados |
-
-<sub>Quantos você achou? Conta pra mim no <a href="#️-livro-de-visitas">livro de visitas</a>. 😄</sub>
-
-</details>
-
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/ao-vivo.svg" width="100%" alt=""/>
-
-## 📡 Ao vivo
-
-> Esta seção se atualiza sozinha. Cada commit que eu faço alimenta o meu Obsidian, que alimenta este README. 🤖
-
-<!-- Pulso gerado por scripts/svgs.mjs a partir do calendário público de contribuições, a cada 6 horas. -->
-<img src="assets/pulso.svg" width="100%" alt="Pulso das últimas semanas: mapa de calor de contribuições, dias seguidos, contribuições em 7 e 30 dias e último commit"/>
-
-<div align="center">
-
-<!-- AUTO:status:START -->
-<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=EC7000&style=flat-square"/>
-<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=3fb950&style=flat-square&logo=junit5&logoColor=white"/>
-<img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=003D74&style=flat-square"/>
-<img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=6A1B9A&style=flat-square"/>
-<!-- AUTO:status:END -->
-
-</div>
-
-<!-- AUTO:agora:START -->
-**🔥 Esta semana**
-
-- 🔨 Revisar a branch `refactor/monolito-modular`
-- 🎯 Foco de estudo: **inglês**
-- ✅ Última entrega: Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações — 2026-10-29
-<!-- AUTO:agora:END -->
-
-<!-- AUTO:dica:START -->
-> 💡 **Dica do dia: `Pageable`**  
-> Receba Pageable no controller e o Spring monta page, size e sort direto da URL.  
-> <sub>Muda todo dia sozinha · 17/20</sub>
-<!-- AUTO:dica:END -->
-
-<!-- A cobrinha é gerada pelo workflow .github/workflows/snake.yml deste repositório (branch "output"). -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/snake-dark.svg" alt="Cobrinha comendo o meu gráfico de commits" />
-</picture>
-
-<details>
-<summary><b>⚡ Meus últimos commits</b></summary>
-<br/>
-
-<!-- AUTO:atividade:START -->
-| | Repositório | Commit | Quando |
-|:-:|---|---|---|
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`0f00dfb`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/0f00dfb574d8318161c9830d7b62c7b1e8da952a) fix(site): novo recorte da foto do salão em "Onde estamos" | ontem |
-| 🎨 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`d178a47`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/d178a4778d307f1196f6eb4671203421e63d6e97) style(e2e): prettier no RF-3 | ontem |
-| 📝 | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`664c4f0`](https://github.com/k3vinrich4rd/cpf-utils/commit/664c4f02c74492d8e520af9514600e4e2f7bee4c) docs(readme): adiciona Por que existe e O que aprendi | há 23 dias |
-| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`8510d19`](https://github.com/k3vinrich4rd/rkf_bank/commit/8510d19697631c6fda2f728aaa4803462ef4a1c5) docs(readme): bloco de revisão técnica em 2 minutos no topo | há 26 dias |
-| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`4558293`](https://github.com/k3vinrich4rd/rkf_bank/commit/4558293c34c59e797d417b723ac8877ffa1aacd2) docs(deploy): checagem diária de integridade da produção | há 29 dias |
-| ♻️ | [`dscommerce`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) | [`f430211`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM/commit/f430211de74e8756ebb6520b13b52ea0bae60578) refactor: renomeia OrdemItem para OrderItem | 28/10/2026 |
-| 📝 | [`dscommerce`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) | [`0849493`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM/commit/0849493f006f8569a3c9a93e9578c3ba795d6921) docs: adiciona README com modelo de dominio, endpoints e exemplos reais | 15/10/2026 |
-| • | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`68de4a9`](https://github.com/k3vinrich4rd/cpf-utils/commit/68de4a91b903988d82c6cddc349121e0c9b9093d) Update README.md | 30/06/2025 |
-
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 02/12 às 15:26</sub>
-<!-- AUTO:atividade:END -->
-
-</details>
-
-<details>
-<summary><b>📓 Diário de bordo: o que cada entrega me ensinou</b></summary>
-<br/>
-
-<!-- AUTO:diario:START -->
-| Quando | Onde | O que eu aprendi |
-|---|---|---|
-| 2026-11-03 | PRs #100 e #102 (develop) + #101 `develop` → `main` (aguardando merge) | plano grátis exige escolher o plano à mão: o Aiven sugeria Developer (US$ 5) e Professional (US$ 300); segredo nunca passa pela IA (quem cola a senha do banco e gera o JWT é o dono da conta) |
-| 2026-10-29 | PR #76 release `develop` → `main` (mergeado pelo Renan) | a main só recebe o que passou pela revisão do outro: o CI verde do PR de release é o resumo de todos os PRs da semana |
-| 2026-10-29 | PR #82 `perf/carregamento-lazy` | medir antes de otimizar: o EAGER padrão do para-um fazia N+1 em `/contas` (7 → 17 consultas de 5 para 15 contas); depois, número constante |
-| 2026-10-29 | PR #80 (CI do PR #76) + PRs #81 e #83 (README) | teste que depende da ordem é bug: o H2 compartilhado guardava os logins errados de outro teste; reproduzir com `-Dsurefire.runOrder` antes de corrigir |
-| 2026-10-29 | branch `refactor/monolito-modular` (em revisão, fora da develop) | trocar a arquitetura sem mudar comportamento: mover primeiro com os testes verdes, depois uma peça por commit, e deixar o ArchUnit achar os acoplamentos |
-<!-- AUTO:diario:END -->
-
-</details>
-
-```mermaid
-flowchart LR
-    A["💻 git commit<br/>em qualquer projeto"] -->|hook post-commit| B["🧠 Obsidian<br/>diário + nota do projeto"]
-    B -->|régua, checklist, testes| C["📦 progresso.json"]
-    C -->|git push| D["⚙️ GitHub Actions<br/>a cada 6h"]
-    D --> E["🌐 este README<br/>banner, gráficos, cobrinha"]
-    click E "https://github.com/k3vinrich4rd" _blank
-```
-
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/ultimos-commits-e-metas.svg" width="100%" alt=""/>
-
-## ⏱️ Últimos commits e metas
-
-> Atualizada todo dia pela minha rotina de automação, mesmo com o meu PC desligado: o último commit de cada projeto público e o andamento das minhas metas, marco a marco.
-
-<!-- ULTIMOS-COMMITS:START -->
-| | Projeto | Último commit | Data |
-|:-:|---|---|---|
-| 📦 | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`664c4f0`](https://github.com/k3vinrich4rd/cpf-utils/commit/664c4f02c74492d8e520af9514600e4e2f7bee4c) docs(readme): adiciona Por que existe e O que aprendi | 09/11/2026 |
-| 📦 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`8510d19`](https://github.com/k3vinrich4rd/rkf_bank/commit/8510d19697631c6fda2f728aaa4803462ef4a1c5) docs(readme): bloco de revisão técnica em 2 minutos no topo | 06/11/2026 |
-| 📦 | [`JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) | [`f430211`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM/commit/f430211de74e8756ebb6520b13b52ea0bae60578) refactor: renomeia OrdemItem para OrderItem | 28/10/2026 |
-| 📦 | [`desafio-devsuperior-componentes-injecao-dependencia`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) | [`4997708`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia/commit/4997708166e270a54829b3ea94912378a03fa100) revert: main volta a ter so o desafio de componentes (o ORM foi para desafio-dev | 28/10/2026 |
-| 📦 | [`desafio-devsuperior-crud-clientes`](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) | [`9b0eb79`](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes/commit/9b0eb794bf407bdbe22af1196065717ef72591a9) feat: implementando correcao sugerida no feedback | 05/10/2026 |
-| 📦 | [`workshop-springboot4-mongodb`](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb) | [`ecad5ce`](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb/commit/ecad5cec16d1f5ef7b606e6f8b5daf5ce74ade25) feat: Implementando ajustes no projeto | 15/09/2026 |
-| 📦 | [`Curso-Java-COMPLETO-Programa-o-Orientada-a-Objetos-Projetos`](https://github.com/k3vinrich4rd/Curso-Java-COMPLETO-Programa-o-Orientada-a-Objetos-Projetos) | [`9b33db9`](https://github.com/k3vinrich4rd/Curso-Java-COMPLETO-Programa-o-Orientada-a-Objetos-Projetos/commit/9b33db9d76858e15d3bd1d01e8fb610ebe997f69) feat: implementando mudanças de organização | 31/08/2026 |
-| 📦 | [`desafio-devsuperior-modelo-orm`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) | [`757f944`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm/commit/757f944837b07f090ea785449adbc2b0e28cd45e) docs: atualiza informações do README | 27/10/2025 |
-
-<sub>🤖 Atualizado em 13/11/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
-<!-- ULTIMOS-COMMITS:END -->
-
-### 🎯 Metas em andamento: Java + AWS + IA em conjunto
-
-<!-- METAS:START -->
-<p align="center"><img src="https://img.shields.io/badge/Java%20%2B%20AWS%20%2B%20IA-em%20conjunto-EC7000?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
-
-<table>
-<tr>
-<td valign="top" width="33%">
-
-<h3 align="center">☕ Java</h3>
-<p align="center"><img src="https://img.shields.io/badge/63%25-EC7000?style=for-the-badge" alt="63%"/><br/><img src="assets/metas/java.svg" width="100%" alt="Barra de progresso de Java"/></p>
-
-<img src="https://img.shields.io/badge/63%25-EC7000?style=flat-square" alt="63%"/> <a href="https://devsuperior.club/courses/5/lessons?lessonId=248">Java Spring Professional</a> · DevSuperior<br/><sub>atualizado em 01/12/2026</sub><br/><sub>📚 4/5 capítulos fechados</sub><br/><sub>✅ Componentes e injeção de dependência <code>14/14</code></sub><br/><sub>✅ Modelo de domínio e ORM <code>15/15</code></sub><br/><sub>✅ API REST, camadas, CRUD, exceções, validações <code>23/23</code></sub><br/><sub>✅ JPA, consultas SQL e JPQL <code>38/38</code></sub><br/><sub>⬜ Login e controle de acesso <code>0/34</code></sub><br/><sub>⬜ Homologação e implantação com CI/CD (opcional) <code>0/18</code></sub><br/><br/>
-<img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=flat-square" alt="a atualizar"/> Java Spring Expert · DevSuperior
-
-</td>
-<td valign="top" width="33%">
-
-<h3 align="center">☁️ AWS</h3>
-<p align="center"><img src="https://img.shields.io/badge/0%25-8b949e?style=for-the-badge" alt="0%"/><br/><img src="assets/metas/aws.svg" width="100%" alt="Barra de progresso de AWS"/></p>
-
-<img src="https://img.shields.io/badge/0%25-8b949e?style=flat-square" alt="0%"/> <a href="https://www.udemy.com/course/aws-na-pratica/learn/lecture/23121466?start=75#overview">AWS na Prática</a> · Udemy<br/><sub>atualizado em 04/11/2026</sub>
-
-</td>
-<td valign="top" width="33%">
-
-<h3 align="center">🤖 IA</h3>
-<p align="center"><img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=for-the-badge" alt="a atualizar"/><br/><img src="assets/metas/ia.svg" width="100%" alt="Barra de progresso de IA"/></p>
-
-<img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=flat-square" alt="a atualizar"/> <a href="https://www.udemy.com/course/inteligencia-artificial-para-iniciantes/">Formação Inteligência Artificial: Do Zero ao Avançado (2026)</a> · Udemy
-
-</td>
-</tr>
-</table>
-
-<sub>🎯 Cada meta é medida pelo progresso real dos cursos dela (média dos cursos com porcentagem registrada); "a atualizar" = curso sem porcentagem registrada ainda. Nada sobe sozinho · dados de 2026-12-01</sub>
-<!-- METAS:END -->
-
-<sub>📓 Um resumo por dia em <a href="diario/">diario/</a> · tudo isso também em <a href="progresso.md">progresso.md</a></sub>
-
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/pdi.svg" width="100%" alt=""/>
-
-## 🎯 PDI — Roadmap 2026
-
-> *Objetivo:* consolidar a transição de **Junior para Pleno** com base técnica sólida.
-
-<div align="center">
-  <img src="assets/pdi.svg" width="100%" alt="Pilares do PDI 2026 em cards: Java + Spring, AWS, Agent IA, Spec-Driven Dev e Skill em IA, com o status e o foco de cada um"/>
-</div>
-
-<details>
-<summary><b>📋 Os pilares em tabela</b></summary>
-
-<div align="center">
-
-| Pilar | Status | Foco |
-|---|---|---|
-| ☕ Java + Spring | ![](https://img.shields.io/badge/Em%20andamento-6DB33F?style=flat-square) | Spring Boot, JPA, MongoDB, testes |
-| ☁️ AWS | ![](https://img.shields.io/badge/Em%20estudo-FF9900?style=flat-square) | EC2, S3, Lambda, IAM, Cloud Practitioner |
-| 🤖 Agent IA | ![](https://img.shields.io/badge/Iniciando-412991?style=flat-square) | LLMs, agentes, integração Java + IA |
-| 🧠 Spec-Driven Dev | ![](https://img.shields.io/badge/Iniciando-0D47A1?style=flat-square) | API First, OpenAPI, contratos |
-| 📈 Skill em IA | ![](https://img.shields.io/badge/Iniciando-EC7000?style=flat-square) | Copilot, produtividade técnica com IA |
-
-</div>
-
-</details>
-
-<a name="-️-você-decide-o-que-o-rkf-bank-ganha-depois"></a>
-<a name="️-você-decide-o-que-o-rkf-bank-ganha-depois"></a>
-<a name="-você-decide-o-que-o-rkf-bank-ganha-depois"></a>
-
-### ✅ Entregue no RKF Bank (produto concluído)
-
-<sub>RKF Bank · projeto de portfólio</sub>
-
-> O RKF Bank, projeto de portfólio, está **completo e em produção** desde **03/11/2026**. Não há fila de novas funcionalidades no momento. Abaixo, o que já existe de fato — fatos do próprio README e do repositório.
-
-| Entrega | O que é | Onde conferir |
-|---|---|---|
-| 🏦 Conta, depósito, saque, transferência e extrato | regras de banco: saldo nunca negativo, transferência atômica, lock otimista (`@Version`) | [site](https://rkfbank.vercel.app) · [código](https://github.com/k3vinrich4rd/rkf_bank) |
-| 🔐 Login JWT + regra de dono | Spring Security como OAuth2 Resource Server, BCrypt, `401`/`403` | [guia técnico](https://github.com/k3vinrich4rd/rkf_bank/blob/develop/backend/README_IMPLEMENTACAO.md) |
-| 🗃️ Flyway V1→V15 + seed | schema versionado; Hibernate só valida | [migrações no projeto](https://github.com/k3vinrich4rd/rkf_bank) |
-| 🧪 **360** testes + Testcontainers | 7 testes no MySQL 8.4 real no CI | badge de testes · CI do backend |
-| 📘 Swagger / OpenAPI | springdoc com botão *Authorize* | [Swagger só leitura](https://rkfbank-api-zncu.onrender.com/swagger-ui.html) |
-| ☁️ Produção no ar | site na Vercel, API no Render, MySQL no Aiven (R$ 0) | [rkfbank.vercel.app](https://rkfbank.vercel.app) |
-| ✅ Já saíram de enquetes antigas | **Testcontainers** e **Swagger / OpenAPI** (entregues e na `main`) | PR #76 · produção 03/11 |
-
-<sub>Produto fechado nessa entrega. Estudos rumo ao Pleno (inglês, mensageria como competência, Spring Professional) ficam no PDI abaixo — sem virar feature nova do RKF.</sub>
-
-<details open>
-<summary><b>📅 Cronograma: do MVP do RKF Bank (projeto de portfólio) ao Pleno</b></summary>
-<br/>
-
-<!-- AUTO:gantt:START -->
-```mermaid
-gantt
-    title Do MVP ao Pleno
-    dateFormat YYYY-MM-DD
-    axisFormat %d/%m
-    section MVP
-    Semana 2 - cliente e conta        :done,    s2, 2026-10-12, 7d
-    Semana 3 - movimentações          :done,    s3, 2026-10-19, 7d
-    Semana 4 - testar e fechar        :done,    s4, 2026-10-26, 4d
-    MVP concluído (PR #76)            :milestone, done, m1, 2026-10-29, 0d
-    section Pleno
-    Flyway                            :done,    f1, 2026-10-15, 2d
-    Spring Security + JWT             :done,    f2, 2026-10-16, 2d
-    Testcontainers                    :done,    f3, 2026-10-20, 4d
-    Swagger                           :done,    f6, 2026-10-21, 3d
-    Fim do N+1 (LAZY e EntityGraph)   :done,    f7, 2026-10-29, 1d
-    Monólito modular (em revisão)     :active,  f8, 2026-10-29, 3d
-    Mensageria (broker no Outbox)     :         f5, after f8, 10d
-```
-<!-- AUTO:gantt:END -->
-
-</details>
-
-<details>
-<summary><b>✅ Checklist público do que falta (sincronizado com o meu Obsidian)</b></summary>
-<br/>
-
-<!-- AUTO:checklist:START -->
-**✔️ Concluído recentemente** <sub>6 entregas</sub>
-- ✅ Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações — 2026-10-29
-- ✅ Fim do N+1 nas listas do ADMIN: `Conta.cliente` e `Usuario.cliente` LAZY + `@EntityGraph`, provado pelo `ConsultasSqlIntegracaoTest` (PR #82) — 2026-10-29
-- ✅ CI do PR #76 verde (teste do limitador dependia da ordem), `/entregar` no Git Flow do time e README com skills, diagnóstico de arquitetura e anotações (PRs #80, #81 e #83) — 2026-10-29
-- ✅ Domínio rico na `Conta` com TDD, threads virtuais, entidades com `equals`/`hashCode` e respostas imutáveis (PRs #77 e #79) — 2026-10-27
-- ✅ Trilhas curtas de teste: visitante em 13 passos, ADMIN em 25 e cliente em 36 (`BACKEND_E2E.md` reescrito), geradas de execução real (83/83; 119/119 no H2 e no MySQL) — 2026-10-26
-- ✅ Dependências do front (TypeScript 6, cn, radix-ui, CI) na develop (PR #69); só o PR #70 develop → main aberto — 2026-10-26
-
-**📜 Histórico do MVP do RKF Bank · projeto de portfólio (concluído · em produção desde 03/11/2026)** `████████████` 13/13
-
-<b>Backend</b> `████████` 3/3
-
-- [x] `GET /contas/{contaId}` (saldo) — contrato 3.1
-- [x] `GET /clientes/{clienteId}/contas` (só ADMIN, contrato 3.2, PR #77) — 2026-10-27
-- [x] Decidir como o usuário acessa a conta sem login (resolvido com o login)
-
-<b>Frontend (Renan)</b> `████████` 5/5
-
-- [x] Abrir conta depois do cadastro
-- [x] Tela da conta (saldo)
-- [x] Telas de depósito, saque e transferência
-- [x] Tela de extrato
-- [x] Tela de login com cookie `httpOnly`
-
-<b>Fechamento do MVP</b> `████████` 5/5
-
-- [x] Publicar: Vercel (site) + Render (API, Docker) + Aiven (MySQL Free), tudo no plano grátis e sem cartão — 2026-11-03 (em 29/10 a decisão tinha sido não publicar)
-- [x] Perfil `prod` + `Dockerfile` testados num MySQL vazio (21/21, smoke 42/42) — 2026-10-26
-- [x] LGPD mínimo: política de privacidade, aceite dos termos e encarregados (Kevin e Renan, termos 2026-10-26) — 2026-10-26
-- [x] Roteiros de aceite prontos: `VISITANTES.md` (público) e o guia da equipe para o Fellipe (PO & QA)
-- [x] ~~Colocar no ar~~ → fora do escopo (portfólio); Docker e perfil `prod` seguem testados no CI
-
-**📏 Rumo ao Pleno (estudos)** `██████████░░` 19/24 passos
-
-- [x] **Flyway** `████████` 6/6
-- [x] **Spring Security + JWT** `████████` 6/6
-- [x] **Testcontainers ✅** `████████` 4/4
-- [x] **Swagger / OpenAPI ✅** `████████` 3/3
-- [ ] **Mensageria** 🔮 <sub>3 a fazer</sub>
-- [ ] **Inglês** <sub>2 a fazer</sub>
-
-**🧹 Débitos técnicos:** 9/18 resolvidos
-
-<sub>🤖 Sincronizado com o checklist do meu Obsidian em 2026-12-01.</sub>
-<!-- AUTO:checklist:END -->
-
-</details>
-
-<details>
-<summary><b>☕ Próximo foco em Spring Professional</b></summary>
-<br/>
-
-- [x] camadas, DTOs, CRUD e validações;
-- [x] exceções customizadas e padrão REST;
-- [x] testes de repositório e lock otimista (RKF Bank);
-- [x] JPA avançado: consultas, N+1 e performance (RKF Bank: LAZY + `@EntityGraph`, medido por teste);
-- [x] autenticação e autorização com JWT / OAuth2 (RKF Bank: Resource Server, perfis e regra de dono);
-- [x] migrações com Flyway e testes de integração com Testcontainers (RKF Bank: V1–V15 e MySQL real no CI);
-- [ ] deploy, perfis e CI/CD até a nuvem.
-
-</details>
-
-<details>
-<summary><b>☁️ AWS — ver detalhes</b></summary>
-<br/>
-
-<p>
-  <img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
-  <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Objetivo-Cloud%20Practitioner-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-</p>
-
-- Infraestrutura como código e provisionamento.
-- Deploy de aplicações Spring Boot na AWS.
-- Arquitetura serverless com Lambda.
-- Preparação para a Cloud Practitioner.
-
-</details>
-
-<details>
-<summary><b>🤖 Agent IA — ver detalhes</b></summary>
-<br/>
-
-<p>
-  <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Java%20%2B%20IA-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-</p>
-
-- Estudo a aplicação prática de **LLMs, agentes e assistentes de IA** no desenvolvimento de software.
-- Foco em conectar IA com backend Java: automação de tarefas, revisão de código e produtividade técnica.
-- Também aprofundo **agentes autônomos**: contexto, restrições, tomada de decisão e uso responsável da IA no dia a dia.
-
-</details>
-
-<details>
-<summary><b>🧠 Spec-Driven Dev — ver detalhes</b></summary>
-<br/>
-
-<p>
-  <img src="https://img.shields.io/badge/Spec--Driven%20Dev-6A1B9A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/API%20First-0D47A1?style=flat-square"/>
-  <img src="https://img.shields.io/badge/OpenAPI%2FSwagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
-</p>
-
-- **Spec-Driven Development (SDD)** é uma abordagem em que especificações estruturadas viram a principal fonte da verdade para orientar agentes e assistentes de IA na geração de código.
-- O código deixa de ser o artefato central e passa a ser consequência de especificações bem escritas, com contexto, regras e limites claros.
-- Isso reduz o **"vibe coding"**: menos soluções improvisadas a partir de prompts vagos, mais guardrails de arquitetura, negócio e dependências.
-- A documentação fica viva: arquivos Markdown como `specs`, `design` e `constitution` são lidos por pessoas e por máquinas.
-- **Vantagens:** mais assertividade, menos desvio de padrão e o dev evoluindo para arquiteto de especificações e revisor crítico.
-- Referências: [SoftDesign](https://www.softdesign.com.br/blog/spec-driven-development/), [Hack the Task](https://hackthetask.com.br/2026/03/20/spec-driven-development-com-claude-code/), [DS Academy](https://blog.dsacademy.com.br/spec-driven-development-a-nova-arquitetura-de-engenharia-de-software-na-era-dos-agentes-de-ia-parte-1/), [DIO](https://www.dio.me/articles/spec-driven-domain-sdd-estruturando-o-desenvolvimento-de-software-na-era-da-ia-generativa-c605bd734d9e), [YouTube 1](https://www.youtube.com/watch?v=8azw00qmfVE&t=122), [YouTube 2](https://www.youtube.com/shorts/ab4UDMayVlo), [YouTube 3](https://www.youtube.com/shorts/_jVLZQUO6lY).
-
-</details>
-
-<details>
-<summary><b>📈 Skill em IA — ver detalhes</b></summary>
-<br/>
-
-<p>
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=flat-square&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IA%20Aplicada-EC7000?style=flat-square"/>
-</p>
-
-- Meu objetivo é transformar IA em **alavanca real de produtividade**, não só em geração de código.
-- Isso inclui o uso estratégico de assistentes e agentes em arquitetura, documentação, code review, estudos e refinamento técnico.
-- No RKF Bank, isso virou processo: **11 skills de IA** do time (Claude Code) para implementar explicando, revisar migração, conferir o contrato, varrer CVEs, testar ponta a ponta e entregar seguindo o Git Flow.
-- Faz parte dessa trilha desenvolver comunicação técnica, visão sistêmica e capacidade de revisar criticamente o que a IA produz.
-
-</details>
-
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/cursos-em-andamento.svg" width="100%" alt=""/>
-
-## 📚 Cursos em andamento
-
-> O que estou estudando agora, com o progresso lido da própria plataforma do curso. Cada capítulo termina com um **desafio entregue no GitHub**, e é a teoria por trás do que eu pratico no [RKF Bank](#-rkf-bank--em-produção).
-
-<!-- AUTO:cursos:START -->
-### ☕ [Java Spring Professional](https://devsuperior.club/courses/5) · DevSuperior
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/progresso-63%25-EC7000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-3fb950?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-58a6ff?style=for-the-badge"/>
-
-</div>
-
-```mermaid
-flowchart LR
-    C1["① Componentes e<br/>injeção de<br/>dependência<br/>✅ 14/14"] --> C2["② Modelo de domínio<br/>e ORM<br/>✅ 15/15"] --> C3["③ API REST, camadas,<br/>CRUD, exceções,<br/>validações<br/>✅ 23/23"] --> C4["④ JPA, consultas SQL<br/>e JPQL<br/>✅ 38/38"] --> C5["⑤ Login e controle<br/>de acesso<br/>📅 0/34"] --> C6["⑥ Homologação e<br/>implantação com<br/>CI/CD<br/>📅 0/18"]
-    style C1 fill:#1f6f3f,color:#fff
-    style C2 fill:#1f6f3f,color:#fff
-    style C3 fill:#1f6f3f,color:#fff
-    style C4 fill:#1f6f3f,color:#fff
-```
-
-| # | Capítulo | Aulas | Duração | Status | O que entreguei |
-|:-:|---|:-:|:-:|:-:|---|
-| 1 | Componentes e injeção de dependência | 14/14 | 1h26 | ✅ | [Cálculo de pedido](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) com `OrderService` + `ShippingService` injetados pelo Spring |
-| 2 | Modelo de domínio e ORM | 15/15 | 2h17 | ✅ | [Sistema de eventos](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) no H2 e o modelo do [DSCommerce](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) |
-| 3 | API REST, camadas, CRUD, exceções, validações | 23/23 | 3h14 | ✅ | [CRUD de clientes](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) com **10/10** no checklist de correção |
-| 4 | JPA, consultas SQL e JPQL | 38/38 | 6h52 | ✅ | [Consulta vendas](https://github.com/k3vinrich4rd/desafio-consulta-vendas): relatório paginado + sumário por vendedor com JPQL |
-| 5 | Login e controle de acesso | 0/34 | 4h53 | 📅 | DSCommerce completo com login (OAuth2 + JWT) e pedidos |
-| 6 | Homologação e implantação com CI/CD | 0/18 | 2h09 | 📅 | Perfis dev/prod, PostgreSQL no Docker e deploy com CI/CD |
-
-<sub>90 de 142 aulas assistidas</sub>
-
-**📌 Na fila (matriculado, ainda não comecei):** [Java Spring Expert](https://devsuperior.club/courses/6) (206 aulas) · [Java Spring Reference](https://devsuperior.club/courses/7) (151 aulas) · [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) (11 aulas) · [Análise de Requisitos Expert](https://devsuperior.club/courses/10) (50 aulas) · [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) (17 aulas)
-
-<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-01.</sub>
-<!-- AUTO:cursos:END -->
-
-#### 📖 O que aprendi no Java Spring Professional
-
-Formação **Desenvolvedor Moderno · Back end** da [DevSuperior](https://devsuperior.com.br), com o professor Nélio Alves. O projeto do curso, o **DSCommerce**, cresce a cada capítulo.
-
-<details>
-<summary><b>① Componentes e injeção de dependência</b>: por que o Spring cria os objetos por mim</summary>
-<br/>
-
-- Um sistema é feito de **componentes coesos** (uma responsabilidade cada) e **desacoplados**: fica fácil trocar, manter e reaproveitar.
-- **Inversão de controle:** se A depende de B, A não escolhe quem é B. É a analogia do carro: a bateria encaixa fora do motor, então dá para trocá-la sem abrir o motor.
-- **Injeção de dependência** por construtor, `set` ou container. No Spring são dois passos: registrar (`@Service`) e declarar a dependência; o framework instancia, resolve e reaproveita.
-
-**Desafio:** total do pedido = valor − desconto + frete (R$ 20 abaixo de R$ 100, R$ 12 até R$ 200, grátis acima). `OrderService.total()` pede o frete ao `ShippingService.shipment()`, recebido pelo construtor.
-
-</details>
-
-<details>
-<summary><b>② Modelo de domínio e ORM</b>: do diagrama às tabelas com JPA</summary>
-<br/>
-
-- Perfil `test` com **H2** em memória, `h2-console` e `open-in-view=false`.
-- Relacionamentos: `@ManyToOne`/`@OneToMany`, `@OneToOne` com `@MapsId` (Order ↔ Payment), `@ManyToMany` com `@JoinTable` (Product ↔ Category).
-- **N-N com dados próprios:** classe de associação com chave composta `@EmbeddedId` (`OrderItem` com quantidade e preço).
-- Seed com `import.sql`.
-
-```mermaid
-erDiagram
-    USER ||--o{ ORDER : "client"
-    ORDER ||--o| PAYMENT : "MapsId"
-    ORDER ||--|{ ORDER_ITEM : "items"
-    PRODUCT ||--o{ ORDER_ITEM : "items"
-    PRODUCT }o--o{ CATEGORY : "tb_product_category"
-```
-
-**Desafio:** sistema de eventos acadêmicos (atividades divididas em blocos de horário, categorias e participantes) criado e populado no H2.
-
-</details>
-
-<details>
-<summary><b>③ API REST, camadas, CRUD, exceções e validações</b>: a API de mercado</summary>
-<br/>
-
-- **REST:** recurso pelo nome (`GET /products/1`) e ação no verbo HTTP, nunca na rota (`POST /products`, e não `/insertProduct`).
-- **Camadas:** Controller (requisição) → Service (operação com sentido de negócio, `@Transactional`) → Repository (acesso ao banco).
-- **DTO** para projeção, segurança e economia de tráfego. Regra de ouro: nunca colocar uma entity dentro de um DTO.
-- **Erros centralizados** com `@ControllerAdvice`: 404 para recurso inexistente e 422 com uma mensagem por campo (Bean Validation).
-
-**Desafio:** CRUD completo de clientes com busca paginada (`?page=0&size=6&sort=name`), seed de 10 clientes, 404 e 422 com `@NotBlank` e `@PastOrPresent`.
-
-</details>
-
-<details>
-<summary><b>④ JPA, consultas SQL e JPQL</b>: em andamento</summary>
-<br/>
-
-- Sessão JPA e estados da entidade (*transient → managed → detached/removed*).
-- Salvar associados **para-um** (só o id no JSON) e **para-muitos** (um `getReferenceById` por item, um proxy sem `SELECT`).
-- **EAGER × LAZY:** relacionamento para-um carrega junto (EAGER), para-muitos só quando acessado (LAZY). No RKF Bank, `Conta.cliente` virou **LAZY** (a regra de dono só lê o id, que o proxy já tem) e as listas do ADMIN buscam o associado junto com `@EntityGraph`: antes, `GET /contas` fazia 7 consultas com 5 contas e 17 com 15 (N+1); agora o número é constante.
-- O grande vilão da JPA são as idas e voltas desnecessárias ao banco (**N+1**). A saída é usar `JOIN FETCH` ou, melhor ainda, consultas customizadas.
-
-```mermaid
-flowchart LR
-    Q["buscar entidade"] --> T{"relacionamento"}
-    T -->|"para-um"| E["EAGER: vem junto"]
-    T -->|"para-muitos"| L["LAZY: proxy"]
-    L -->|"acesso em loop"| N["N+1 consultas"]
-    N -->|"JOIN FETCH ou consulta customizada"| OK["1 consulta"]
-```
-
-- `@Transactional` e `open-in-view=false`; query methods, **JPQL** e SQL nativo, com estudos de caso do beecrowd no PostgreSQL.
-- No DSCommerce: busca de produtos por nome e consultas paginadas sem lentidão (`countQuery`).
-
-</details>
-
-<details>
-<summary><b>⑤ Login e controle de acesso</b>: próximo capítulo</summary>
-<br/>
-
-- Login com credenciais devolvendo um **token JWT** (OAuth2, *password grant*); sem token **401**, sem permissão **403**.
-- Spring Security: `User`–`Role`, senha com **BCrypt**, `UserDetailsService`, *Authorization server* e *Resource server*.
-- `@PreAuthorize` por perfil, usuário logado em `GET /users/me` e regra "o próprio cliente ou ADMIN" nos pedidos.
-- Desafio: o DSCommerce completo, com no mínimo 12 commits no GitHub.
-
-</details>
-
-<details>
-<summary><b>⑥ Homologação e implantação com CI/CD</b>: capítulo final</summary>
-<br/>
-
-- Perfis `test` (H2), `dev` (PostgreSQL + pgAdmin no Docker) e `prod`.
-- Deploy com CI/CD no Railway e no Heroku, com CORS configurado por variável de ambiente.
-
-</details>
-
-<sub>🧠 O resumo completo de cada PDF do curso está no meu segundo cérebro (Obsidian), ligado às notas de Spring que alimentam a <a href="#-junior--pleno--onde-estou">régua Junior → Pleno</a>.</sub>
-
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/formacao-e-certificacoes.svg" width="100%" alt=""/>
-
-## 🎓 Formação e certificações
-
-<div align="center">
-  <img src="assets/formacao.svg" width="100%" alt="Formação e certificações em cards por área, com o número de cursos e as instituições"/>
-</div>
-
-<details>
-<summary><b>☕ Java e desenvolvimento backend</b></summary>
-<br/>
-
-| Certificação | Instituição |
-|---|---|
-| Formação Java com Orientação a Objetos | Alura |
-| Java: consumindo API, gravando arquivos e lidando com erros | Alura |
-| Java: aplicando a Orientação a Objetos | Alura |
-| Java: trabalhando com listas e coleções de dados | Alura |
-| Java: criando a sua primeira aplicação | Alura |
-| Spring Boot 3: desenvolva uma API Rest em Java | Alura |
-| TDD e Java: testes automatizados com JUnit | Alura |
-| Mocks em Java: conhecendo o Mockito | Alura |
-| Java COMPLETO Programação Orientada a Objetos + Projetos | Udemy |
-
-</details>
-
-<details>
-<summary><b>🗄️ Banco de dados</b></summary>
-<br/>
-
-| Certificação | Instituição |
-|---|---|
-| SQL com MySQL: manipule e consulte dados | Alura |
-| Comandos DML: manipulação de dados com MySQL | Alura |
-| Consultas SQL: avançando no SQL com MySQL | Alura |
-
-</details>
-
-<details>
-<summary><b>☁️ Cloud e infraestrutura</b></summary>
-<br/>
-
-| Certificação | Instituição |
-|---|---|
-| Formação Começando em Cloud Computing | Alura |
-| Amazon EC2: alta disponibilidade e escalabilidade | Alura |
-| Exam Readiness: AWS Certified Cloud Practitioner | AWS |
-| Linux Onboarding: usando a CLI de forma prática | Alura |
-
-</details>
-
-<details>
-<summary><b>➕ Complementares</b></summary>
-<br/>
-
-| Certificação | Instituição |
-|---|---|
-| Formação Linguagem Kotlin | Alura |
-| Curso Git e GitHub | Workover |
-
-</details>
-
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
-
-<img src="assets/secoes/github-stats.svg" width="100%" alt=""/>
-
-## 📊 GitHub Stats
-
-<details>
-<summary><b>Ver detalhes</b></summary>
-
-<div align="center">
-
-<!-- Cards do github-profile-summary-cards e do streak (demolab): o github-readme-stats.vercel.app público saiu do ar (503). -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=k3vinrich4rd&theme=tokyonight" alt="Contribuições no GitHub mês a mês" width="100%"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=k3vinrich4rd&theme=tokyonight" alt="GitHub Stats" width="49%"/>
-<img src="https://streak-stats.demolab.com/?user=k3vinrich4rd&theme=tokyonight&hide_border=true&background=0d1117&ring=EC7000&fire=EC7000&currStreakLabel=EC7000&sideLabels=003D74" alt="GitHub Streak" width="49%"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=k3vinrich4rd&theme=tokyonight" alt="Linguagens por repositório" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=k3vinrich4rd&theme=tokyonight" alt="Linguagens por commit" width="49%"/>
-
-</div>
-
-<!-- Gerado pelo workflow .github/workflows/snake.yml (branch "output"). -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/profile-season-animate.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/profile-night-rainbow.svg" alt="Meus commits em 3D" />
-</picture>
-
 </details>
 
 <p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
@@ -3323,6 +2521,890 @@ Tem: o GC só recolhe objetos inalcançáveis. Um <code>static Map</code> que nu
 <details><summary>C) Erro de compilação</summary>
 
 ❌ **Ainda não.** Compila e roda; o problema é silencioso, o que o torna mais perigoso num banco.
+
+</details>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/sobre-mim.svg" width="100%" alt=""/>
+
+## 🚀 Sobre mim
+
+<img src="assets/sobre-mim.svg" width="100%" alt="Classe Java Kevin aberta numa IDE, linha por linha"/>
+
+<details>
+<summary><b>📄 Ver como texto (para copiar)</b></summary>
+<br/>
+
+```java
+public class Kevin extends Developer implements AprendizContinuo {
+
+    String nome     = "Kevin Richard";
+    String cidade   = "Osasco, SP";
+    String empresa  = "Zup Innovation (grupo Itaú), 2022–2026";
+    String nivel    = "Junior -> Pleno (em progresso)";
+    String entrada  = "Programa Catalisa - Zup Innovation";
+    String agora    = "aberto a novas oportunidades";
+
+    List<String> foco       = List.of("Java", "Spring Boot", "APIs REST", "JPA/Hibernate", "Testes", "MongoDB");
+    List<String> aprendendo = List.of("AWS", "AI Agents", "Spec-Driven Development", "Skill em IA");
+    String ingles           = "Básico (em desenvolvimento ativo)";
+
+    @Override
+    public String proximoPasso() {
+        return "Dominar o ecossistema Spring, evoluir para Pleno e ampliar meu impacto técnico.";
+    }
+
+    public String mentalidade() {
+        return "Informação e conhecimento nunca são demais.";
+    }
+}
+```
+
+</details>
+
+<a name="-projeto-atual--rkf-bank"></a>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/formacao-e-certificacoes.svg" width="100%" alt=""/>
+
+## 🎓 Formação e certificações
+
+<div align="center">
+  <img src="assets/formacao.svg" width="100%" alt="Formação e certificações em cards por área, com o número de cursos e as instituições"/>
+</div>
+
+<details>
+<summary><b>☕ Java e desenvolvimento backend</b></summary>
+<br/>
+
+| Certificação | Instituição |
+|---|---|
+| Formação Java com Orientação a Objetos | Alura |
+| Java: consumindo API, gravando arquivos e lidando com erros | Alura |
+| Java: aplicando a Orientação a Objetos | Alura |
+| Java: trabalhando com listas e coleções de dados | Alura |
+| Java: criando a sua primeira aplicação | Alura |
+| Spring Boot 3: desenvolva uma API Rest em Java | Alura |
+| TDD e Java: testes automatizados com JUnit | Alura |
+| Mocks em Java: conhecendo o Mockito | Alura |
+| Java COMPLETO Programação Orientada a Objetos + Projetos | Udemy |
+
+</details>
+
+<details>
+<summary><b>🗄️ Banco de dados</b></summary>
+<br/>
+
+| Certificação | Instituição |
+|---|---|
+| SQL com MySQL: manipule e consulte dados | Alura |
+| Comandos DML: manipulação de dados com MySQL | Alura |
+| Consultas SQL: avançando no SQL com MySQL | Alura |
+
+</details>
+
+<details>
+<summary><b>☁️ Cloud e infraestrutura</b></summary>
+<br/>
+
+| Certificação | Instituição |
+|---|---|
+| Formação Começando em Cloud Computing | Alura |
+| Amazon EC2: alta disponibilidade e escalabilidade | Alura |
+| Exam Readiness: AWS Certified Cloud Practitioner | AWS |
+| Linux Onboarding: usando a CLI de forma prática | Alura |
+
+</details>
+
+<details>
+<summary><b>➕ Complementares</b></summary>
+<br/>
+
+| Certificação | Instituição |
+|---|---|
+| Formação Linguagem Kotlin | Alura |
+| Curso Git e GitHub | Workover |
+
+</details>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/estudos-e-pdi.svg" width="100%" alt=""/>
+
+## 📚 Estudos e PDI
+
+> Duas partes: o plano de desenvolvimento do ano e o que estou estudando agora, com o progresso lido da plataforma. Ir direto: [🎯 PDI — Roadmap 2026](#-pdi--roadmap-2026) · [📚 Cursos em andamento](#-cursos-em-andamento)
+
+### 🎯 PDI — Roadmap 2026
+
+> *Objetivo:* consolidar a transição de **Junior para Pleno** com base técnica sólida.
+
+<div align="center">
+  <img src="assets/pdi.svg" width="100%" alt="Pilares do PDI 2026 em cards: Java + Spring, AWS, Agent IA, Spec-Driven Dev e Skill em IA, com o status e o foco de cada um"/>
+</div>
+
+<details>
+<summary><b>📋 Os pilares em tabela</b></summary>
+
+<div align="center">
+
+| Pilar | Status | Foco |
+|---|---|---|
+| ☕ Java + Spring | ![](https://img.shields.io/badge/Em%20andamento-6DB33F?style=flat-square) | Spring Boot, JPA, MongoDB, testes |
+| ☁️ AWS | ![](https://img.shields.io/badge/Em%20estudo-FF9900?style=flat-square) | EC2, S3, Lambda, IAM, Cloud Practitioner |
+| 🤖 Agent IA | ![](https://img.shields.io/badge/Iniciando-412991?style=flat-square) | LLMs, agentes, integração Java + IA |
+| 🧠 Spec-Driven Dev | ![](https://img.shields.io/badge/Iniciando-0D47A1?style=flat-square) | API First, OpenAPI, contratos |
+| 📈 Skill em IA | ![](https://img.shields.io/badge/Iniciando-EC7000?style=flat-square) | Copilot, produtividade técnica com IA |
+
+</div>
+
+</details>
+
+<a name="-️-você-decide-o-que-o-rkf-bank-ganha-depois"></a>
+<a name="️-você-decide-o-que-o-rkf-bank-ganha-depois"></a>
+<a name="-você-decide-o-que-o-rkf-bank-ganha-depois"></a>
+
+#### ✅ Entregue no RKF Bank (produto concluído)
+
+<sub>RKF Bank · projeto de portfólio</sub>
+
+> O RKF Bank, projeto de portfólio, está **completo e em produção** desde **03/11/2026**. Não há fila de novas funcionalidades no momento. Abaixo, o que já existe de fato — fatos do próprio README e do repositório.
+
+| Entrega | O que é | Onde conferir |
+|---|---|---|
+| 🏦 Conta, depósito, saque, transferência e extrato | regras de banco: saldo nunca negativo, transferência atômica, lock otimista (`@Version`) | [site](https://rkfbank.vercel.app) · [código](https://github.com/k3vinrich4rd/rkf_bank) |
+| 🔐 Login JWT + regra de dono | Spring Security como OAuth2 Resource Server, BCrypt, `401`/`403` | [guia técnico](https://github.com/k3vinrich4rd/rkf_bank/blob/develop/backend/README_IMPLEMENTACAO.md) |
+| 🗃️ Flyway V1→V15 + seed | schema versionado; Hibernate só valida | [migrações no projeto](https://github.com/k3vinrich4rd/rkf_bank) |
+| 🧪 **360** testes + Testcontainers | 7 testes no MySQL 8.4 real no CI | badge de testes · CI do backend |
+| 📘 Swagger / OpenAPI | springdoc com botão *Authorize* | [Swagger só leitura](https://rkfbank-api-zncu.onrender.com/swagger-ui.html) |
+| ☁️ Produção no ar | site na Vercel, API no Render, MySQL no Aiven (R$ 0) | [rkfbank.vercel.app](https://rkfbank.vercel.app) |
+| ✅ Já saíram de enquetes antigas | **Testcontainers** e **Swagger / OpenAPI** (entregues e na `main`) | PR #76 · produção 03/11 |
+
+<sub>Produto fechado nessa entrega. Estudos rumo ao Pleno (inglês, mensageria como competência, Spring Professional) ficam no PDI abaixo — sem virar feature nova do RKF.</sub>
+
+<details open>
+<summary><b>📅 Cronograma: do MVP do RKF Bank (projeto de portfólio) ao Pleno</b></summary>
+<br/>
+
+<!-- AUTO:gantt:START -->
+```mermaid
+gantt
+    title Do MVP ao Pleno
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+    section MVP
+    Semana 2 - cliente e conta        :done,    s2, 2026-10-12, 7d
+    Semana 3 - movimentações          :done,    s3, 2026-10-19, 7d
+    Semana 4 - testar e fechar        :done,    s4, 2026-10-26, 4d
+    MVP concluído (PR #76)            :milestone, done, m1, 2026-10-29, 0d
+    section Pleno
+    Flyway                            :done,    f1, 2026-10-15, 2d
+    Spring Security + JWT             :done,    f2, 2026-10-16, 2d
+    Testcontainers                    :done,    f3, 2026-10-20, 4d
+    Swagger                           :done,    f6, 2026-10-21, 3d
+    Fim do N+1 (LAZY e EntityGraph)   :done,    f7, 2026-10-29, 1d
+    Monólito modular (em revisão)     :active,  f8, 2026-10-29, 3d
+    Mensageria (broker no Outbox)     :         f5, after f8, 10d
+```
+<!-- AUTO:gantt:END -->
+
+</details>
+
+<details>
+<summary><b>✅ Checklist público do que falta (sincronizado com o meu Obsidian)</b></summary>
+<br/>
+
+<!-- AUTO:checklist:START -->
+**✔️ Concluído recentemente** <sub>6 entregas</sub>
+- ✅ Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações — 2026-10-29
+- ✅ Fim do N+1 nas listas do ADMIN: `Conta.cliente` e `Usuario.cliente` LAZY + `@EntityGraph`, provado pelo `ConsultasSqlIntegracaoTest` (PR #82) — 2026-10-29
+- ✅ CI do PR #76 verde (teste do limitador dependia da ordem), `/entregar` no Git Flow do time e README com skills, diagnóstico de arquitetura e anotações (PRs #80, #81 e #83) — 2026-10-29
+- ✅ Domínio rico na `Conta` com TDD, threads virtuais, entidades com `equals`/`hashCode` e respostas imutáveis (PRs #77 e #79) — 2026-10-27
+- ✅ Trilhas curtas de teste: visitante em 13 passos, ADMIN em 25 e cliente em 36 (`BACKEND_E2E.md` reescrito), geradas de execução real (83/83; 119/119 no H2 e no MySQL) — 2026-10-26
+- ✅ Dependências do front (TypeScript 6, cn, radix-ui, CI) na develop (PR #69); só o PR #70 develop → main aberto — 2026-10-26
+
+**📜 Histórico do MVP do RKF Bank · projeto de portfólio (concluído · em produção desde 03/11/2026)** `████████████` 13/13
+
+<b>Backend</b> `████████` 3/3
+
+- [x] `GET /contas/{contaId}` (saldo) — contrato 3.1
+- [x] `GET /clientes/{clienteId}/contas` (só ADMIN, contrato 3.2, PR #77) — 2026-10-27
+- [x] Decidir como o usuário acessa a conta sem login (resolvido com o login)
+
+<b>Frontend (Renan)</b> `████████` 5/5
+
+- [x] Abrir conta depois do cadastro
+- [x] Tela da conta (saldo)
+- [x] Telas de depósito, saque e transferência
+- [x] Tela de extrato
+- [x] Tela de login com cookie `httpOnly`
+
+<b>Fechamento do MVP</b> `████████` 5/5
+
+- [x] Publicar: Vercel (site) + Render (API, Docker) + Aiven (MySQL Free), tudo no plano grátis e sem cartão — 2026-11-03 (em 29/10 a decisão tinha sido não publicar)
+- [x] Perfil `prod` + `Dockerfile` testados num MySQL vazio (21/21, smoke 42/42) — 2026-10-26
+- [x] LGPD mínimo: política de privacidade, aceite dos termos e encarregados (Kevin e Renan, termos 2026-10-26) — 2026-10-26
+- [x] Roteiros de aceite prontos: `VISITANTES.md` (público) e o guia da equipe para o Fellipe (PO & QA)
+- [x] ~~Colocar no ar~~ → fora do escopo (portfólio); Docker e perfil `prod` seguem testados no CI
+
+**📏 Rumo ao Pleno (estudos)** `██████████░░` 19/24 passos
+
+- [x] **Flyway** `████████` 6/6
+- [x] **Spring Security + JWT** `████████` 6/6
+- [x] **Testcontainers ✅** `████████` 4/4
+- [x] **Swagger / OpenAPI ✅** `████████` 3/3
+- [ ] **Mensageria** 🔮 <sub>3 a fazer</sub>
+- [ ] **Inglês** <sub>2 a fazer</sub>
+
+**🧹 Débitos técnicos:** 9/18 resolvidos
+
+<sub>🤖 Sincronizado com o checklist do meu Obsidian em 2026-12-01.</sub>
+<!-- AUTO:checklist:END -->
+
+</details>
+
+<details>
+<summary><b>☕ Próximo foco em Spring Professional</b></summary>
+<br/>
+
+- [x] camadas, DTOs, CRUD e validações;
+- [x] exceções customizadas e padrão REST;
+- [x] testes de repositório e lock otimista (RKF Bank);
+- [x] JPA avançado: consultas, N+1 e performance (RKF Bank: LAZY + `@EntityGraph`, medido por teste);
+- [x] autenticação e autorização com JWT / OAuth2 (RKF Bank: Resource Server, perfis e regra de dono);
+- [x] migrações com Flyway e testes de integração com Testcontainers (RKF Bank: V1–V15 e MySQL real no CI);
+- [ ] deploy, perfis e CI/CD até a nuvem.
+
+</details>
+
+<details>
+<summary><b>☁️ AWS — ver detalhes</b></summary>
+<br/>
+
+<p>
+  <img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
+  <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Objetivo-Cloud%20Practitioner-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+</p>
+
+- Infraestrutura como código e provisionamento.
+- Deploy de aplicações Spring Boot na AWS.
+- Arquitetura serverless com Lambda.
+- Preparação para a Cloud Practitioner.
+
+</details>
+
+<details>
+<summary><b>🤖 Agent IA — ver detalhes</b></summary>
+<br/>
+
+<p>
+  <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Java%20%2B%20IA-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+</p>
+
+- Estudo a aplicação prática de **LLMs, agentes e assistentes de IA** no desenvolvimento de software.
+- Foco em conectar IA com backend Java: automação de tarefas, revisão de código e produtividade técnica.
+- Também aprofundo **agentes autônomos**: contexto, restrições, tomada de decisão e uso responsável da IA no dia a dia.
+
+</details>
+
+<details>
+<summary><b>🧠 Spec-Driven Dev — ver detalhes</b></summary>
+<br/>
+
+<p>
+  <img src="https://img.shields.io/badge/Spec--Driven%20Dev-6A1B9A?style=flat-square"/>
+  <img src="https://img.shields.io/badge/API%20First-0D47A1?style=flat-square"/>
+  <img src="https://img.shields.io/badge/OpenAPI%2FSwagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
+</p>
+
+- **Spec-Driven Development (SDD)** é uma abordagem em que especificações estruturadas viram a principal fonte da verdade para orientar agentes e assistentes de IA na geração de código.
+- O código deixa de ser o artefato central e passa a ser consequência de especificações bem escritas, com contexto, regras e limites claros.
+- Isso reduz o **"vibe coding"**: menos soluções improvisadas a partir de prompts vagos, mais guardrails de arquitetura, negócio e dependências.
+- A documentação fica viva: arquivos Markdown como `specs`, `design` e `constitution` são lidos por pessoas e por máquinas.
+- **Vantagens:** mais assertividade, menos desvio de padrão e o dev evoluindo para arquiteto de especificações e revisor crítico.
+- Referências: [SoftDesign](https://www.softdesign.com.br/blog/spec-driven-development/), [Hack the Task](https://hackthetask.com.br/2026/03/20/spec-driven-development-com-claude-code/), [DS Academy](https://blog.dsacademy.com.br/spec-driven-development-a-nova-arquitetura-de-engenharia-de-software-na-era-dos-agentes-de-ia-parte-1/), [DIO](https://www.dio.me/articles/spec-driven-domain-sdd-estruturando-o-desenvolvimento-de-software-na-era-da-ia-generativa-c605bd734d9e), [YouTube 1](https://www.youtube.com/watch?v=8azw00qmfVE&t=122), [YouTube 2](https://www.youtube.com/shorts/ab4UDMayVlo), [YouTube 3](https://www.youtube.com/shorts/_jVLZQUO6lY).
+
+</details>
+
+<details>
+<summary><b>📈 Skill em IA — ver detalhes</b></summary>
+<br/>
+
+<p>
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IA%20Aplicada-EC7000?style=flat-square"/>
+</p>
+
+- Meu objetivo é transformar IA em **alavanca real de produtividade**, não só em geração de código.
+- Isso inclui o uso estratégico de assistentes e agentes em arquitetura, documentação, code review, estudos e refinamento técnico.
+- No RKF Bank, isso virou processo: **11 skills de IA** do time (Claude Code) para implementar explicando, revisar migração, conferir o contrato, varrer CVEs, testar ponta a ponta e entregar seguindo o Git Flow.
+- Faz parte dessa trilha desenvolver comunicação técnica, visão sistêmica e capacidade de revisar criticamente o que a IA produz.
+
+</details>
+
+### 📚 Cursos em andamento
+
+> O que estou estudando agora, com o progresso lido da própria plataforma do curso. Cada capítulo termina com um **desafio entregue no GitHub**, e é a teoria por trás do que eu pratico no [RKF Bank](#-rkf-bank--em-produção).
+
+<!-- AUTO:cursos:START -->
+#### ☕ [Java Spring Professional](https://devsuperior.club/courses/5) · DevSuperior
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/progresso-63%25-EC7000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-3fb950?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-58a6ff?style=for-the-badge"/>
+
+</div>
+
+```mermaid
+flowchart LR
+    C1["① Componentes e<br/>injeção de<br/>dependência<br/>✅ 14/14"] --> C2["② Modelo de domínio<br/>e ORM<br/>✅ 15/15"] --> C3["③ API REST, camadas,<br/>CRUD, exceções,<br/>validações<br/>✅ 23/23"] --> C4["④ JPA, consultas SQL<br/>e JPQL<br/>✅ 38/38"] --> C5["⑤ Login e controle<br/>de acesso<br/>📅 0/34"] --> C6["⑥ Homologação e<br/>implantação com<br/>CI/CD<br/>📅 0/18"]
+    style C1 fill:#1f6f3f,color:#fff
+    style C2 fill:#1f6f3f,color:#fff
+    style C3 fill:#1f6f3f,color:#fff
+    style C4 fill:#1f6f3f,color:#fff
+```
+
+| # | Capítulo | Aulas | Duração | Status | O que entreguei |
+|:-:|---|:-:|:-:|:-:|---|
+| 1 | Componentes e injeção de dependência | 14/14 | 1h26 | ✅ | [Cálculo de pedido](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) com `OrderService` + `ShippingService` injetados pelo Spring |
+| 2 | Modelo de domínio e ORM | 15/15 | 2h17 | ✅ | [Sistema de eventos](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) no H2 e o modelo do [DSCommerce](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) |
+| 3 | API REST, camadas, CRUD, exceções, validações | 23/23 | 3h14 | ✅ | [CRUD de clientes](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) com **10/10** no checklist de correção |
+| 4 | JPA, consultas SQL e JPQL | 38/38 | 6h52 | ✅ | [Consulta vendas](https://github.com/k3vinrich4rd/desafio-consulta-vendas): relatório paginado + sumário por vendedor com JPQL |
+| 5 | Login e controle de acesso | 0/34 | 4h53 | 📅 | DSCommerce completo com login (OAuth2 + JWT) e pedidos |
+| 6 | Homologação e implantação com CI/CD | 0/18 | 2h09 | 📅 | Perfis dev/prod, PostgreSQL no Docker e deploy com CI/CD |
+
+<sub>90 de 142 aulas assistidas</sub>
+
+**📌 Na fila (matriculado, ainda não comecei):** [Java Spring Expert](https://devsuperior.club/courses/6) (206 aulas) · [Java Spring Reference](https://devsuperior.club/courses/7) (151 aulas) · [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) (11 aulas) · [Análise de Requisitos Expert](https://devsuperior.club/courses/10) (50 aulas) · [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) (17 aulas)
+
+<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-01.</sub>
+<!-- AUTO:cursos:END -->
+
+##### 📖 O que aprendi no Java Spring Professional
+
+Formação **Desenvolvedor Moderno · Back end** da [DevSuperior](https://devsuperior.com.br), com o professor Nélio Alves. O projeto do curso, o **DSCommerce**, cresce a cada capítulo.
+
+<details>
+<summary><b>① Componentes e injeção de dependência</b>: por que o Spring cria os objetos por mim</summary>
+<br/>
+
+- Um sistema é feito de **componentes coesos** (uma responsabilidade cada) e **desacoplados**: fica fácil trocar, manter e reaproveitar.
+- **Inversão de controle:** se A depende de B, A não escolhe quem é B. É a analogia do carro: a bateria encaixa fora do motor, então dá para trocá-la sem abrir o motor.
+- **Injeção de dependência** por construtor, `set` ou container. No Spring são dois passos: registrar (`@Service`) e declarar a dependência; o framework instancia, resolve e reaproveita.
+
+**Desafio:** total do pedido = valor − desconto + frete (R$ 20 abaixo de R$ 100, R$ 12 até R$ 200, grátis acima). `OrderService.total()` pede o frete ao `ShippingService.shipment()`, recebido pelo construtor.
+
+</details>
+
+<details>
+<summary><b>② Modelo de domínio e ORM</b>: do diagrama às tabelas com JPA</summary>
+<br/>
+
+- Perfil `test` com **H2** em memória, `h2-console` e `open-in-view=false`.
+- Relacionamentos: `@ManyToOne`/`@OneToMany`, `@OneToOne` com `@MapsId` (Order ↔ Payment), `@ManyToMany` com `@JoinTable` (Product ↔ Category).
+- **N-N com dados próprios:** classe de associação com chave composta `@EmbeddedId` (`OrderItem` com quantidade e preço).
+- Seed com `import.sql`.
+
+```mermaid
+erDiagram
+    USER ||--o{ ORDER : "client"
+    ORDER ||--o| PAYMENT : "MapsId"
+    ORDER ||--|{ ORDER_ITEM : "items"
+    PRODUCT ||--o{ ORDER_ITEM : "items"
+    PRODUCT }o--o{ CATEGORY : "tb_product_category"
+```
+
+**Desafio:** sistema de eventos acadêmicos (atividades divididas em blocos de horário, categorias e participantes) criado e populado no H2.
+
+</details>
+
+<details>
+<summary><b>③ API REST, camadas, CRUD, exceções e validações</b>: a API de mercado</summary>
+<br/>
+
+- **REST:** recurso pelo nome (`GET /products/1`) e ação no verbo HTTP, nunca na rota (`POST /products`, e não `/insertProduct`).
+- **Camadas:** Controller (requisição) → Service (operação com sentido de negócio, `@Transactional`) → Repository (acesso ao banco).
+- **DTO** para projeção, segurança e economia de tráfego. Regra de ouro: nunca colocar uma entity dentro de um DTO.
+- **Erros centralizados** com `@ControllerAdvice`: 404 para recurso inexistente e 422 com uma mensagem por campo (Bean Validation).
+
+**Desafio:** CRUD completo de clientes com busca paginada (`?page=0&size=6&sort=name`), seed de 10 clientes, 404 e 422 com `@NotBlank` e `@PastOrPresent`.
+
+</details>
+
+<details>
+<summary><b>④ JPA, consultas SQL e JPQL</b>: em andamento</summary>
+<br/>
+
+- Sessão JPA e estados da entidade (*transient → managed → detached/removed*).
+- Salvar associados **para-um** (só o id no JSON) e **para-muitos** (um `getReferenceById` por item, um proxy sem `SELECT`).
+- **EAGER × LAZY:** relacionamento para-um carrega junto (EAGER), para-muitos só quando acessado (LAZY). No RKF Bank, `Conta.cliente` virou **LAZY** (a regra de dono só lê o id, que o proxy já tem) e as listas do ADMIN buscam o associado junto com `@EntityGraph`: antes, `GET /contas` fazia 7 consultas com 5 contas e 17 com 15 (N+1); agora o número é constante.
+- O grande vilão da JPA são as idas e voltas desnecessárias ao banco (**N+1**). A saída é usar `JOIN FETCH` ou, melhor ainda, consultas customizadas.
+
+```mermaid
+flowchart LR
+    Q["buscar entidade"] --> T{"relacionamento"}
+    T -->|"para-um"| E["EAGER: vem junto"]
+    T -->|"para-muitos"| L["LAZY: proxy"]
+    L -->|"acesso em loop"| N["N+1 consultas"]
+    N -->|"JOIN FETCH ou consulta customizada"| OK["1 consulta"]
+```
+
+- `@Transactional` e `open-in-view=false`; query methods, **JPQL** e SQL nativo, com estudos de caso do beecrowd no PostgreSQL.
+- No DSCommerce: busca de produtos por nome e consultas paginadas sem lentidão (`countQuery`).
+
+</details>
+
+<details>
+<summary><b>⑤ Login e controle de acesso</b>: próximo capítulo</summary>
+<br/>
+
+- Login com credenciais devolvendo um **token JWT** (OAuth2, *password grant*); sem token **401**, sem permissão **403**.
+- Spring Security: `User`–`Role`, senha com **BCrypt**, `UserDetailsService`, *Authorization server* e *Resource server*.
+- `@PreAuthorize` por perfil, usuário logado em `GET /users/me` e regra "o próprio cliente ou ADMIN" nos pedidos.
+- Desafio: o DSCommerce completo, com no mínimo 12 commits no GitHub.
+
+</details>
+
+<details>
+<summary><b>⑥ Homologação e implantação com CI/CD</b>: capítulo final</summary>
+<br/>
+
+- Perfis `test` (H2), `dev` (PostgreSQL + pgAdmin no Docker) e `prod`.
+- Deploy com CI/CD no Railway e no Heroku, com CORS configurado por variável de ambiente.
+
+</details>
+
+<sub>🧠 O resumo completo de cada PDF do curso está no meu segundo cérebro (Obsidian), ligado às notas de Spring que alimentam a <a href="#-junior--pleno--onde-estou">régua Junior → Pleno</a>.</sub>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/trajetoria.svg" width="100%" alt=""/>
+
+## 🧭 Trajetória
+
+<!-- História em cenas gerada por scripts/svgs.mjs com os números do progresso.json. -->
+<img src="assets/historia.svg" width="100%" alt="Minha história em cenas: 2022 Programa Catalisa, 2023 Kotlin e testes, 2024 Spring Boot Essentials, 2025 Formação Spring Professional, 2026 RKF Bank, agora rumo ao Pleno"/>
+
+<img align="right" width="300" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=k3vinrich4rd&theme=tokyonight" alt="Linguagens"/>
+
+> 24 anos. Osasco, SP. Dev Junior. Sempre estudando. Sempre evoluindo.
+
+<details>
+<summary><b>🧭 Ler a trajetória completa</b> · Catalisa 2022 → Zup Innovation → RKF Bank e Barbearia Altas Horas (clique para abrir)</summary>
+<br/>
+
+Tenho 24 anos, sou homem negro, pessoa com deficiência física e moro em Osasco, SP.
+
+Entrei na tecnologia pelo **[Programa Catalisa](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** da **Zup Innovation**. Por mais de 4 anos fui **Desenvolvedor de Software Junior na Zup** (2022–2026), empresa do grupo **[Itaú](https://www.itau.com.br/)**, e prestei serviço para o maior banco privado do Brasil. Hoje estou **aberto a oportunidades** como Desenvolvedor Java e estudo todos os dias para chegar ao nível **Pleno**.
+
+> *Conhecimento não tem teto. Código não tem limite. Só tem próximo nível.*
+
+<br clear="right"/>
+
+<details>
+<summary><b>📍 De onde eu codo (mapa interativo — arraste e dê zoom)</b></summary>
+<br/>
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Osasco, SP",
+        "description": "Kevin Richard — Java Backend Developer",
+        "marker-color": "#EC7000",
+        "marker-size": "large",
+        "marker-symbol": "rocket"
+      },
+      "geometry": { "type": "Point", "coordinates": [-46.7917, -23.5329] }
+    }
+  ]
+}
+```
+
+</details>
+
+<details>
+<summary><b>📅 Ver minha linha do tempo no GitHub (2022 → 2026)</b></summary>
+<br/>
+
+Cada fase abaixo tem repositórios públicos como evidência.
+
+```mermaid
+timeline
+    title De exercícios de lógica a uma aplicação bancária completa
+    2022 : Programa Catalisa (Zup)
+         : Lógica, POO e SOLID (OCP / SRP)
+         : Design Patterns - Factory e State
+         : Spring Boot, Validation e relacionamentos JPA
+         : Testes com Mockito, MockMvc e TDD
+         : Spring Security e criptografia de senhas
+    2023 : Kotlin + Spring Boot (BookMarket)
+         : Testes automatizados e Mockito (Alura)
+         : Spring Boot 3
+    2024 : Spring Boot Essentials (DevDojo)
+         : API REST de cadastro de estudantes
+    2025 : Formação Spring Professional (DevSuperior)
+         : Injeção de dependência e componentes
+         : Projetos colaborativos (LkBank)
+    2026 : Java 25 + Spring Boot 4
+         : Workshops JPA e MongoDB
+         : CRUD DevSuperior (10/10)
+         : RKF Bank - backend completo com CI, testes e logs
+         : Flyway e Spring Security + JWT no RKF Bank
+         : TDD no domínio, MySQL real nos testes e fim do N+1
+```
+
+</details>
+
+### 🔀 2022 × 2026: o mesmo saque, quatro anos depois
+
+> Em 2022, no Catalisa, eu fiz um "banco" pela primeira vez. Em 2026, fiz de novo no RKF Bank. Antes de abrir, tente achar **3 problemas** no código de 2022. 🕵️
+
+<details>
+<summary><b>📼 2022 — <a href="https://github.com/k3vinrich4rd/ContaBancariaSpring">ContaBancariaSpring</a> (clique para ver)</b></summary>
+<br/>
+
+```java
+public class Saque implements CalculoContaBancaria {
+    @Override
+    public BigDecimal calculoDeTransacoes(ContaBancariaModel conta) {
+        return conta.getValorAtualDaConta()
+                .subtract(new BigDecimal(String.valueOf(conta.getValorFonercidoSaqueDeposito())));
+    }
+}
+// e no service: o saldo e o valor do saque vêm no MESMO corpo da requisição
+contaBancariaModel.setValorFinal(resultado);
+return contaBancariaRepository.save(contaBancariaModel);
+```
+
+</details>
+
+<details>
+<summary><b>🏦 2026 — <a href="https://github.com/k3vinrich4rd/rkf_bank">RKF Bank</a> (clique para ver)</b></summary>
+<br/>
+
+```java
+@Transactional
+public void sacar(UUID contaId, SaqueRequestDto request, UsuarioLogado usuario) {
+    Conta conta = buscarDoDono(contaId, usuario);          // 404 se não existe, 403 se não é sua
+    BigDecimal valor = validarValor(request.valor());      // 422 (VALOR_INVALIDO) se for zero ou negativo
+
+    conta.sacar(valor);              // a regra mora na Conta (TDD): sem saldo, 422 SALDO_INSUFICIENTE
+    contaRepository.save(conta);     // @Version na Conta: duas operações ao mesmo tempo, a segunda leva 409
+    salvarLancamento(TipoLancamentoEnum.SAQUE, valor, conta.getId(), null, request.descricao());
+}
+
+// Conta.java: domínio rico, coberto pelo ContaTest antes do código existir (vermelho → verde → refatorar)
+public void sacar(BigDecimal valor) {
+    exigirValorPositivo(valor);
+    if (saldo.compareTo(valor) < 0) {
+        throw new RegraNegocioException(CodigoErroEnum.SALDO_INSUFICIENTE);
+    }
+    saldo = saldo.subtract(valor);
+}
+```
+
+</details>
+
+<details>
+<summary><b>✅ Gabarito: o que mudou (abra depois de tentar)</b></summary>
+<br/>
+
+| Problema em 2022 | Como resolvi em 2026 |
+|---|---|
+| 💸 O **cliente mandava o próprio saldo** no JSON; bastava escrever um saldo maior | o saldo só existe no banco; a requisição traz apenas o valor |
+| 🕳️ **Saldo podia ficar negativo**: não havia regra nenhuma | `Saldo insuficiente` vira `422` antes de debitar |
+| 🔓 **Qualquer pessoa mexia em qualquer conta**: não havia login | JWT + regra de dono: conta de outro cliente vira `403` |
+| ➖ Valor **zero ou negativo** passava (e um saque negativo era um depósito!) | `validarValor` recusa com `422` |
+| 🏃 Dois saques ao mesmo tempo **sobrescreviam** um ao outro | `@Transactional` + lock otimista com `@Version` → `409` |
+| 🧾 Nenhum **histórico**: o valor final só substituía o anterior | cada saque gera um lançamento no extrato |
+| 🔇 Sem log nem teste do caminho de erro | log com `X-Request-Id` e 360 testes automatizados |
+
+<sub>Quantos você achou? Conta pra mim no <a href="#️-livro-de-visitas">livro de visitas</a>. 😄</sub>
+
+</details>
+
+</details>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/escolha-a-sua-trilha.svg" width="100%" alt=""/>
+
+## 🎮 Escolha a sua trilha
+
+> Clique na trilha que mais combina com você. Cada uma abre um caminho diferente pelo meu perfil.
+> 👇 Os botões abrem e fecham.
+
+<details>
+<summary><img src="assets/botoes/trilha-recrutador.svg" height="64" alt="🧑‍💼 Sou recrutador(a) e tenho 1 minuto"/></summary>
+<br/>
+
+<!-- AUTO:recrutador:START -->
+| Pergunta | Resposta rápida |
+|---|---|
+| Quem é? | Dev **Java backend**, **4+ anos na Zup Innovation** (serviço para o **Itaú**, 2022–2026), em transição para **Pleno** e **aberto a novas oportunidades** (**13/15** competências já praticadas) |
+| Em produção? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
+| Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
+| Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
+| O que está estudando? | inglês → mensageria |
+| Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com) |
+<!-- AUTO:recrutador:END -->
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/botoes/linkedin.svg" alt="📩 Vamos conversar? Chamar no LinkedIn" height="46"/></a>
+  <a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="assets/botoes/email.svg" alt="✉️ Enviar e-mail" height="46"/></a>
+</p>
+
+<details>
+<summary>👉 Quero ver evidências</summary>
+<br/>
+
+- Régua de competências com evidência por projeto: [📈 Junior → Pleno](#-junior--pleno--onde-estou)
+- Regras de negócio e qualidade do RKF Bank · projeto de portfólio: [🏦 Projeto atual](#-rkf-bank--em-produção)
+- Perguntas técnicas respondidas: [💬 Pergunte ao Kevin](#-pergunte-ao-kevin)
+
+</details>
+
+</details>
+
+<details>
+<summary><img src="assets/botoes/trilha-dev.svg" height="64" alt="👩‍💻 Sou dev e quero ver código"/></summary>
+<br/>
+
+Sugestão de leitura, do mais simples ao mais completo:
+
+1. 🪪 **[cpf-utils](https://github.com/k3vinrich4rd/cpf-utils)**: algoritmo do CPF em Java puro.
+2. 👥 **[CRUD de Clientes](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes)**: API em camadas com validação e paginação.
+3. 🌐 **[Workshop JPA](https://github.com/k3vinrich4rd/workshop-springboot4-jpa)**: todos os relacionamentos JPA e chave composta.
+4. 📚 **[BookMarket](https://github.com/k3vinrich4rd/BookMarket)**: Kotlin, Spring Security e eventos de domínio.
+5. 🏦 **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: transações, lock otimista, Flyway, Spring Security + JWT, logs com `X-Request-Id`, testes `@DataJpaTest` e CI com CodeQL.
+6. ✂️ **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: o passo seguinte. Monólito modular (Spring Modulith), concorrência resolvida no PostgreSQL, Resource Server com refresh rotativo, RAG da documentação com Spring AI, e cada fatia especificada antes do código.
+
+<details>
+<summary>👉 Onde olhar primeiro no RKF Bank · projeto de portfólio</summary>
+<br/>
+
+| Arquivo | Por que é interessante |
+|---|---|
+| `services/ContaService.java` | transferência atômica, validação de saldo e regra de dono (404 → 403 → 422) |
+| `config/ConfiguracaoSeguranca.java` | `SecurityFilterChain`, JWT HS256 com algoritmo fixo e BCrypt |
+| `resources/db/migration/` | Flyway: `V1`–`V15`, uma tabela por versão e cada evolução numa versão nova (idempotência, LGPD, limite de login, refresh token), com callbacks de seed |
+| `entities/Conta.java` | `@Version` para lock otimista |
+| `controllers/handlers/TratadorGlobalDeErros.java` | cada exceção vira o status certo, com o `codigo` do `CodigoErroEnum` |
+| `config/FiltroLogRequisicao.java` | `X-Request-Id` em todos os logs, com proteção contra log forjado |
+| `repositories/*Test.java` | testes de JPA de verdade: consultas, constraints, `@Version` e a prova de que a conta **não** se apaga (o extrato sobrevive) |
+| `ConsultasSqlIntegracaoTest.java` | conta as consultas do Hibernate: as listas do ADMIN fazem o mesmo número de SQL com 5 ou 15 linhas (sem N+1) |
+
+</details>
+
+</details>
+
+<details>
+<summary><img src="assets/botoes/trilha-iniciante.svg" height="64" alt="🌱 Também estou começando na área"/></summary>
+<br/>
+
+Eu comecei pelo **Programa Catalisa** da Zup em 2022, com exercícios de lógica. O caminho que funcionou para mim:
+
+```mermaid
+flowchart LR
+    A[Lógica e<br/>exercícios] --> B[POO e<br/>SOLID] --> C[Spring Boot<br/>CRUD] --> D[JPA e<br/>relacionamentos] --> E[Testes com<br/>Mockito] --> F[Projeto real<br/>com CI]
+```
+
+Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 criei 53 repositórios; em 2026, 4. E os de 2026 contam muito mais sobre mim.
+
+</details>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/ao-vivo.svg" width="100%" alt=""/>
+
+## 📡 Ao vivo
+
+> Esta seção se atualiza sozinha. Cada commit que eu faço alimenta o meu Obsidian, que alimenta este README. 🤖
+
+<!-- Pulso gerado por scripts/svgs.mjs a partir do calendário público de contribuições, a cada 6 horas. -->
+<img src="assets/pulso.svg" width="100%" alt="Pulso das últimas semanas: mapa de calor de contribuições, dias seguidos, contribuições em 7 e 30 dias e último commit"/>
+
+<div align="center">
+
+<!-- AUTO:status:START -->
+<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=EC7000&style=flat-square"/>
+<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=3fb950&style=flat-square&logo=junit5&logoColor=white"/>
+<img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=003D74&style=flat-square"/>
+<img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=6A1B9A&style=flat-square"/>
+<!-- AUTO:status:END -->
+
+</div>
+
+<!-- AUTO:agora:START -->
+**🔥 Esta semana**
+
+- 🔨 Revisar a branch `refactor/monolito-modular`
+- 🎯 Foco de estudo: **inglês**
+- ✅ Última entrega: Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações — 2026-10-29
+<!-- AUTO:agora:END -->
+
+<!-- AUTO:dica:START -->
+> 💡 **Dica do dia: `Pageable`**  
+> Receba Pageable no controller e o Spring monta page, size e sort direto da URL.  
+> <sub>Muda todo dia sozinha · 17/20</sub>
+<!-- AUTO:dica:END -->
+
+<!-- A cobrinha é gerada pelo workflow .github/workflows/snake.yml deste repositório (branch "output"). -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/snake.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/snake-dark.svg" alt="Cobrinha comendo o meu gráfico de commits" />
+</picture>
+
+<details>
+<summary><b>⚡ Meus últimos commits</b></summary>
+<br/>
+
+<!-- AUTO:atividade:START -->
+| | Repositório | Commit | Quando |
+|:-:|---|---|---|
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`0f00dfb`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/0f00dfb574d8318161c9830d7b62c7b1e8da952a) fix(site): novo recorte da foto do salão em "Onde estamos" | ontem |
+| 🎨 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`d178a47`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/d178a4778d307f1196f6eb4671203421e63d6e97) style(e2e): prettier no RF-3 | ontem |
+| 📝 | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`664c4f0`](https://github.com/k3vinrich4rd/cpf-utils/commit/664c4f02c74492d8e520af9514600e4e2f7bee4c) docs(readme): adiciona Por que existe e O que aprendi | há 23 dias |
+| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`8510d19`](https://github.com/k3vinrich4rd/rkf_bank/commit/8510d19697631c6fda2f728aaa4803462ef4a1c5) docs(readme): bloco de revisão técnica em 2 minutos no topo | há 26 dias |
+| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`4558293`](https://github.com/k3vinrich4rd/rkf_bank/commit/4558293c34c59e797d417b723ac8877ffa1aacd2) docs(deploy): checagem diária de integridade da produção | há 29 dias |
+| ♻️ | [`dscommerce`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) | [`f430211`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM/commit/f430211de74e8756ebb6520b13b52ea0bae60578) refactor: renomeia OrdemItem para OrderItem | 28/10/2026 |
+| 📝 | [`dscommerce`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) | [`0849493`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM/commit/0849493f006f8569a3c9a93e9578c3ba795d6921) docs: adiciona README com modelo de dominio, endpoints e exemplos reais | 15/10/2026 |
+| • | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`68de4a9`](https://github.com/k3vinrich4rd/cpf-utils/commit/68de4a91b903988d82c6cddc349121e0c9b9093d) Update README.md | 30/06/2025 |
+
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 02/12 às 15:26</sub>
+<!-- AUTO:atividade:END -->
+
+</details>
+
+<details>
+<summary><b>📓 Diário de bordo: o que cada entrega me ensinou</b></summary>
+<br/>
+
+<!-- AUTO:diario:START -->
+| Quando | Onde | O que eu aprendi |
+|---|---|---|
+| 2026-11-03 | PRs #100 e #102 (develop) + #101 `develop` → `main` (aguardando merge) | plano grátis exige escolher o plano à mão: o Aiven sugeria Developer (US$ 5) e Professional (US$ 300); segredo nunca passa pela IA (quem cola a senha do banco e gera o JWT é o dono da conta) |
+| 2026-10-29 | PR #76 release `develop` → `main` (mergeado pelo Renan) | a main só recebe o que passou pela revisão do outro: o CI verde do PR de release é o resumo de todos os PRs da semana |
+| 2026-10-29 | PR #82 `perf/carregamento-lazy` | medir antes de otimizar: o EAGER padrão do para-um fazia N+1 em `/contas` (7 → 17 consultas de 5 para 15 contas); depois, número constante |
+| 2026-10-29 | PR #80 (CI do PR #76) + PRs #81 e #83 (README) | teste que depende da ordem é bug: o H2 compartilhado guardava os logins errados de outro teste; reproduzir com `-Dsurefire.runOrder` antes de corrigir |
+| 2026-10-29 | branch `refactor/monolito-modular` (em revisão, fora da develop) | trocar a arquitetura sem mudar comportamento: mover primeiro com os testes verdes, depois uma peça por commit, e deixar o ArchUnit achar os acoplamentos |
+<!-- AUTO:diario:END -->
+
+</details>
+
+```mermaid
+flowchart LR
+    A["💻 git commit<br/>em qualquer projeto"] -->|hook post-commit| B["🧠 Obsidian<br/>diário + nota do projeto"]
+    B -->|régua, checklist, testes| C["📦 progresso.json"]
+    C -->|git push| D["⚙️ GitHub Actions<br/>a cada 6h"]
+    D --> E["🌐 este README<br/>banner, gráficos, cobrinha"]
+    click E "https://github.com/k3vinrich4rd" _blank
+```
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/ultimos-commits-e-metas.svg" width="100%" alt=""/>
+
+## ⏱️ Últimos commits e metas
+
+> Atualizada todo dia pela minha rotina de automação, mesmo com o meu PC desligado: o último commit de cada projeto público e o andamento das minhas metas, marco a marco.
+
+<!-- ULTIMOS-COMMITS:START -->
+| | Projeto | Último commit | Data |
+|:-:|---|---|---|
+| 📦 | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`664c4f0`](https://github.com/k3vinrich4rd/cpf-utils/commit/664c4f02c74492d8e520af9514600e4e2f7bee4c) docs(readme): adiciona Por que existe e O que aprendi | 09/11/2026 |
+| 📦 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`8510d19`](https://github.com/k3vinrich4rd/rkf_bank/commit/8510d19697631c6fda2f728aaa4803462ef4a1c5) docs(readme): bloco de revisão técnica em 2 minutos no topo | 06/11/2026 |
+| 📦 | [`JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) | [`f430211`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM/commit/f430211de74e8756ebb6520b13b52ea0bae60578) refactor: renomeia OrdemItem para OrderItem | 28/10/2026 |
+| 📦 | [`desafio-devsuperior-componentes-injecao-dependencia`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) | [`4997708`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia/commit/4997708166e270a54829b3ea94912378a03fa100) revert: main volta a ter so o desafio de componentes (o ORM foi para desafio-dev | 28/10/2026 |
+| 📦 | [`desafio-devsuperior-crud-clientes`](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) | [`9b0eb79`](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes/commit/9b0eb794bf407bdbe22af1196065717ef72591a9) feat: implementando correcao sugerida no feedback | 05/10/2026 |
+| 📦 | [`workshop-springboot4-mongodb`](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb) | [`ecad5ce`](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb/commit/ecad5cec16d1f5ef7b606e6f8b5daf5ce74ade25) feat: Implementando ajustes no projeto | 15/09/2026 |
+| 📦 | [`Curso-Java-COMPLETO-Programa-o-Orientada-a-Objetos-Projetos`](https://github.com/k3vinrich4rd/Curso-Java-COMPLETO-Programa-o-Orientada-a-Objetos-Projetos) | [`9b33db9`](https://github.com/k3vinrich4rd/Curso-Java-COMPLETO-Programa-o-Orientada-a-Objetos-Projetos/commit/9b33db9d76858e15d3bd1d01e8fb610ebe997f69) feat: implementando mudanças de organização | 31/08/2026 |
+| 📦 | [`desafio-devsuperior-modelo-orm`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) | [`757f944`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm/commit/757f944837b07f090ea785449adbc2b0e28cd45e) docs: atualiza informações do README | 27/10/2025 |
+
+<sub>🤖 Atualizado em 13/11/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
+<!-- ULTIMOS-COMMITS:END -->
+
+### 🎯 Metas em andamento: Java + AWS + IA em conjunto
+
+<!-- METAS:START -->
+<p align="center"><img src="https://img.shields.io/badge/Java%20%2B%20AWS%20%2B%20IA-em%20conjunto-EC7000?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+<h3 align="center">☕ Java</h3>
+<p align="center"><img src="https://img.shields.io/badge/63%25-EC7000?style=for-the-badge" alt="63%"/><br/><img src="assets/metas/java.svg" width="100%" alt="Barra de progresso de Java"/></p>
+
+<img src="https://img.shields.io/badge/63%25-EC7000?style=flat-square" alt="63%"/> <a href="https://devsuperior.club/courses/5/lessons?lessonId=248">Java Spring Professional</a> · DevSuperior<br/><sub>atualizado em 01/12/2026</sub><br/><sub>📚 4/5 capítulos fechados</sub><br/><sub>✅ Componentes e injeção de dependência <code>14/14</code></sub><br/><sub>✅ Modelo de domínio e ORM <code>15/15</code></sub><br/><sub>✅ API REST, camadas, CRUD, exceções, validações <code>23/23</code></sub><br/><sub>✅ JPA, consultas SQL e JPQL <code>38/38</code></sub><br/><sub>⬜ Login e controle de acesso <code>0/34</code></sub><br/><sub>⬜ Homologação e implantação com CI/CD (opcional) <code>0/18</code></sub><br/><br/>
+<img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=flat-square" alt="a atualizar"/> Java Spring Expert · DevSuperior
+
+</td>
+<td valign="top" width="33%">
+
+<h3 align="center">☁️ AWS</h3>
+<p align="center"><img src="https://img.shields.io/badge/0%25-8b949e?style=for-the-badge" alt="0%"/><br/><img src="assets/metas/aws.svg" width="100%" alt="Barra de progresso de AWS"/></p>
+
+<img src="https://img.shields.io/badge/0%25-8b949e?style=flat-square" alt="0%"/> <a href="https://www.udemy.com/course/aws-na-pratica/learn/lecture/23121466?start=75#overview">AWS na Prática</a> · Udemy<br/><sub>atualizado em 04/11/2026</sub>
+
+</td>
+<td valign="top" width="33%">
+
+<h3 align="center">🤖 IA</h3>
+<p align="center"><img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=for-the-badge" alt="a atualizar"/><br/><img src="assets/metas/ia.svg" width="100%" alt="Barra de progresso de IA"/></p>
+
+<img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=flat-square" alt="a atualizar"/> <a href="https://www.udemy.com/course/inteligencia-artificial-para-iniciantes/">Formação Inteligência Artificial: Do Zero ao Avançado (2026)</a> · Udemy
+
+</td>
+</tr>
+</table>
+
+<sub>🎯 Cada meta é medida pelo progresso real dos cursos dela (média dos cursos com porcentagem registrada); "a atualizar" = curso sem porcentagem registrada ainda. Nada sobe sozinho · dados de 2026-12-01</sub>
+<!-- METAS:END -->
+
+<sub>📓 Um resumo por dia em <a href="diario/">diario/</a> · tudo isso também em <a href="progresso.md">progresso.md</a></sub>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+
+<img src="assets/secoes/github-stats.svg" width="100%" alt=""/>
+
+## 📊 GitHub Stats
+
+<details>
+<summary><b>Ver detalhes</b></summary>
+
+<div align="center">
+
+<!-- Cards do github-profile-summary-cards e do streak (demolab): o github-readme-stats.vercel.app público saiu do ar (503). -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=k3vinrich4rd&theme=tokyonight" alt="Contribuições no GitHub mês a mês" width="100%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=k3vinrich4rd&theme=tokyonight" alt="GitHub Stats" width="49%"/>
+<img src="https://streak-stats.demolab.com/?user=k3vinrich4rd&theme=tokyonight&hide_border=true&background=0d1117&ring=EC7000&fire=EC7000&currStreakLabel=EC7000&sideLabels=003D74" alt="GitHub Streak" width="49%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=k3vinrich4rd&theme=tokyonight" alt="Linguagens por repositório" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=k3vinrich4rd&theme=tokyonight" alt="Linguagens por commit" width="49%"/>
+
+</div>
+
+<!-- Gerado pelo workflow .github/workflows/snake.yml (branch "output"). -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/profile-season-animate.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/profile-night-rainbow.svg" alt="Meus commits em 3D" />
+</picture>
 
 </details>
 

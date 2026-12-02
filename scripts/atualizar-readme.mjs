@@ -764,7 +764,8 @@ try {
 
 const anoAtual = Number(new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }).slice(0, 4));
 const totalRepos = Number(/Meus (\d+) repositórios/.exec(readme)?.[1] ?? 0);
-const formacao = readme.slice(readme.indexOf('## 🎓 Formação'));
+// Só a seção de Formação: a ordem das seções mudou e o corte evita contar tabelas de outras seções.
+const formacao = readme.slice(readme.indexOf('## 🎓 Formação')).split('\n## ')[0];
 const certificacoes = (formacao.match(/^\| (?!Certificação|---)[^|]+\| [^|]+\|$/gm) ?? []).length;
 const estudos = p.estudos ?? [];
 const classeKevin = /## 🚀 Sobre mim[\s\S]*?```java\n([\s\S]*?)\n```/.exec(readme)?.[1].split('\n') ?? [];

@@ -30,7 +30,7 @@ function painel(curso) {
     .map((c, i) => (c.feitas >= c.total ? `    style C${i + 1} fill:#1f6f3f,color:#fff` : c.feitas > 0 ? `    style C${i + 1} fill:#9a6700,color:#fff` : null))
     .filter(Boolean);
   const tabela = caps.map((c, i) => `| ${i + 1} | ${c.nome} | ${c.feitas}/${c.total} | ${c.duracao ?? ''} | ${status(c)} | ${c.entrega ?? ''} |`);
-  return `### ${curso.progresso >= 100 ? '✅' : '☕'} [${curso.nome}](${curso.url}) · ${curso.plataforma}
+  return `#### ${curso.progresso >= 100 ? '✅' : '☕'} [${curso.nome}](${curso.url}) · ${curso.plataforma}
 
 <div align="center">
 
