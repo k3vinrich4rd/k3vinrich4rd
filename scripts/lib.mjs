@@ -1,4 +1,6 @@
 // Funções compartilhadas pelos scripts de automação do perfil.
+// Como executar: não roda sozinho; é importado pelos outros scripts (scripts/ e automacao/).
+// Rodado por: qualquer script que o importe (Actions ou à mão).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

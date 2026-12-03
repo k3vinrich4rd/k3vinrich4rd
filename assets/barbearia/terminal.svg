@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360" role="img" aria-label="Terminal rodando os testes da Barbearia Altas Horas: 673 testes no backend com PostgreSQL real, 319 no front e 77 E2E, 0 falhas">
+  <style>
+    .t { font-family: Consolas, 'Fira Code', Menlo, 'Courier New', monospace; font-size: 15px; fill: #c9d1d9; }
+    .p { fill: #D4AF37; font-weight: bold; }
+    .ok { fill: #3fb950; font-weight: bold; }
+    .dim { fill: #8b949e; }
+    .info { fill: #58a6ff; }
+    .l { opacity: 0; animation: show 0.01s forwards; }
+    @keyframes show { to { opacity: 1; } }
+    .typing { clip-path: inset(0 100% 0 0); animation: type 1.2s steps(14) 0.4s forwards; }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .bar { animation: grow 3.2s ease-out 1.8s forwards; transform-origin: left; transform: scaleX(0); }
+    @keyframes grow { to { transform: scaleX(1); } }
+  </style>
+
+  <rect width="820" height="360" rx="12" fill="#0A0A0A" stroke="#30363d"/>
+  <rect width="820" height="36" rx="12" fill="#161b22"/>
+  <rect y="24" width="820" height="12" fill="#161b22"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text x="410" y="23" text-anchor="middle" class="t dim" font-size="13">kevin@dev: ~/barbearia-altas-horas/backend — bash</text>
+
+  <text x="24" y="70" class="t"><tspan class="p">➜ </tspan><tspan class="info">backend</tspan> <tspan class="typing">./mvnw verify</tspan></text>
+
+  <text x="24" y="100" class="t dim l" style="animation-delay:1.8s">&gt;&gt;&gt; Subindo PostgreSQL real (Testcontainers)...</text>
+  <text x="24" y="124" class="t l" style="animation-delay:2.3s">&gt;&gt;&gt; PostgreSQL <tspan class="ok">healthy!</tspan> Flyway aplicado</text>
+  <text x="24" y="148" class="t dim l" style="animation-delay:2.8s">&gt;&gt;&gt; Rodando os testes do backend</text>
+
+  <rect x="24" y="162" width="772" height="10" rx="5" fill="#21262d" class="l" style="animation-delay:1.8s"/>
+  <rect x="24" y="162" width="772" height="10" rx="5" fill="#D4AF37" class="bar"/>
+
+  <text x="24" y="198" class="t l" style="animation-delay:3.3s"><tspan class="ok">✔</tspan> CalculadoraDeHorariosTest · ExpedienteDoDiaTest <tspan class="dim">regra dos horários</tspan></text>
+  <text x="24" y="222" class="t l" style="animation-delay:3.8s"><tspan class="ok">✔</tspan> SobreposicaoConstraintIT · ConcorrenciaReservaIT <tspan class="dim">EXCLUDE no banco</tspan></text>
+  <text x="24" y="246" class="t l" style="animation-delay:4.3s"><tspan class="ok">✔</tspan> WebhookIT · CobrancaIdempotenciaIT            <tspan class="dim">pagamento idempotente</tspan></text>
+  <text x="24" y="270" class="t l" style="animation-delay:4.8s"><tspan class="ok">✔</tspan> ModulithTest · ArquiteturaTest                <tspan class="dim">fronteiras dos módulos</tspan></text>
+
+  <text x="24" y="306" class="t l" style="animation-delay:5.4s">[INFO] backend: <tspan class="ok">673</tspan> · front (Vitest): <tspan class="ok">319</tspan> · E2E (Playwright): <tspan class="ok">77</tspan> · Falhas: <tspan class="ok">0</tspan></text>
+  <text x="24" y="332" class="t l" style="animation-delay:5.9s">[INFO] <tspan class="ok">BUILD SUCCESS</tspan> <tspan class="dim">CI de 01/12/2026</tspan><tspan class="p cursor"> ▌</tspan></text>
+</svg>

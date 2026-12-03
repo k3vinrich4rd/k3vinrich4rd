@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Pergunte ao Kevin: Como você garante que uma transferência não deixa o saldo errado? Por que testar repositório, se o Spring Data já gera as consultas? O que acontece se o ViaCEP cair? Como você rastreia um erro em produção? Como você lida com vulnerabilidades em dependências? Como você protege as contas de um cliente contra outro cliente? Por que trocar o ddl-auto=update pelo Flyway? Como você descobriu e resolveu um problema de performance? As respostas estão logo abaixo.">
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#003D74"/><stop offset="1" stop-color="#EC7000"/></linearGradient></defs>
+  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#F97316"/></linearGradient></defs>
   <style>
     .entra { opacity: 0; animation: entra .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -16,49 +16,49 @@
   <text x="22" y="38" style="font: 800 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">💬 Perguntas de entrevista</text>
   <text x="1178" y="38" text-anchor="end" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">respondidas com o que eu fiz de verdade</text>
   <g class="entra" style="animation-delay:0.30s">
-    <circle cx="44" cy="78" r="16" fill="#003D74"/>
+    <circle cx="44" cy="78" r="16" fill="#1E3A8A"/>
     <text x="44" y="84" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">?</text>
     <rect x="72" y="60" width="521" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="92" y="83" style="font: 500 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Como você garante que uma transferência não deixa o saldo errado?</text>
   </g>
   <g class="entra" style="animation-delay:0.75s">
-    <circle cx="44" cy="128" r="16" fill="#003D74"/>
+    <circle cx="44" cy="128" r="16" fill="#1E3A8A"/>
     <text x="44" y="134" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">?</text>
     <rect x="72" y="110" width="528" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="92" y="133" style="font: 500 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Por que testar repositório, se o Spring Data já gera as consultas?</text>
   </g>
   <g class="entra" style="animation-delay:1.20s">
-    <circle cx="44" cy="178" r="16" fill="#003D74"/>
+    <circle cx="44" cy="178" r="16" fill="#1E3A8A"/>
     <text x="44" y="184" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">?</text>
     <rect x="72" y="160" width="277" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="92" y="183" style="font: 500 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">O que acontece se o ViaCEP cair?</text>
   </g>
   <g class="entra" style="animation-delay:1.65s">
-    <circle cx="44" cy="228" r="16" fill="#003D74"/>
+    <circle cx="44" cy="228" r="16" fill="#1E3A8A"/>
     <text x="44" y="234" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">?</text>
     <rect x="72" y="210" width="329" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="92" y="233" style="font: 500 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Como você rastreia um erro em produção?</text>
   </g>
   <g class="entra" style="animation-delay:2.10s">
-    <circle cx="44" cy="278" r="16" fill="#003D74"/>
+    <circle cx="44" cy="278" r="16" fill="#1E3A8A"/>
     <text x="44" y="284" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">?</text>
     <rect x="72" y="260" width="425" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="92" y="283" style="font: 500 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Como você lida com vulnerabilidades em dependências?</text>
   </g>
   <g class="entra" style="animation-delay:2.55s">
-    <circle cx="44" cy="328" r="16" fill="#003D74"/>
+    <circle cx="44" cy="328" r="16" fill="#1E3A8A"/>
     <text x="44" y="334" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">?</text>
     <rect x="72" y="310" width="506" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="92" y="333" style="font: 500 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Como você protege as contas de um cliente contra outro cliente?</text>
   </g>
   <g class="entra" style="animation-delay:3.00s">
-    <circle cx="44" cy="378" r="16" fill="#003D74"/>
+    <circle cx="44" cy="378" r="16" fill="#1E3A8A"/>
     <text x="44" y="384" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">?</text>
     <rect x="72" y="360" width="373" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="92" y="383" style="font: 500 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Por que trocar o ddl-auto=update pelo Flyway?</text>
   </g>
   <g class="entra" style="animation-delay:3.45s">
-    <circle cx="44" cy="428" r="16" fill="#003D74"/>
+    <circle cx="44" cy="428" r="16" fill="#1E3A8A"/>
     <text x="44" y="434" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">?</text>
     <rect x="72" y="410" width="469" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="92" y="433" style="font: 500 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Como você descobriu e resolveu um problema de performance?</text>
@@ -66,7 +66,7 @@
   <g class="entra" style="animation-delay:3.90s">
     <rect x="658" y="466" width="470" height="40" rx="20" fill="url(#marca)"/>
     <text x="893" y="492" text-anchor="middle" style="font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">Respondo cada uma logo abaixo, é só clicar 👇</text>
-    <circle cx="1156" cy="486" r="16" fill="#EC7000"/>
+    <circle cx="1156" cy="486" r="16" fill="#F97316"/>
     <text x="1156" y="492" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">K</text>
   </g>
   <g class="digitando" transform="translate(608 486)"><circle cx="0" r="4" fill="#8b949e"/><circle cx="12" r="4" fill="#8b949e"/><circle cx="24" r="4" fill="#8b949e"/></g>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-label="Minha história em 6 cenas, de 2022 até agora: 2022 A porta de entrada; 2023 Novas linguagens, mais testes; 2024 Base sólida; 2025 Formação profissional; 2026 Projeto de verdade; Agora Rumo ao Pleno">
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#003D74"/><stop offset="1" stop-color="#EC7000"/></linearGradient>
-    <radialGradient id="brilho" cx=".85" cy=".2" r=".6"><stop offset="0" stop-color="#EC7000" stop-opacity=".22"/><stop offset="1" stop-color="#EC7000" stop-opacity="0"/></radialGradient>
+  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+    <radialGradient id="brilho" cx=".85" cy=".2" r=".6"><stop offset="0" stop-color="#F97316" stop-opacity=".22"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
-    .ano { font: 800 34px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #EC7000; }
+    .ano { font: 800 34px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F97316; }
     .titulo { font: 700 30px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #e6edf3; }
     .linha { font: 400 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #c9d1d9; }
     .marco { font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8b949e; }
@@ -29,70 +29,70 @@
     <text x="120" y="118" font-size="64">🚪</text>
     <text x="220" y="92" class="ano">2022</text>
     <text x="220" y="132" class="titulo">A porta de entrada</text>
-    <text x="222" y="178" class="linha"><tspan fill="#EC7000">▸ </tspan>Programa Catalisa da Zup Innovation</text>
-    <text x="222" y="208" class="linha"><tspan fill="#EC7000">▸ </tspan>Lógica, POO, SOLID e Design Patterns</text>
-    <text x="222" y="238" class="linha"><tspan fill="#EC7000">▸ </tspan>Spring Boot, JPA, Mockito e Spring Security</text>
+    <text x="222" y="178" class="linha"><tspan fill="#F97316">▸ </tspan>Programa Catalisa da Zup Innovation</text>
+    <text x="222" y="208" class="linha"><tspan fill="#F97316">▸ </tspan>Lógica, POO, SOLID e Design Patterns</text>
+    <text x="222" y="238" class="linha"><tspan fill="#F97316">▸ </tspan>Spring Boot, JPA, Mockito e Spring Security</text>
   </g>
   <g class="cena" style="animation-delay:4s">
     <text x="120" y="118" font-size="64">🧪</text>
     <text x="220" y="92" class="ano">2023</text>
     <text x="220" y="132" class="titulo">Novas linguagens, mais testes</text>
-    <text x="222" y="178" class="linha"><tspan fill="#EC7000">▸ </tspan>Kotlin + Spring Boot no BookMarket</text>
-    <text x="222" y="208" class="linha"><tspan fill="#EC7000">▸ </tspan>Testes automatizados e Mockito (Alura)</text>
-    <text x="222" y="238" class="linha"><tspan fill="#EC7000">▸ </tspan>Spring Boot 3</text>
+    <text x="222" y="178" class="linha"><tspan fill="#F97316">▸ </tspan>Kotlin + Spring Boot no BookMarket</text>
+    <text x="222" y="208" class="linha"><tspan fill="#F97316">▸ </tspan>Testes automatizados e Mockito (Alura)</text>
+    <text x="222" y="238" class="linha"><tspan fill="#F97316">▸ </tspan>Spring Boot 3</text>
   </g>
   <g class="cena" style="animation-delay:8s">
     <text x="120" y="118" font-size="64">🧱</text>
     <text x="220" y="92" class="ano">2024</text>
     <text x="220" y="132" class="titulo">Base sólida</text>
-    <text x="222" y="178" class="linha"><tspan fill="#EC7000">▸ </tspan>Spring Boot Essentials (DevDojo)</text>
-    <text x="222" y="208" class="linha"><tspan fill="#EC7000">▸ </tspan>API REST de cadastro de estudantes</text>
-    <text x="222" y="238" class="linha"><tspan fill="#EC7000">▸ </tspan>Menos volume, mais profundidade</text>
+    <text x="222" y="178" class="linha"><tspan fill="#F97316">▸ </tspan>Spring Boot Essentials (DevDojo)</text>
+    <text x="222" y="208" class="linha"><tspan fill="#F97316">▸ </tspan>API REST de cadastro de estudantes</text>
+    <text x="222" y="238" class="linha"><tspan fill="#F97316">▸ </tspan>Menos volume, mais profundidade</text>
   </g>
   <g class="cena" style="animation-delay:12s">
     <text x="120" y="118" font-size="64">🎓</text>
     <text x="220" y="92" class="ano">2025</text>
     <text x="220" y="132" class="titulo">Formação profissional</text>
-    <text x="222" y="178" class="linha"><tspan fill="#EC7000">▸ </tspan>Formação Spring Professional (DevSuperior)</text>
-    <text x="222" y="208" class="linha"><tspan fill="#EC7000">▸ </tspan>Injeção de dependência e componentes</text>
-    <text x="222" y="238" class="linha"><tspan fill="#EC7000">▸ </tspan>Projeto em dupla: LkBank</text>
+    <text x="222" y="178" class="linha"><tspan fill="#F97316">▸ </tspan>Formação Spring Professional (DevSuperior)</text>
+    <text x="222" y="208" class="linha"><tspan fill="#F97316">▸ </tspan>Injeção de dependência e componentes</text>
+    <text x="222" y="238" class="linha"><tspan fill="#F97316">▸ </tspan>Projeto em dupla: LkBank</text>
   </g>
   <g class="cena" style="animation-delay:16s">
     <text x="120" y="118" font-size="64">🏦</text>
     <text x="220" y="92" class="ano">2026</text>
     <text x="220" y="132" class="titulo">Projeto de verdade</text>
-    <text x="222" y="178" class="linha"><tspan fill="#EC7000">▸ </tspan>Java 25 + Spring Boot 4</text>
-    <text x="222" y="208" class="linha"><tspan fill="#EC7000">▸ </tspan>RKF Bank: 360 testes, CI, logs e lock otimista</text>
-    <text x="222" y="238" class="linha"><tspan fill="#EC7000">▸ </tspan>Workshops JPA e MongoDB · CRUD nota 10/10</text>
+    <text x="222" y="178" class="linha"><tspan fill="#F97316">▸ </tspan>Java 25 + Spring Boot 4</text>
+    <text x="222" y="208" class="linha"><tspan fill="#F97316">▸ </tspan>RKF Bank: 360 testes, CI, logs e lock otimista</text>
+    <text x="222" y="238" class="linha"><tspan fill="#F97316">▸ </tspan>Workshops JPA e MongoDB · CRUD nota 10/10</text>
   </g>
   <g class="cena" style="animation-delay:20s">
     <text x="120" y="118" font-size="64">🚀</text>
     <text x="220" y="92" class="ano">Agora</text>
     <text x="220" y="132" class="titulo">Rumo ao Pleno</text>
-    <text x="222" y="178" class="linha"><tspan fill="#EC7000">▸ </tspan>13 de 15 competências de Pleno praticadas</text>
-    <text x="222" y="208" class="linha"><tspan fill="#EC7000">▸ </tspan>4+ anos na Zup, serviço para o Itaú</text>
-    <text x="222" y="238" class="linha"><tspan fill="#EC7000">▸ </tspan>Próximo passo: inglês</text>
+    <text x="222" y="178" class="linha"><tspan fill="#F97316">▸ </tspan>13 de 15 competências de Pleno praticadas</text>
+    <text x="222" y="208" class="linha"><tspan fill="#F97316">▸ </tspan>Zup 2022–2026, serviço para o Itaú</text>
+    <text x="222" y="238" class="linha"><tspan fill="#F97316">▸ </tspan>Próximo passo: inglês</text>
   </g>
   <line x1="110" y1="318" x2="1090" y2="318" stroke="#30363d" stroke-width="3"/>
   <line x1="110" y1="318" x2="1090" y2="318" stroke="url(#marca)" stroke-width="3" class="rastro"/>
   
-    <circle cx="110" cy="318" r="7" fill="#0d1117" stroke="#EC7000" stroke-width="2"/>
+    <circle cx="110" cy="318" r="7" fill="#0d1117" stroke="#F97316" stroke-width="2"/>
     <text x="110" y="346" text-anchor="middle" class="marco">2022</text>
-    <circle cx="306" cy="318" r="7" fill="#0d1117" stroke="#EC7000" stroke-width="2"/>
+    <circle cx="306" cy="318" r="7" fill="#0d1117" stroke="#F97316" stroke-width="2"/>
     <text x="306" y="346" text-anchor="middle" class="marco">2023</text>
-    <circle cx="502" cy="318" r="7" fill="#0d1117" stroke="#EC7000" stroke-width="2"/>
+    <circle cx="502" cy="318" r="7" fill="#0d1117" stroke="#F97316" stroke-width="2"/>
     <text x="502" y="346" text-anchor="middle" class="marco">2024</text>
-    <circle cx="698" cy="318" r="7" fill="#0d1117" stroke="#EC7000" stroke-width="2"/>
+    <circle cx="698" cy="318" r="7" fill="#0d1117" stroke="#F97316" stroke-width="2"/>
     <text x="698" y="346" text-anchor="middle" class="marco">2025</text>
-    <circle cx="894" cy="318" r="7" fill="#0d1117" stroke="#EC7000" stroke-width="2"/>
+    <circle cx="894" cy="318" r="7" fill="#0d1117" stroke="#F97316" stroke-width="2"/>
     <text x="894" y="346" text-anchor="middle" class="marco">2026</text>
-    <circle cx="1090" cy="318" r="7" fill="#0d1117" stroke="#EC7000" stroke-width="2"/>
+    <circle cx="1090" cy="318" r="7" fill="#0d1117" stroke="#F97316" stroke-width="2"/>
     <text x="1090" y="346" text-anchor="middle" class="marco">Agora</text>
   <g class="marcador"><g transform="translate(80 238) scale(0.6)">
     <g class="anda-avatar">
       <ellipse cx="50" cy="121" rx="30" ry="3" fill="#000" opacity=".35"/>
-      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="#003D74"/>
-      <path d="M50 80 L50 120" stroke="#EC7000" stroke-width="2.5"/>
+      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="#1E3A8A"/>
+      <path d="M50 80 L50 120" stroke="#F97316" stroke-width="2.5"/>
       <path d="M38 80 Q50 92 62 80" fill="none" stroke="#0a2c52" stroke-width="3"/>
       <rect x="42" y="62" width="16" height="18" rx="5" fill="#45281a"/>
       <circle cx="28" cy="46" r="5.5" fill="#45281a"/>
@@ -110,5 +110,5 @@
       <path d="M45 59.4 Q50 62.6 55 59.4" stroke="#f2e6dc" stroke-width="1.8" fill="none" stroke-linecap="round"/>
       
     </g>
-  </g><circle cx="110" cy="318" r="10" fill="#EC7000" class="pulso"/><circle cx="110" cy="318" r="7" fill="#EC7000"/></g>
+  </g><circle cx="110" cy="318" r="10" fill="#F97316" class="pulso"/><circle cx="110" cy="318" r="7" fill="#F97316"/></g>
 </svg>

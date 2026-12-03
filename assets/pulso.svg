@@ -4,7 +4,7 @@
     .cel { opacity: 0; animation: acende .35s ease-out forwards; }
     @keyframes acende { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }
     .cel { transform-box: fill-box; transform-origin: center; }
-    .hoje { stroke: #EC7000; stroke-width: 2; animation: acende .35s ease-out forwards, piscaHoje 1.6s ease-in-out 2s infinite; }
+    .hoje { stroke: #F97316; stroke-width: 2; animation: acende .35s ease-out forwards, piscaHoje 1.6s ease-in-out 2s infinite; }
     @keyframes piscaHoje { 0%,100% { stroke-opacity: 1; } 50% { stroke-opacity: .2; } }
     .sobe { opacity: 0; animation: sobeP .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes sobeP { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
@@ -75,30 +75,30 @@
     <rect x="232" y="104" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.51s"><title>2026-11-10: 12</title></rect>
     <rect x="232" y="128" width="20" height="20" rx="3" fill="#c25a00" class="cel" style="animation-delay:0.53s"><title>2026-11-11: 147</title></rect>
     <rect x="232" y="152" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.54s"><title>2026-11-12: 23</title></rect>
-    <rect x="232" y="176" width="20" height="20" rx="3" fill="#003D74" class="cel" style="animation-delay:0.55s"><title>2026-11-13: 93</title></rect>
+    <rect x="232" y="176" width="20" height="20" rx="3" fill="#1E3A8A" class="cel" style="animation-delay:0.55s"><title>2026-11-13: 93</title></rect>
     <rect x="232" y="200" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.57s"><title>2026-11-14: 1</title></rect>
     <rect x="256" y="56" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.54s"><title>2026-11-15: 1</title></rect>
     <rect x="256" y="80" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.56s"><title>2026-11-16: 59</title></rect>
-    <rect x="256" y="104" width="20" height="20" rx="3" fill="#EC7000" class="cel" style="animation-delay:0.57s"><title>2026-11-17: 243</title></rect>
+    <rect x="256" y="104" width="20" height="20" rx="3" fill="#F97316" class="cel" style="animation-delay:0.57s"><title>2026-11-17: 243</title></rect>
     <rect x="256" y="128" width="20" height="20" rx="3" fill="#c25a00" class="cel" style="animation-delay:0.59s"><title>2026-11-18: 155</title></rect>
     <rect x="256" y="152" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.60s"><title>2026-11-19: 1</title></rect>
-    <rect x="256" y="176" width="20" height="20" rx="3" fill="#003D74" class="cel" style="animation-delay:0.61s"><title>2026-11-20: 132</title></rect>
+    <rect x="256" y="176" width="20" height="20" rx="3" fill="#1E3A8A" class="cel" style="animation-delay:0.61s"><title>2026-11-20: 132</title></rect>
     <rect x="256" y="200" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.63s"><title>2026-11-21: 1</title></rect>
     <rect x="280" y="56" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.60s"><title>2026-11-22: 1</title></rect>
-    <rect x="280" y="80" width="20" height="20" rx="3" fill="#003D74" class="cel" style="animation-delay:0.61s"><title>2026-11-23: 101</title></rect>
+    <rect x="280" y="80" width="20" height="20" rx="3" fill="#1E3A8A" class="cel" style="animation-delay:0.61s"><title>2026-11-23: 101</title></rect>
     <rect x="280" y="104" width="20" height="20" rx="3" fill="#c25a00" class="cel" style="animation-delay:0.63s"><title>2026-11-24: 194</title></rect>
     <rect x="280" y="128" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.65s"><title>2026-11-25: 24</title></rect>
     <rect x="280" y="152" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.66s"><title>2026-11-26: 6</title></rect>
-    <rect x="280" y="176" width="20" height="20" rx="3" fill="#EC7000" class="cel" style="animation-delay:0.67s"><title>2026-11-27: 287</title></rect>
+    <rect x="280" y="176" width="20" height="20" rx="3" fill="#F97316" class="cel" style="animation-delay:0.67s"><title>2026-11-27: 287</title></rect>
     <rect x="280" y="200" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.69s"><title>2026-11-28: 1</title></rect>
     <rect x="304" y="56" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.66s"><title>2026-11-29: 1</title></rect>
     <rect x="304" y="80" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.67s"><title>2026-11-30: 37</title></rect>
-    <rect x="304" y="104" width="20" height="20" rx="3" fill="#003D74" class="cel" style="animation-delay:0.69s"><title>2026-12-01: 74</title></rect>
+    <rect x="304" y="104" width="20" height="20" rx="3" fill="#1E3A8A" class="cel" style="animation-delay:0.69s"><title>2026-12-01: 74</title></rect>
     <rect x="304" y="128" width="20" height="20" rx="3" fill="#0b2a4a" class="cel hoje" style="animation-delay:0.70s"><title>2026-12-02: 4</title></rect>
   <g class="sobe" style="animation-delay:0.40s">
       <rect x="368" y="56" width="386" height="72" rx="10" fill="#0b1422" stroke="#30363d"/>
       <text x="384" y="101" font-size="22">🔥</text>
-      <text x="420" y="101" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#EC7000">39</text>
+      <text x="420" y="101" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#F97316">39</text>
       <text x="468" y="100" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">dias seguidos</text>
     </g>
   <g class="sobe" style="animation-delay:0.52s">

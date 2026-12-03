@@ -1,10 +1,12 @@
+// Como executar: não roda sozinho; é importado por scripts/atualizar-readme.mjs (node scripts/atualizar-readme.mjs).
+// Rodado por: Action "Atualizar README", via atualizar-readme.mjs.
 // SVGs animados do README (história, números, botões, IDE, divisor e chamada final).
 // Tudo é gerado a partir do progresso.json, para continuar se atualizando sozinho.
 // O GitHub mostra SVG como imagem: animação CSS funciona, clique só no <a> ou <summary> em volta.
 import { xml } from './lib.mjs';
 
-const AZUL = '#003D74';
-const LARANJA = '#EC7000';
+const AZUL = '#1E3A8A';
+const LARANJA = '#F97316';
 const FUNDO = '#0d1117';
 const BORDA = '#30363d';
 const TEXTO = '#e6edf3';
@@ -77,7 +79,7 @@ export function historia({ testes, praticadas, total, foco }) {
     ['2024', '🧱', 'Base sólida', ['Spring Boot Essentials (DevDojo)', 'API REST de cadastro de estudantes', 'Menos volume, mais profundidade']],
     ['2025', '🎓', 'Formação profissional', ['Formação Spring Professional (DevSuperior)', 'Injeção de dependência e componentes', 'Projeto em dupla: LkBank']],
     ['2026', '🏦', 'Projeto de verdade', ['Java 25 + Spring Boot 4', `RKF Bank: ${testes} testes, CI, logs e lock otimista`, 'Workshops JPA e MongoDB · CRUD nota 10/10']],
-    ['Agora', '🚀', 'Rumo ao Pleno', [`${praticadas} de ${total} competências de Pleno praticadas`, '4+ anos na Zup, serviço para o Itaú', `Próximo passo: ${foco}`]],
+    ['Agora', '🚀', 'Rumo ao Pleno', [`${praticadas} de ${total} competências de Pleno praticadas`, 'Zup 2022–2026, serviço para o Itaú', `Próximo passo: ${foco}`]],
   ];
   const n = cenas.length;
   const fatia = 4; // segundos por cena
@@ -331,7 +333,7 @@ ${estiloAvatar}
   <rect width="1200" height="210" rx="16" fill="url(#g1)"/><rect width="1200" height="210" rx="16" fill="url(#g2)"/>
   ${avatar(44, 46, 1.05, { acenar: true })}
   <text x="180" y="88" class="entra" style="font: 800 34px ${SANS}; animation-delay:.2s" fill="#fff">Vamos conversar?</text>
-  <text x="182" y="122" class="entra" style="font: 400 17px ${SANS}; animation-delay:.4s" fill="#c9d1d9">Desenvolvedor Java backend · 4+ anos na Zup Innovation (serviço para o Itaú)</text>
+  <text x="182" y="122" class="entra" style="font: 400 17px ${SANS}; animation-delay:.4s" fill="#c9d1d9">Desenvolvedor Java backend · 4+ anos na Zup Innovation (2022–2026, serviço para o Itaú)</text>
   <text x="182" y="150" class="entra" style="font: 400 15px ${SANS}; animation-delay:.6s" fill="${APAGADO}">Aberto a oportunidades · Java · Spring Boot · APIs REST · JPA · Testes · CI/CD</text>
   <g transform="translate(860 70)">
     <rect width="290" height="64" rx="32" fill="none" stroke="${LARANJA}" stroke-width="2" class="onda"/>

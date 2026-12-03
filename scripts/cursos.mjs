@@ -1,3 +1,5 @@
+// Como executar: não roda sozinho; é importado por scripts/atualizar-readme.mjs (node scripts/atualizar-readme.mjs).
+// Rodado por: Action "Atualizar README", via atualizar-readme.mjs.
 // Bloco AUTO:cursos do README: um painel por curso começado (selos, caminho dos capítulos e tabela) e a fila dos
 // cursos matriculados que ainda não comecei. Os dados vêm de cursos.json, mantido pela tarefa agendada
 // "progresso-dos-cursos" do Claude (lê a plataforma no Chrome), então nenhum curso novo precisa de código novo.
@@ -21,7 +23,7 @@ function painel(curso) {
   const caps = curso.capitulos ?? [];
   const concluidos = caps.filter((c) => c.feitas >= c.total).length;
   const selos = [
-    selo('progresso', `${curso.progresso}%`, 'EC7000'),
+    selo('progresso', `${curso.progresso}%`, 'F97316'),
     caps.length && selo('capítulos concluídos', `${concluidos} de ${caps.length}`, '3fb950'),
     curso.desafios?.total && selo('desafios entregues', `${curso.desafios.feitos} de ${curso.desafios.total}`, '58a6ff'),
   ].filter(Boolean);
@@ -39,7 +41,7 @@ ${selos.join('\n')}
 </div>
 ${caps.length ? `
 \`\`\`mermaid
-flowchart LR
+flowchart TB
     ${nos.join(' --> ')}
 ${estilos.join('\n')}
 \`\`\`

@@ -1,11 +1,13 @@
+// Como executar: não roda sozinho; é importado por scripts/atualizar-readme.mjs (node scripts/atualizar-readme.mjs).
+// Rodado por: Action "Atualizar README", via atualizar-readme.mjs.
 // Visuais animados das seções do README: painel do segundo cérebro, pilares do PDI, atuação profissional,
 // formação e a conversa do "Pergunte ao Kevin". Os dados saem do próprio README (ou do progresso.json, no caso do
 // cérebro): o texto continua lá, recolhido em "ver em tabela", e o SVG só desenha o mesmo conteúdo.
 import { xml } from './lib.mjs';
 
-const AZUL = '#003D74';
+const AZUL = '#1E3A8A';
 const AZUL_CLARO = '#58a6ff';
-const LARANJA = '#EC7000';
+const LARANJA = '#F97316';
 const FUNDO = '#0d1117';
 const CARTAO = '#161b22';
 const BORDA = '#30363d';

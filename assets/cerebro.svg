@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="516" viewBox="0 0 1200 516" role="img" aria-label="Segundo cérebro: 22 dias com registro (nos últimos 30), 175 notas de estudo (61 com exemplo com × sem), 3 trilhas (18 módulos), 53 assuntos (praticados em projeto). ☕🌱 Java &amp; Spring: 59 de 62 praticados; 🤖 Inteligência Artificial: 13 de 15 praticados; Trilha 3 - Stack dos projetos: 34 de 36 praticados">
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#003D74"/><stop offset="1" stop-color="#EC7000"/></linearGradient></defs>
+  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#F97316"/></linearGradient></defs>
   <style>
     .entra { opacity: 0; animation: entra .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }

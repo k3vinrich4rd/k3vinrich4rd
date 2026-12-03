@@ -1,6 +1,8 @@
 // Gera as partes automáticas do README e os SVGs animados a partir de progresso.json.
 // Com --api (no GitHub Actions) também busca repositórios e commits recentes na API do GitHub.
 // Uso: node scripts/atualizar-readme.mjs [--api]
+// Como executar: node scripts/atualizar-readme.mjs --api   (sem --api, pula as chamadas à API do GitHub)
+// Rodado por: Action "Atualizar README" (.github/workflows/atualizar-readme.yml) ou à mão.
 import path from 'node:path';
 import { RAIZ, ler, escrever, substituirBloco, xml } from './lib.mjs';
 import * as svg from './svgs.mjs';
@@ -22,10 +24,10 @@ const barra = (a, b, n = 12) => '█'.repeat(Math.round((a / (b || 1)) * n)).pad
 function blocoStatus() {
   // MVP zerado passa a impressão de parado: enquanto nada fechou, o badge mostra as entregas recentes.
   const mvp = ck.mvp.feitos
-    ? badge('MVP', `${ck.mvp.feitos}/${ck.mvp.total}`, '003D74')
-    : badge('Entregas recentes', `${ck.recentes.length} ✔`, '003D74');
+    ? badge('MVP', `${ck.mvp.feitos}/${ck.mvp.total}`, '1E3A8A')
+    : badge('Entregas recentes', `${ck.recentes.length} ✔`, '1E3A8A');
   return [
-    badge('Régua Pleno', `${regua.praticadas}/${regua.total}`, 'EC7000'),
+    badge('Régua Pleno', `${regua.praticadas}/${regua.total}`, 'F97316'),
     badge('Testes RKF Bank (portfólio)', `${rkf.testes} ✔`, '3fb950', '&logo=junit5&logoColor=white'),
     mvp,
     badge('Foco agora', apelido(p.foco), '6A1B9A'),
@@ -56,13 +58,14 @@ function blocoParaRecrutadores() {
 
 ### 🎯 Para recrutadores (30 segundos)
 
-- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que presta serviço para o **Itaú**.
+- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que prestou serviço para o **Itaú**.
 - ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java, **remoto ou Grande SP**.
 - 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
+- 📧 **E-mail:** [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
   - **[RKF Bank](${R}/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (\`Idempotency-Key\`), lock otimista (\`@Version\`) e **350+ testes** automatizados.
   - **[Barbearia Altas Horas](${R}/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint \`EXCLUDE\` no PostgreSQL contra horário duplicado e **650+ testes**.
-  - **4+ anos em produção** num squad do Itaú, com code review, CI/CD e testes no dia a dia.
+  - **4+ anos em produção** num squad do Itaú (2022–2026), com code review, CI/CD e testes no dia a dia.
   - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
 
 </td></tr>
@@ -71,7 +74,7 @@ function blocoParaRecrutadores() {
 <p align="center">
   ${btn('LinkedIn-Kevin%20Richard', '0A66C2', 'linkedin', 'https://www.linkedin.com/in/kevinrichard-java/')}
   ${btn('E--mail-falar%20comigo', 'D14836', 'gmail', 'mailto:kevinrichardve@gmail.com')}
-  ${btn('Curr%C3%ADculo-PDF', '003D74', 'adobeacrobatreader', 'assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf')}
+  ${btn('Curr%C3%ADculo-PDF', '1E3A8A', 'adobeacrobatreader', 'assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf')}
 </p>`;
 }
 
@@ -242,7 +245,7 @@ function svgRumoAoPleno() {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-label="Rumo ao Pleno: ${regua.praticadas} de ${regua.total} competências praticadas em projeto">
   <!-- Gerado por scripts/atualizar-readme.mjs a partir de progresso.json. Não edite à mão. -->
   <defs>
-    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#003D74"/><stop offset="1" stop-color="#EC7000"/></linearGradient>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#F97316"/></linearGradient>
   </defs>
   <style>
     .t { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #e6edf3; }
@@ -268,7 +271,7 @@ function svgRumoAoPleno() {
   <text x="30" y="152" class="t dim" font-size="12">Junior</text>
   <text x="772" y="152" text-anchor="end" class="t dim" font-size="12">Pleno</text>
   <g class="pop" style="animation-delay:2.6s">
-    <text x="30" y="196" class="t" font-size="30" font-weight="800" fill="#EC7000">${regua.praticadas} / ${regua.total}</text>
+    <text x="30" y="196" class="t" font-size="30" font-weight="800" fill="#F97316">${regua.praticadas} / ${regua.total}</text>
     <text x="150" y="186" class="t" font-size="13">✅ praticadas</text>
     <text x="150" y="204" class="t dim" font-size="11.5">${xml(nomes[0])}</text>
     <text x="150" y="219" class="t dim" font-size="11.5">${xml(nomes[1])}</text>
@@ -306,10 +309,10 @@ function svgBanner() {
   <!-- Gerado por scripts/atualizar-readme.mjs a partir de progresso.json. Não edite à mão. -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#0b1b33"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
-    <radialGradient id="glowL" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="#003D74" stop-opacity=".55"/><stop offset="1" stop-color="#003D74" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowR" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="#EC7000" stop-opacity=".35"/><stop offset="1" stop-color="#EC7000" stop-opacity="0"/></radialGradient>
-    <linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#EC7000"/><stop offset="1" stop-color="#ffb366"/></linearGradient>
-    <linearGradient id="prog" x1="0" x2="1"><stop offset="0" stop-color="#003D74"/><stop offset="1" stop-color="#EC7000"/></linearGradient>
+    <radialGradient id="glowL" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="#1E3A8A" stop-opacity=".55"/><stop offset="1" stop-color="#1E3A8A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowR" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="#F97316" stop-opacity=".35"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+    <linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#F97316"/><stop offset="1" stop-color="#FDBA74"/></linearGradient>
+    <linearGradient id="prog" x1="0" x2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#F97316"/></linearGradient>
     <pattern id="grade" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1f6feb" stroke-opacity=".08"/></pattern>
   </defs>
   <style>
@@ -321,7 +324,7 @@ function svgBanner() {
     @keyframes entra { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
     .ln { opacity: 0; animation: mostra .01s forwards; }
     @keyframes mostra { to { opacity: 1; } }
-    .key { fill: #8b949e; } .val { fill: #e6edf3; } .ok { fill: #3fb950; font-weight: bold; } .or { fill: #EC7000; font-weight: bold; }
+    .key { fill: #8b949e; } .val { fill: #e6edf3; } .ok { fill: #3fb950; font-weight: bold; } .or { fill: #F97316; font-weight: bold; }
     .cursor { animation: pisca 1s step-end infinite; }
     @keyframes pisca { 50% { opacity: 0; } }
     .digita { clip-path: inset(0 100% 0 0); animation: digita 1s steps(14) .3s forwards; }
@@ -338,7 +341,7 @@ function svgBanner() {
   <rect width="1200" height="400" fill="url(#grade)"/>
   <rect width="1200" height="400" fill="url(#glowL)"/>
   <rect width="1200" height="400" fill="url(#glowR)"/>
-  <rect class="scan" width="1200" height="40" fill="#EC7000" opacity=".035"/>
+  <rect class="scan" width="1200" height="40" fill="#F97316" opacity=".035"/>
   <g>
     ${flutuantes}
   </g>
@@ -351,7 +354,7 @@ function svgBanner() {
 
     <g class="entra" style="animation-delay:1.1s">
       <rect x="40" y="296" width="170" height="58" rx="10" fill="#0d1117" stroke="#30363d"/>
-      <text x="56" y="322" font-size="22" font-weight="800" fill="#EC7000">${regua.praticadas}/${regua.total}</text>
+      <text x="56" y="322" font-size="22" font-weight="800" fill="#F97316">${regua.praticadas}/${regua.total}</text>
       <text x="56" y="342" font-size="12" fill="#8b949e">competências de Pleno</text>
       <rect x="222" y="296" width="170" height="58" rx="10" fill="#0d1117" stroke="#30363d"/>
       <text x="238" y="322" font-size="22" font-weight="800" fill="#3fb950">${rkf.testes}</text>
@@ -369,8 +372,8 @@ function svgBanner() {
     <rect width="480" height="34" rx="12" fill="#161b22"/>
     <rect y="22" width="480" height="12" fill="#161b22"/>
     <circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
-    <text x="240" y="22" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">kevin@zup: ~ — bash</text>
-    <text x="24" y="64" class="mono"><tspan fill="#EC7000" font-weight="bold">➜ </tspan><tspan fill="#58a6ff">~ </tspan><tspan class="digita" fill="#e6edf3">kevin --status</tspan></text>
+    <text x="240" y="22" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">kevin@dev: ~ — bash</text>
+    <text x="24" y="64" class="mono"><tspan fill="#F97316" font-weight="bold">➜ </tspan><tspan fill="#58a6ff">~ </tspan><tspan class="digita" fill="#e6edf3">kevin --status</tspan></text>
     <g>
       ${termo}
     </g>
@@ -380,7 +383,7 @@ function svgBanner() {
       <rect x="110" y="${yBarra - 9}" width="${Math.round((290 * pctPleno) / 100)}" height="14" rx="7" fill="url(#prog)" class="enche"/>
       <text x="410" y="${yBarra + 4}" class="mono or">${pctPleno}%</text>
     </g>
-    <text x="24" y="${yBarra + 36}" class="mono ln" style="animation-delay:${(Number(atraso) + 0.6).toFixed(2)}s"><tspan fill="#EC7000" font-weight="bold">➜ </tspan><tspan fill="#58a6ff">~ </tspan><tspan class="cursor" fill="#e6edf3">▌</tspan></text>
+    <text x="24" y="${yBarra + 36}" class="mono ln" style="animation-delay:${(Number(atraso) + 0.6).toFixed(2)}s"><tspan fill="#F97316" font-weight="bold">➜ </tspan><tspan fill="#58a6ff">~ </tspan><tspan class="cursor" fill="#e6edf3">▌</tspan></text>
   </g>
 </svg>
 `;
@@ -775,9 +778,9 @@ const arquivosSvg = {
   'historia.svg': svg.historia({ testes: rkf.testes, praticadas: regua.praticadas, total: regua.total, foco: apelido(p.foco) }),
   'numeros.svg': svg.numeros([
     [anoAtual - 2022, 'anos codando', 'desde o Catalisa, em 2022', '#58a6ff'],
-    [totalRepos, 'repositórios', 'de exercícios a projetos reais', '#EC7000'],
+    [totalRepos, 'repositórios', 'de exercícios a projetos reais', '#F97316'],
     [rkf.testes, 'testes no RKF Bank', 'projeto de portfólio · BUILD SUCCESS ✔', '#3fb950'],
-    [`${regua.praticadas}/${regua.total}`, 'régua Pleno', 'competências praticadas', '#EC7000'],
+    [`${regua.praticadas}/${regua.total}`, 'régua Pleno', 'competências praticadas', '#F97316'],
     [estudos.filter((e) => e.status === 'praticado').length, 'assuntos praticados', `de ${estudos.length} no meu Obsidian`, '#d2a8ff'],
     [certificacoes, 'certificações', 'Alura · Udemy · AWS · Workover', '#58a6ff'],
   ]),
@@ -792,6 +795,7 @@ const botoes = {
   'ao-vivo.svg': ['Ao vivo', { icone: '📡', largura: 132 }],
   'historia.svg': ['Trajetória', { icone: '🧭', largura: 148 }],
   'rkf-bank.svg': ['RKF Bank', { icone: '🏦', largura: 150, destaque: true }],
+  'barbearia.svg': ['Barbearia', { icone: '✂️', largura: 156, destaque: true }],
   'projetos.svg': ['Projetos', { icone: '🗂️', largura: 138 }],
   'pleno.svg': ['Pleno', { icone: '📈', largura: 112 }],
   'roadmap.svg': ['Roadmap', { icone: '🎯', largura: 142 }],

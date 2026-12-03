@@ -58,5 +58,5 @@
     <text x="40" y="554" text-anchor="end" class="num ln" style="animation-delay:2.80s">21</text>
     <text x="64" y="578" class="cod ln" style="animation-delay:2.92s" xml:space="preserve">}</text>
     <text x="40" y="578" text-anchor="end" class="num ln" style="animation-delay:2.92s">22</text>
-  <rect x="64" y="586" width="9" height="3" fill="#EC7000" class="cursor"/>
+  <rect x="64" y="586" width="9" height="3" fill="#F97316" class="cursor"/>
 </svg>

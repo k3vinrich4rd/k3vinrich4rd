@@ -19,6 +19,8 @@
 //    a tabela de últimos commits fica como a máquina gerou).
 // Token: GH_TOKEN se existir; sem ele, usa o `gh api` já logado.
 // Uso: node scripts/perfil-diario.mjs [--so-metas] [--seco]   (--seco: só mostra o que mudaria, sem gravar)
+// Como executar: node scripts/perfil-diario.mjs --so-metas   (completo: bash scripts/rodar-diario.sh)
+// Rodado por: Action "Perfil diário (metas)" (.github/workflows/perfil-diario.yml, modo --so-metas) e scripts/rodar-diario.sh.
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -126,14 +128,14 @@ function lerMetas() {
   }
   return m;
 }
-const corPct = (pct) => (pct === null ? '8b949e' : pct >= 100 ? '3fb950' : pct > 0 ? 'EC7000' : '8b949e');
+const corPct = (pct) => (pct === null ? '8b949e' : pct >= 100 ? '3fb950' : pct > 0 ? 'F97316' : '8b949e');
 const esc = (t) => encodeURIComponent(String(t)).replace(/-/g, '--').replace(/_/g, '__');
 const selo = (rotulo, pct, estilo = 'flat-square') =>
   `https://img.shields.io/badge/${rotulo ? `${esc(rotulo)}-` : ''}${esc(pct === null ? 'a atualizar' : `${pct}%`)}-${corPct(pct)}?style=${estilo}`;
 /** Barra de progresso em SVG (assets/metas/<id>.svg), gerada sem API, no laranja do perfil. */
 function svgBarra(meta) {
   const largura = 240, w = meta.pct ? Math.round((largura - 4) * meta.pct / 100) : 0;
-  const cor = meta.pct >= 100 ? '#3fb950' : '#EC7000';
+  const cor = meta.pct >= 100 ? '#3fb950' : '#F97316';
   const texto = meta.pct === null ? 'a atualizar' : `${meta.pct}%`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${largura}" height="18" viewBox="0 0 ${largura} 18" role="img" aria-label="${xml(meta.titulo)}: ${texto}">
 <rect x="0.5" y="0.5" width="${largura - 1}" height="17" rx="8.5" fill="#161b22" stroke="#30363d"/>
@@ -171,7 +173,7 @@ ${meta.cursos.length
     : '<p align="center"><sub>📅 curso a definir</sub></p>'}
 
 </td>`;
-  return `<p align="center"><img src="https://img.shields.io/badge/${esc('Java + AWS + IA')}-${esc('em conjunto')}-EC7000?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
+  return `<p align="center"><img src="https://img.shields.io/badge/${esc('Java + AWS + IA')}-${esc('em conjunto')}-F97316?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
 
 <table>
 <tr>

@@ -1,6 +1,8 @@
 // Lê o vault do Obsidian e o repositório do RKF Bank e grava progresso.json.
 // Roda só na máquina do Kevin (o GitHub Actions não enxerga o vault); o README é gerado a partir desse arquivo.
 // Uso: node scripts/coletar-progresso.mjs
+// Como executar: node scripts/coletar-progresso.mjs
+// Rodado por: à mão ou pelo hook automacao/registrar-commit.mjs, só na máquina do Kevin (precisa do vault).
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';

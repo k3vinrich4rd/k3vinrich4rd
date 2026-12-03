@@ -25,7 +25,7 @@ jobs:
     steps:
       - name: Etiquetar, agradecer e fechar
         run: |
-          gh label create voto --color EC7000 --description "Voto na enquete do README" --force
+          gh label create voto --color F97316 --description "Voto na enquete do README" --force
           gh label create visita --color 3fb950 --description "Livro de visitas do README" --force
           gh label create pergunta --color 58a6ff --description "Pergunte ao Kevin" --force
           gh label create oculto --color 6e7681 --description "Não aparece no README" --force
