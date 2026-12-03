@@ -18,6 +18,7 @@
   - **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (`Idempotency-Key`), lock otimista (`@Version`) e **350+ testes** automatizados.
   - **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint `EXCLUDE` no PostgreSQL contra horário duplicado e **650+ testes**.
   - **4+ anos em produção** num squad do Itaú, com code review, CI/CD e testes no dia a dia.
+  - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
 
 </td></tr>
 </table>
@@ -32,6 +33,7 @@
 <p align="center">
   👔 <b>Sou recrutador</b> → <a href="#-atuação-profissional">Atuação</a> · <a href="#️-tecnologias">Tecnologias</a> · <a href="#-vaga--evidência">Vaga → evidência</a> · <a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf">Currículo</a>
   &nbsp;|&nbsp; 🧑‍💻 <b>Sou tech lead</b> → <a href="#-rkf-bank--em-produção">RKF Bank</a> · <a href="#️-barbearia-altas-horas--beta-no-ar">Barbearia</a> · <a href="#-junior--pleno--onde-estou">Junior → Pleno</a>
+  &nbsp;|&nbsp; 🌱 <b>Estou começando</b> → <a href="#-escolha-a-sua-trilha">Escolha a sua trilha</a> · <a href="#-estudos-e-pdi">Estudos e PDI</a> · <a href="#-segundo-cérebro-como-eu-me-organizo">Segundo cérebro</a>
   &nbsp;|&nbsp; 🔍 <b>Só curiosidade</b> → <a href="#-trajetória">Trajetória</a> · <a href="#-pergunte-ao-kevin">Pergunte ao Kevin</a>
 </p>
 
@@ -156,7 +158,7 @@ Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://ww
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/tecnologias.svg" width="100%" alt=""/>
 
@@ -220,7 +222,7 @@ mindmap
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/vaga-evidencia.svg" width="100%" alt=""/>
 
@@ -233,13 +235,14 @@ mindmap
 | ☕ **Java e Spring Boot** (API REST em camadas) | [`ContaService`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/services/ContaService.java) · [`ContaController`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/controllers/ContaController.java) | [monólito modular e ADR 0001](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/adr/0001-monolito-modular-com-spring-modulith.md) |
 | 🗃️ **JPA/Hibernate e SQL** (migrações versionadas) | [Flyway `V1`–`V15`](https://github.com/k3vinrich4rd/rkf_bank/tree/main/backend/src/main/resources/db/migration) · [`ConsultasSqlIntegracaoTest`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/ConsultasSqlIntegracaoTest.java) (sem N+1) | [migrações do PostgreSQL](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/backend/src/main/resources/db/migration) · [`SobreposicaoConstraintIT`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/banco/SobreposicaoConstraintIT.java) |
 | 🧪 **Testes** (JUnit, Mockito, Testcontainers) | [`IdempotenciaServiceTest`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/services/IdempotenciaServiceTest.java) · [`ConcorrenciaMySqlTest`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/mysql/ConcorrenciaMySqlTest.java) (MySQL real) | [`PostgresTestcontainers`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/PostgresTestcontainers.java) · [`ModulithTest`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/ModulithTest.java) |
-| 🔐 **Segurança** (JWT, perfis, BCrypt) | [`ConfiguracaoSeguranca`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/ConfiguracaoSeguranca.java) · [`TokenService`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/services/TokenService.java) | [`JwtConfig`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/main/java/io/github/k3vinrich4rd/altashoras/plataforma/seguranca/JwtConfig.java) · [ADR 0006: sessão, refresh e cookie](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/adr/0006-sessao-jwt-refresh-cookie-bff.md) |
+| 🔐 **Segurança** (JWT, perfis, BCrypt) | [`ConfiguracaoSeguranca`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/ConfiguracaoSeguranca.java) · [`TokenService`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/services/TokenService.java) · [`SegurancaIntegracaoTest`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/SegurancaIntegracaoTest.java) | [`JwtConfig`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/main/java/io/github/k3vinrich4rd/altashoras/plataforma/seguranca/JwtConfig.java) · [ADR 0006: sessão, refresh e cookie](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/adr/0006-sessao-jwt-refresh-cookie-bff.md) |
 | ⚡ **Concorrência e idempotência** | [`IdempotenciaService`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/services/IdempotenciaService.java) · [`Conta`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/entities/Conta.java) com `@Version` | [ADR 0003: horário duplicado barrado no banco](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/adr/0003-anti-double-booking-no-banco.md) · [`CobrancaIdempotenciaIT`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/pagamento/cobranca/CobrancaIdempotenciaIT.java) |
 | 🚀 **CI/CD** (GitHub Actions) | [`backend-ci.yml`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) · [`backend-codeql.yml`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-codeql.yml) | [`backend-ci.yml`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/.github/workflows/backend-ci.yml) · [`seguranca.yml`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/.github/workflows/seguranca.yml) |
 | 🐳 **Docker** | [`Dockerfile`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/Dockerfile) · [`docker-compose.yml`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/docker-compose.yml) | [`Dockerfile`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/Dockerfile) · [`compose.yaml`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/compose.yaml) |
+| 💸 **Operação crítica** (transferência atômica e agenda sem conflito) | [`ContaService`, método de transferência](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/services/ContaService.java#L130) (débito, crédito e lançamento na mesma transação) · [`ConcorrenciaMySqlTest`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/mysql/ConcorrenciaMySqlTest.java) | [`V1__agenda.sql`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/main/resources/db/migration/V1__agenda.sql#L227) (constraint `EXCLUDE USING gist`) · [`SobreposicaoConstraintIT`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/banco/SobreposicaoConstraintIT.java) · [`ConflitosDeFolgaIT`](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/admin/cadastro/ConflitosDeFolgaIT.java) |
 | 🧱 **Arquitetura modular e decisões registradas** | [`planing/decisoes.md`](https://github.com/k3vinrich4rd/rkf_bank/blob/main/planing/decisoes.md) | [Spring Modulith e ADRs](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/docs/adr) |
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/rkf-bank.svg" width="100%" alt=""/>
 
@@ -281,6 +284,7 @@ mindmap
 </div>
 
 <p align="center"><b>🌐 <a href="https://rkfbank.vercel.app">abrir o banco no ar</a></b> · <a href="https://github.com/k3vinrich4rd/rkf_bank">📂 código</a> · <a href="https://github.com/k3vinrich4rd/rkf_bank#readme">📖 README do projeto</a> · <a href="https://github.com/k3vinrich4rd/rkf_bank/blob/develop/VISITANTES.md">⚡ guia de visitantes</a></p>
+<p align="center"><sub>⏳ O primeiro acesso pode levar até 1 minuto (servidor gratuito acordando); depois responde normal.</sub></p>
 
 ### 📣 Briefing para o mercado
 
@@ -774,7 +778,7 @@ sequenceDiagram
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/barbearia-altas-horas.svg" width="100%" alt=""/>
 
@@ -853,6 +857,7 @@ Cada entrega começa por uma **especificação** (Spec-Driven Development), cada
 <div align="center">
 
 <a href="https://barbearia-altas-horas.vercel.app"><b>✂️ abrir a agenda no ar</b></a><br/>
+<sub>⏳ O primeiro acesso pode levar até 1 minuto (servidor gratuito acordando).</sub><br/>
 <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas" target="_blank"><img src="assets/botoes/ver-codigo.svg" alt="📂 Ver o repositório da Barbearia Altas Horas" height="46"/></a>
 <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas#readme" target="_blank"><img src="assets/botoes/ler-readme.svg" alt="📖 Ler o README da Barbearia Altas Horas" height="46"/></a>
 
@@ -954,7 +959,7 @@ Planejado, ainda não feito: **produção na web com pagamento real** e, depois,
 | 🔔 **Web Push para o barbeiro** | aviso quando o pagamento confirma, sem o nome do cliente |
 | 🧾 **Painel do barbeiro** | agenda do dia, reserva manual, pendências, cadastros, auditoria e alcance |
 | 📬 **CEP, LGPD, alcance e WhatsApp** | busca de CEP com degradação, consentimento/exportar/excluir, alcance por região e WhatsApp comercial |
-| 🖥️ **Telas no ar (beta)** | site na [Vercel](https://barbearia-altas-horas.vercel.app) e API no [Render](https://altas-horas-api.onrender.com/actuator/health) |
+| 🖥️ **Telas no ar (beta)** | site na [Vercel](https://barbearia-altas-horas.vercel.app) e API no [Render](https://altas-horas-api.onrender.com/actuator/health) (o primeiro acesso pode levar até 1 minuto: servidor gratuito acordando) |
 
 **Três decisões que mostram o raciocínio**
 
@@ -1021,7 +1026,7 @@ Um deploy só e 8 módulos do Spring Modulith, com fronteiras verificadas por te
 
 </div>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/projetos-em-destaque.svg" width="100%" alt=""/>
 
@@ -1755,7 +1760,7 @@ endsolid repositorios_por_ano
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/junior-pleno.svg" width="100%" alt=""/>
 
@@ -2328,7 +2333,7 @@ flowchart LR
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/pergunte-ao-kevin.svg" width="100%" alt=""/>
 
@@ -2524,7 +2529,7 @@ Tem: o GC só recolhe objetos inalcançáveis. Um <code>static Map</code> que nu
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/sobre-mim.svg" width="100%" alt=""/>
 
@@ -2565,7 +2570,7 @@ public class Kevin extends Developer implements AprendizContinuo {
 
 <a name="-projeto-atual--rkf-bank"></a>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/formacao-e-certificacoes.svg" width="100%" alt=""/>
 
@@ -2629,7 +2634,63 @@ public class Kevin extends Developer implements AprendizContinuo {
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+
+## 🧠 Segundo cérebro: como eu me organizo
+
+> Estudo e trabalho no mesmo caderno: um cofre de notas no **Obsidian**, organizado em áreas numeradas, que alimenta este perfil sozinho. Aqui está só o método, sem as notas pessoais.
+
+```mermaid
+flowchart LR
+    A["Estudo um assunto"] --> B["Nota com definição, diagrama, teste e com × sem"]
+    B --> C["Trilha: Java e Spring, IA, stack dos projetos"]
+    C --> D["coletar-progresso.mjs lê o cofre"]
+    D --> E["progresso.json"]
+    E --> F["README ao vivo: números, régua e painéis"]
+    B -. "código real" .-> G["RKF Bank e Barbearia Altas Horas"]
+```
+
+**As áreas do cofre** (numeradas, na ordem em que uso): Projetos · Estudos · Trilhas · Radar de notícias · Agentes de IA · Painéis. A ideia é simples: cada coisa tem um lugar só, e o que muda todo dia (painéis) é gerado, não digitado.
+
+<details>
+<summary><b>📝 Como cada nota de estudo é montada</b></summary>
+<br/>
+
+| Parte | O que tem | Para quê |
+|---|---|---|
+| 🎯 **Objetivo** | uma frase: o que eu preciso saber fazer no fim | não estudar por estudar |
+| 🗂️ **Ficha** | definição curta, quando usar e quando não usar | consulta em 30 segundos |
+| 📐 **Diagrama** | fluxo ou camadas em Mermaid | enxergar a ideia antes do código |
+| ❌✅ **Com × sem** | o mesmo trecho sem a técnica e com ela, usando **classes reais** do RKF Bank e da Barbearia | provar a diferença no meu código |
+| 🧪 **Como testar** | o teste ou o comando que mostra o efeito | se não dá para testar, ainda não aprendi |
+
+Exemplo do padrão: na nota de **lock otimista**, o "sem" é duas transferências gravando a mesma `Conta` e uma sobrescrevendo a outra; o "com" é o `@Version` fazendo a segunda falhar, e o teste de concorrência prova isso.
+
+</details>
+
+<details>
+<summary><b>🛠️ Como os projetos são operados</b></summary>
+<br/>
+
+- 📐 **Especificação antes do código (SDD):** cada fatia nasce de uma spec com critérios de aceite; cada critério vira um teste.
+- 🍰 **Fatias pequenas:** uma entrega por vez, com PR próprio, CI verde e revisão antes de ir para a `main`.
+- 🔍 **PRs revisados:** revisão por pessoa e por ferramenta (análise estática, CodeQL e revisão assistida), nunca merge no escuro.
+- 📓 **Diário de bordo do projeto:** decisões em ADRs e histórico de cada fatia no repositório.
+- 🤖 **Agentes de IA com papéis** (implementar, revisar, testar, documentar), sempre com **revisão humana** no fim: a IA acelera, a responsabilidade é minha.
+
+</details>
+
+<details>
+<summary><b>🌱 Para quem está começando: copie o método</b></summary>
+<br/>
+
+1. **Crie uma pasta por assunto**, não por data: fica fácil achar de novo.
+2. **Escreva a nota com o mesmo molde** (objetivo, ficha, diagrama, com × sem, teste). Molde repetido vira hábito.
+3. **Use o seu próprio projeto nos exemplos**, mesmo pequeno: código copiado de curso não gruda.
+4. **Só dê o assunto como estudado quando houver um teste que passa.**
+5. **Revise por trilha, uma vez por semana:** releia as fichas, refaça um teste e anote a dúvida que sobrou.
+
+</details>
 
 <img src="assets/secoes/estudos-e-pdi.svg" width="100%" alt=""/>
 
@@ -2984,7 +3045,7 @@ flowchart LR
 
 <sub>🧠 O resumo completo de cada PDF do curso está no meu segundo cérebro (Obsidian), ligado às notas de Spring que alimentam a <a href="#-junior--pleno--onde-estou">régua Junior → Pleno</a>.</sub>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/trajetoria.svg" width="100%" alt=""/>
 
@@ -3137,7 +3198,7 @@ public void sacar(BigDecimal valor) {
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/escolha-a-sua-trilha.svg" width="100%" alt=""/>
 
@@ -3225,7 +3286,7 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/ao-vivo.svg" width="100%" alt=""/>
 
@@ -3314,7 +3375,7 @@ flowchart LR
     click E "https://github.com/k3vinrich4rd" _blank
 ```
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/ultimos-commits-e-metas.svg" width="100%" alt=""/>
 
@@ -3377,7 +3438,7 @@ flowchart LR
 
 <sub>📓 Um resumo por dia em <a href="diario/">diario/</a> · tudo isso também em <a href="progresso.md">progresso.md</a></sub>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/github-stats.svg" width="100%" alt=""/>
 
@@ -3408,7 +3469,7 @@ flowchart LR
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
 
 <img src="assets/secoes/livro-de-visitas.svg" width="100%" alt=""/>
 

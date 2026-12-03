@@ -63,6 +63,7 @@ function blocoParaRecrutadores() {
   - **[RKF Bank](${R}/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (\`Idempotency-Key\`), lock otimista (\`@Version\`) e **350+ testes** automatizados.
   - **[Barbearia Altas Horas](${R}/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint \`EXCLUDE\` no PostgreSQL contra horário duplicado e **650+ testes**.
   - **4+ anos em produção** num squad do Itaú, com code review, CI/CD e testes no dia a dia.
+  - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
 
 </td></tr>
 </table>
@@ -714,7 +715,7 @@ readme = visuais.readme;
 // Navegação de um perfil longo: índice clicável das seções ## logo depois dos números do topo e um "voltar ao topo"
 // no fim de cada seção. Âncora igual à do GitHub: minúsculas, sem pontuação/emoji (o U+FE0F fica), espaço vira hífen.
 const ancora = (titulo) => '#' + titulo.toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Pc} -]/gu, '').replace(/ /g, '-');
-const VOLTAR = '<p align="right"><sub><a href="#top">⬆️ voltar ao topo</a></sub></p>';
+const VOLTAR = '<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>';
 {
   const linhas = readme.split('\n');
   let dentroDeCodigo = false;
