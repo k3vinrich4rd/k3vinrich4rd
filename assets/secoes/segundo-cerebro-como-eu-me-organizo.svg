@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="Capítulo 11 de 18: 🧠 Segundo cérebro: como eu me organizo">
+  <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
+  <style>
+    .papel { fill: #fffdf5; stroke: #d9d2bd; }
+    .pauta { stroke: #a9c7ea; stroke-width: 1; }
+    .margem { stroke: #e0605a; stroke-width: 1.6; }
+    .tinta { fill: #1f3a5f; }
+    .leve { fill: #7a7566; }
+    .furo { fill: #e9e4d2; stroke: #cfc8b0; }
+    @media (prefers-color-scheme: dark) {
+      .papel { fill: #1b2230; stroke: #2d3748; }
+      .pauta { stroke: #2f4a6e; }
+      .margem { stroke: #c25550; }
+      .tinta { fill: #dbe7fb; }
+      .leve { fill: #8b97ab; }
+      .furo { fill: #0d1117; stroke: #2d3748; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="1199" height="51" rx="6" class="papel"/>
+  <path class="pauta" d="M0 17H1200M0 33H1200M0 49H1200" fill="none"/>
+  <line class="margem" x1="64" y1="0" x2="64" y2="52"/>
+  <circle cx="30" cy="26" r="7" class="furo"/>
+  <text x="84" y="32" class="tinta" style="font: 700 21px 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive">Cap. 11 · 🧠 Segundo cérebro: como eu me organizo</text>
+  <text x="1180" y="32" text-anchor="end" class="leve" style="font: 400 15px 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive">pág. 11/18</text>
+</svg>

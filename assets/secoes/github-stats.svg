@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="Capítulo 16 de 17: 📊 GitHub Stats">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="Capítulo 17 de 18: 📊 GitHub Stats">
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
   <style>
     .papel { fill: #fffdf5; stroke: #d9d2bd; }
@@ -20,6 +20,6 @@
   <path class="pauta" d="M0 17H1200M0 33H1200M0 49H1200" fill="none"/>
   <line class="margem" x1="64" y1="0" x2="64" y2="52"/>
   <circle cx="30" cy="26" r="7" class="furo"/>
-  <text x="84" y="32" class="tinta" style="font: 700 21px 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive">Cap. 16 · 📊 GitHub Stats</text>
-  <text x="1180" y="32" text-anchor="end" class="leve" style="font: 400 15px 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive">pág. 16/17</text>
+  <text x="84" y="32" class="tinta" style="font: 700 21px 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive">Cap. 17 · 📊 GitHub Stats</text>
+  <text x="1180" y="32" text-anchor="end" class="leve" style="font: 400 15px 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive">pág. 17/18</text>
 </svg>
