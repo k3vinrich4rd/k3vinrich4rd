@@ -2673,11 +2673,11 @@ public class Kevin extends Developer implements AprendizContinuo {
 
 ```mermaid
 flowchart TB
-    A["📖 Estudo<br/>um assunto"] --> B["📝 Nota<br/>definição + diagrama<br/>teste + com × sem"]
-    B --> C["🧭 Trilhas<br/>Java e Spring, IA,<br/>stack dos projetos"]
-    C --> D["⚙️ coletar-progresso.mjs<br/>lê o cofre"]
-    D --> E["📊 progresso.json"]
-    E --> F["📓 README ao vivo<br/>números, régua e painéis"]
+    A["📖<br/>Estudo"] --> B["📝<br/>Nota com<br/>definição,<br/>diagrama<br/>e teste"]
+    B --> C["🧭<br/>Trilhas<br/>de estudo"]
+    C --> D["⚙️<br/>Script lê<br/>o cofre"]
+    D --> E["📊<br/>Progresso<br/>em JSON"]
+    E --> F["📓<br/>README<br/>ao vivo"]
     B -. "código real" .-> G["🏦 RKF Bank<br/>✂️ Barbearia"]
 ```
 
