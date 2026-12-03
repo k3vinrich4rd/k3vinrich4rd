@@ -1810,6 +1810,7 @@ endsolid repositorios_por_ano
 > 🔥 **Próximos estudos: Java + AWS + IA, em conjunto.** O progresso de cada uma, pela porcentagem dos cursos, está em [⏱️ Últimos commits e metas](#️-últimos-commits-e-metas).
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     A["✅ 1 · RKF Bank<br/>MVP em 29/10 e<br/>em produção em 03/11"]:::feito --> B["🎓 2 · Finalizando o<br/>Java Spring Professional<br/>(DevSuperior)"]:::agora
     B --> C["☕ 3 · Java Spring Expert<br/>API REST + testes<br/>(DevSuperior)"]:::proximo
@@ -2959,6 +2960,7 @@ gantt
 </div>
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     C1["① Componentes e<br/>injeção de<br/>dependência<br/>✅ 14/14"] --> C2["② Modelo de domínio<br/>e ORM<br/>✅ 15/15"] --> C3["③ API REST, camadas,<br/>CRUD, exceções,<br/>validações<br/>✅ 23/23"] --> C4["④ JPA, consultas SQL<br/>e JPQL<br/>✅ 38/38"] --> C5["⑤ Login e controle<br/>de acesso<br/>📅 0/34"] --> C6["⑥ Homologação e<br/>implantação com<br/>CI/CD<br/>📅 0/18"]
     style C1 fill:#1f6f3f,color:#fff

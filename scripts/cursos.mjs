@@ -41,6 +41,7 @@ ${selos.join('\n')}
 </div>
 ${caps.length ? `
 \`\`\`mermaid
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     ${nos.join(' --> ')}
 ${estilos.join('\n')}
