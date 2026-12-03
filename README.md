@@ -2672,6 +2672,7 @@ public class Kevin extends Developer implements AprendizContinuo {
 > Estudo e trabalho no mesmo caderno: um cofre de notas no **Obsidian**, organizado em áreas numeradas, que alimenta este perfil sozinho. Aqui está só o método, sem as notas pessoais.
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart TB
     A["📖<br/>Estudo"] --> B["📝<br/>Nota com<br/>definição,<br/>diagrama<br/>e teste"]
     B --> C["🧭<br/>Trilhas<br/>de estudo"]
