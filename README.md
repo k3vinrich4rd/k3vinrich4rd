@@ -340,18 +340,21 @@ git clone https://github.com/k3vinrich4rd/rkf_bank.git && cd rkf_bank
 ./mvnw spring-boot:run -Dspring-boot.run.profiles=visitante      # JDK 25
 ```
 
+O CPF e a senha de demonstração das contas fictícias (Ana e Bruno) estão no guia [VISITANTES.md](https://github.com/k3vinrich4rd/rkf_bank/blob/develop/VISITANTES.md) — valem só no perfil `visitante`, na sua máquina.
+
 ```bash
 # outro terminal: entre como a Ana e veja o saldo dela
+# Troque <cpf-demo> e <senha-demo> pelos valores do VISITANTES.md
 TOKEN=$(curl -s -X POST localhost:8080/auth/login -H "Content-Type: application/json" \
-  -d '{"cpf":"246.813.579-28","senha":"Visitante@2026"}' | sed -E 's/.*"token":"([^"]+)".*/\1/')
+  -d '{"cpf":"<cpf-demo>","senha":"<senha-demo>"}' | sed -E 's/.*"token":"([^"]+)".*/\1/')
 curl -s localhost:8080/contas -H "Authorization: Bearer $TOKEN"
 # [{"agencia":"0001","numeroConta":"900001","tipoContaEnum":"CORRENTE","saldo":1000.00,"ativa":true,...}]
 ```
 
 | Conta de visitante | Login | Saldo |
 |---|---|---|
-| 🟠 **Ana Visitante** — origem | `246.813.579-28` / `Visitante@2026` | R$ 1.000,00 |
-| 🔵 **Bruno Visitante** — destino | `975.318.642-82` / `Visitante@2026` | R$ 500,00 |
+| 🟠 **Ana Visitante** — origem | `<cpf-demo>` / `<senha-demo>` (ver o guia) | R$ 1.000,00 |
+| 🔵 **Bruno Visitante** — destino | `<cpf-demo>` / `<senha-demo>` (ver o guia) | R$ 500,00 |
 
 <details>
 <summary><b>🎮 Agora é com você: escolha o que a Ana faz (clique)</b></summary>
