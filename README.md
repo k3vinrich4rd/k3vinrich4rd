@@ -2460,26 +2460,26 @@ dono só usa o id, que o proxy já tem) e `@EntityGraph` nas listas que mostram 
 
 <!-- AUTO:flashcards:START -->
 <details>
-<summary><b>🃏 Java · Por que exceção de negócio deve ser unchecked num projeto Spring?</b></summary>
+<summary><b>🃏 Spring · O que acontece se eu editar uma migração do Flyway já aplicada?</b></summary>
 <br/>
 
-O <code>@Transactional</code> só faz rollback automático em <code>RuntimeException</code>. Uma exceção checked deixaria o débito gravado pela metade.
+O checksum não bate e a aplicação não sobe (<code>Migration checksum mismatch</code>). Mudança nova = arquivo novo (<code>V6__...</code>). É uma proteção: todo banco fica igual.
 
 </details>
 
 <details>
-<summary><b>🃏 Spring · Qual a diferença entre 401 e 403?</b></summary>
+<summary><b>🃏 Spring · Por que o @Transactional não funciona numa chamada interna?</b></summary>
 <br/>
 
-<code>401</code>: não sei quem você é (sem token, vencido ou adulterado). <code>403</code>: sei quem você é, mas não pode (conta de outro cliente). No RKF Bank a regra de dono mora no <code>ContaService</code>.
+Ele é implementado por um proxy (AOP). Chamar outro método da mesma classe não passa pelo proxy, então a transação não abre.
 
 </details>
 
 <details>
-<summary><b>🃏 Spring · Por que a senha vai em BCrypt e não em SHA-256?</b></summary>
+<summary><b>🃏 Spring · Por que injeção de dependência pelo construtor?</b></summary>
 <br/>
 
-BCrypt tem salt aleatório (senhas iguais viram hashes diferentes) e é lento de propósito, o que encarece a força bruta. SHA-256 é rápido demais para senha.
+Campos <code>final</code>, dependências explícitas e teste sem Spring: <code>new ContaService(mock(ContaRepository.class))</code>.
 
 </details>
 
@@ -3356,9 +3356,9 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:agora:END -->
 
 <!-- AUTO:dica:START -->
-> 💡 **Dica do dia: `equals/hashCode por id`**  
-> Entidades em Set precisam de equals e hashCode consistentes, senão itens somem ou duplicam.  
-> <sub>Muda todo dia sozinha · 19/20</sub>
+> 💡 **Dica do dia: `Dependabot + CodeQL`**  
+> Segurança no automático: PRs de atualização e alerta de vulnerabilidade sem você lembrar de olhar.  
+> <sub>Muda todo dia sozinha · 20/20</sub>
 <!-- AUTO:dica:END -->
 
 <!-- A cobrinha é gerada pelo workflow .github/workflows/snake.yml deste repositório (branch "output"). -->
@@ -3375,8 +3375,8 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`b07d124`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/b07d12487a5e981c32f6efffc3057d4d2d5f95d0) docs(sdd): a fatia 21 passa a citar a develop mesclada (3159c59) | há 1 h |
-| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`783a244`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/783a2444164567b5c078b0e9269f82e09abdeaca) docs(sdd): a A7 da fatia 21 registra que, a 360 px, o LCP é o título | há 1 h |
+| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`b082619`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/b082619404ac449d2b3ff18f5ad984d5eb8e85db) test: espera a fachada carregar antes de conferir a proporção no E2E | há 3 h |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`dcd74bb`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/dcd74bb5400e008aa558127f6fea8c76016350d4) fix(ux): a foto retrato usa a largura da coluna e reserva a barra ao rol | há 3 h |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 2 dias |
 | 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 2 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
@@ -3384,7 +3384,7 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 | • | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`3d45c51`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/3d45c514de6442f93dc0dfa0c30290e6ce9ad765) Inserindo refatorações dos sources | 15/07/2022 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 04/12 às 22:39</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 05/12 às 04:54</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
