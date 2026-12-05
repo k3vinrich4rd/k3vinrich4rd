@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-04",
   "regua": {
     "praticadas": 13,
     "total": 15,
@@ -2224,7 +2224,7 @@
         ]
       }
     ],
-    "diasDiario30": 22,
+    "diasDiario30": 24,
     "recentes": [
       {
         "nome": "@Query e query methods",
