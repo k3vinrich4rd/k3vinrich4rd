@@ -1985,7 +1985,7 @@ quadrantChart
 | Inglês técnico | 🔄 | em andamento |
 | Mensageria e microsserviços | ⏳ | Outbox do comprovante pronto na branch `refactor/monolito-modular` (em revisão); falta o broker |
 
-<sub>✅ praticado em projeto · 🔄 em andamento · ⏳ planejado · gerado do meu Obsidian em 2026-12-01</sub>
+<sub>✅ praticado em projeto · 🔄 em andamento · ⏳ planejado · gerado do meu Obsidian em 2026-12-04</sub>
 <!-- AUTO:regua:END -->
 
 </details>
@@ -2237,7 +2237,7 @@ mindmap
 | 🔄 Idempotência e Idempotency-Key | arquitetura | — |
 | 🔄 ORM e modelo de domínio | spring | — |
 
-<sub>🤖 Lido das notas de estudo do meu Obsidian em 2026-12-01.</sub>
+<sub>🤖 Lido das notas de estudo do meu Obsidian em 2026-12-04.</sub>
 <!-- AUTO:estudos:END -->
 
 </details>
@@ -2249,7 +2249,7 @@ mindmap
 
 <!-- AUTO:cerebro:START -->
 <div align="center">
-  <img src="assets/cerebro.svg" width="100%" alt="Painel do segundo cérebro: 22 dias com registro, 175 notas, 3 trilhas e 53 assuntos praticados; progresso de cada trilha e de cada módulo"/>
+  <img src="assets/cerebro.svg" width="100%" alt="Painel do segundo cérebro: 24 dias com registro, 175 notas, 3 trilhas e 53 assuntos praticados; progresso de cada trilha e de cada módulo"/>
 </div>
 
 <details>
@@ -2257,7 +2257,7 @@ mindmap
 <br/>
 
 <table align="center"><tr>
-<td align="center">🗓️<br/><b>22</b> dias com registro<br/><sub>nos últimos 30</sub></td>
+<td align="center">🗓️<br/><b>24</b> dias com registro<br/><sub>nos últimos 30</sub></td>
 <td align="center">📚<br/><b>175</b> notas de estudo<br/><sub>61 com exemplo com × sem</sub></td>
 <td align="center">🧭<br/><b>3</b> trilhas<br/><sub>18 módulos</sub></td>
 <td align="center">✅<br/><b>53</b> assuntos<br/><sub>praticados em projeto</sub></td>
@@ -2318,7 +2318,7 @@ mindmap
 
 📝 **Estudado por último:** `Spring` @Query e query methods · `Spring` Consultas nativas · `Spring` Entidade e consulta orientada a objeto · `Dados` GROUP BY, HAVING e agregações · `Dados` Índices · `Spring` JOIN e JOIN FETCH · `Dados` JOINs · INNER, LEFT e RIGHT · `Spring` Paginação com Pageable
 
-<sub>✅ praticado em projeto · 🔄 em andamento · 📅 planejado · 📘 estudado na teoria (nota completa, ainda sem projeto) · 🤖 gerado do meu Obsidian em 2026-12-01</sub>
+<sub>✅ praticado em projeto · 🔄 em andamento · 📅 planejado · 📘 estudado na teoria (nota completa, ainda sem projeto) · 🤖 gerado do meu Obsidian em 2026-12-04</sub>
 <!-- AUTO:cerebro:END -->
 
 <details>
@@ -2859,7 +2859,7 @@ gantt
 
 **🧹 Débitos técnicos:** 9/18 resolvidos
 
-<sub>🤖 Sincronizado com o checklist do meu Obsidian em 2026-12-01.</sub>
+<sub>🤖 Sincronizado com o checklist do meu Obsidian em 2026-12-04.</sub>
 <!-- AUTO:checklist:END -->
 
 </details>
@@ -2985,7 +2985,7 @@ flowchart TB
 
 **📌 Na fila (matriculado, ainda não comecei):** [Java Spring Expert](https://devsuperior.club/courses/6) (206 aulas) · [Java Spring Reference](https://devsuperior.club/courses/7) (151 aulas) · [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) (11 aulas) · [Análise de Requisitos Expert](https://devsuperior.club/courses/10) (50 aulas) · [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) (17 aulas)
 
-<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-03.</sub>
+<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-04.</sub>
 <!-- AUTO:cursos:END -->
 
 ##### 📖 O que aprendi no Java Spring Professional
@@ -3375,8 +3375,8 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`8f0751b`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/8f0751b378aefe3e0ef004822f55c44ced09b42a) docs(contrato): 1.14.1, máscara do WhatsApp e 429 no PATCH /me | há 30 min |
-| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`72b4616`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/72b4616798db3b572d3ab53ea12073b593c8416f) docs(contrato): 1.14.0 com o WhatsApp no GET /me e PATCH /me | há 49 min |
+| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`b07d124`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/b07d12487a5e981c32f6efffc3057d4d2d5f95d0) docs(sdd): a fatia 21 passa a citar a develop mesclada (3159c59) | há 1 h |
+| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`783a244`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/783a2444164567b5c078b0e9269f82e09abdeaca) docs(sdd): a A7 da fatia 21 registra que, a 360 px, o LCP é o título | há 1 h |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 2 dias |
 | 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 2 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
@@ -3384,7 +3384,7 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 | • | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`3d45c51`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/3d45c514de6442f93dc0dfa0c30290e6ce9ad765) Inserindo refatorações dos sources | 15/07/2022 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 04/12 às 17:54</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 04/12 às 22:39</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
