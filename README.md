@@ -3375,16 +3375,16 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`344bdf0`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/344bdf0cd47761f7b9e956cbaf3448bc14177106) docs(ux): a 23B sai da develop, que já tem a 23A | há 17 h |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`76d460e`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/76d460ebc294ac368b47845415ab7b94e11c6d32) fix(ux): a 360 o fecho da home chega mais perto do rodapé | há 17 h |
-| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 3 dias |
-| 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 3 dias |
+| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`344bdf0`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/344bdf0cd47761f7b9e956cbaf3448bc14177106) docs(ux): a 23B sai da develop, que já tem a 23A | ontem |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`76d460e`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/76d460ebc294ac368b47845415ab7b94e11c6d32) fix(ux): a 360 o fecho da home chega mais perto do rodapé | ontem |
+| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 4 dias |
+| 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 4 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`3d45c51`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/3d45c514de6442f93dc0dfa0c30290e6ce9ad765) Inserindo refatorações dos sources | 15/07/2022 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 06/12 às 04:40</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 06/12 às 17:36</sub>
 <!-- AUTO:atividade:END -->
 
 </details>

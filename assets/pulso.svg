@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Pulso da semana: 42 dias seguidos, 336 contribuições em 7 dias, 1830 em 30 dias, 29 dias ativos no mês. Último commit há 17 h.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Pulso da semana: 43 dias seguidos, 337 contribuições em 7 dias, 1831 em 30 dias, 30 dias ativos no mês. Último commit ontem.">
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
   <style>
     .cel { opacity: 0; animation: acende .35s ease-out forwards; }
@@ -91,30 +91,30 @@
     <rect x="280" y="152" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.66s"><title>2026-12-03: 5</title></rect>
     <rect x="280" y="176" width="20" height="20" rx="3" fill="#1E3A8A" class="cel" style="animation-delay:0.67s"><title>2026-12-04: 106</title></rect>
     <rect x="280" y="200" width="20" height="20" rx="3" fill="#0b2a4a" class="cel" style="animation-delay:0.69s"><title>2026-12-05: 29</title></rect>
-    <rect x="304" y="56" width="20" height="20" rx="3" fill="#161b22" class="cel hoje" style="animation-delay:0.66s"><title>2026-12-06: 0</title></rect>
+    <rect x="304" y="56" width="20" height="20" rx="3" fill="#0b2a4a" class="cel hoje" style="animation-delay:0.66s"><title>2026-12-06: 1</title></rect>
   <g class="sobe" style="animation-delay:0.40s">
       <rect x="368" y="56" width="386" height="72" rx="10" fill="#0b1422" stroke="#30363d"/>
       <text x="384" y="101" font-size="22">🔥</text>
-      <text x="420" y="101" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#F97316">42</text>
+      <text x="420" y="101" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#F97316">43</text>
       <text x="468" y="100" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">dias seguidos</text>
     </g>
   <g class="sobe" style="animation-delay:0.52s">
       <rect x="774" y="56" width="386" height="72" rx="10" fill="#0b1422" stroke="#30363d"/>
       <text x="790" y="101" font-size="22">⚡</text>
-      <text x="826" y="101" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#58a6ff">336</text>
+      <text x="826" y="101" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#58a6ff">337</text>
       <text x="892" y="100" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">contribuições em 7 dias</text>
     </g>
   <g class="sobe" style="animation-delay:0.64s">
       <rect x="368" y="144" width="386" height="72" rx="10" fill="#0b1422" stroke="#30363d"/>
       <text x="384" y="189" font-size="22">📅</text>
-      <text x="420" y="189" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#3fb950">1830</text>
+      <text x="420" y="189" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#3fb950">1831</text>
       <text x="504" y="188" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">contribuições em 30 dias</text>
     </g>
   <g class="sobe" style="animation-delay:0.76s">
       <rect x="774" y="144" width="386" height="72" rx="10" fill="#0b1422" stroke="#30363d"/>
       <text x="790" y="189" font-size="22">🗓️</text>
-      <text x="826" y="189" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#d2a8ff">29</text>
+      <text x="826" y="189" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#d2a8ff">30</text>
       <text x="874" y="188" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">dias ativos no mês</text>
     </g>
-  <text x="368" y="246" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">⏱️ Último commit <tspan fill="#e6edf3" font-weight="700">há 17 h</tspan> · atualizado em 06/12 às 04:40 (Brasília)</text>
+  <text x="368" y="246" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">⏱️ Último commit <tspan fill="#e6edf3" font-weight="700">ontem</tspan> · atualizado em 06/12 às 17:36 (Brasília)</text>
 </svg>
