@@ -2460,26 +2460,26 @@ dono só usa o id, que o proxy já tem) e `@EntityGraph` nas listas que mostram 
 
 <!-- AUTO:flashcards:START -->
 <details>
-<summary><b>🃏 Spring · O que o MockMvc testa que chamar o controller direto não testa?</b></summary>
+<summary><b>🃏 IA · Que problema o MCP resolve?</b></summary>
 <br/>
 
-O JSON de verdade, o <code>@Valid</code>, a serialização e o status HTTP. Um <code>{"valor":"abc"}</code> só é pego passando pelo MockMvc.
+O N × M de integrações: cada sistema expõe um servidor MCP e qualquer IA compatível usa, como o USB-C fez com cabos.
 
 </details>
 
 <details>
-<summary><b>🃏 IA · RAG ou fine-tuning para responder sobre as decisões do time?</b></summary>
+<summary><b>🃏 IA · Por que o saldo não deve ser calculado pelo LLM?</b></summary>
 <br/>
 
-RAG: o conhecimento muda e precisa citar a fonte. Fine-tuning ensina jeito e tarefa, não fatos atualizados.
+O LLM prevê texto, não faz conta exata. Regra exata (saldo, CPF, limite) é código; o LLM interpreta e o código valida e executa.
 
 </details>
 
 <details>
-<summary><b>🃏 IA · Qual a diferença entre chatbot e agente de IA?</b></summary>
+<summary><b>🃏 LGPD · O cliente pede para apagar os dados. O banco pode dar DELETE?</b></summary>
 <br/>
 
-O chatbot responde; o agente usa ferramentas em loop até cumprir um objetivo. Por isso precisa de guardrails: ler pode ser automático, mexer em dinheiro exige confirmação humana.
+Não: registros financeiros têm guarda obrigatória por outras leis. O certo é encerrar a conta, bloquear o acesso e anonimizar ao fim do prazo.
 
 </details>
 
@@ -3356,9 +3356,9 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:agora:END -->
 
 <!-- AUTO:dica:START -->
-> 💡 **Dica do dia: `@Transactional(readOnly = true)`**  
-> Em métodos só de leitura, avisa o Hibernate para não checar mudanças nas entidades: menos trabalho e intenção clara.  
-> <sub>Muda todo dia sozinha · 1/20</sub>
+> 💡 **Dica do dia: `getReferenceById`**  
+> No update, devolve uma referência sem fazer SELECT. O banco só é consultado quando você realmente precisa dos dados.  
+> <sub>Muda todo dia sozinha · 2/20</sub>
 <!-- AUTO:dica:END -->
 
 <!-- A cobrinha é gerada pelo workflow .github/workflows/snake.yml deste repositório (branch "output"). -->
@@ -3375,8 +3375,8 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`344bdf0`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/344bdf0cd47761f7b9e956cbaf3448bc14177106) docs(ux): a 23B sai da develop, que já tem a 23A | ontem |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`76d460e`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/76d460ebc294ac368b47845415ab7b94e11c6d32) fix(ux): a 360 o fecho da home chega mais perto do rodapé | ontem |
+| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`344bdf0`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/344bdf0cd47761f7b9e956cbaf3448bc14177106) docs(ux): a 23B sai da develop, que já tem a 23A | há 2 dias |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`76d460e`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/76d460ebc294ac368b47845415ab7b94e11c6d32) fix(ux): a 360 o fecho da home chega mais perto do rodapé | há 2 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 4 dias |
 | 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 4 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
@@ -3384,7 +3384,7 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 | • | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`3d45c51`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/3d45c514de6442f93dc0dfa0c30290e6ce9ad765) Inserindo refatorações dos sources | 15/07/2022 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 06/12 às 17:36</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 07/12 às 05:21</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
