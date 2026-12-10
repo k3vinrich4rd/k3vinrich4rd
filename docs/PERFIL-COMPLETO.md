@@ -14,7 +14,7 @@
 - 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **Zup Innovation (serviço para o Itaú), jun/2022–dez/2026: Programa Catalisa e Assistant, Dev Júnior desde mai/2023 — 4+ anos**.
 - ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java, **remoto ou Grande SP**.
 - 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
-- 📧 **E-mail:** [contato@exemplo.invalid](mailto:contato@exemplo.invalid?subject=Oportunidade%20-%20Java%20Backend)
+- 📧 **E-mail:** [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
   - **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (`Idempotency-Key`), lock otimista (`@Version`) e **360 testes** automatizados.
   - **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint `EXCLUDE` no PostgreSQL contra horário duplicado e **673 testes** no backend.
@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn-Kevin Richard"/></a>
-  <a href="mailto:contato@exemplo.invalid"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail-falar comigo"/></a>
+  <a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail-falar comigo"/></a>
   <a href="../assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-1E3A8A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo-PDF"/></a>
 </p>
 <!-- AUTO:paraRecrutadores:END -->
@@ -3273,7 +3273,7 @@ public void sacar(BigDecimal valor) {
 | Beta no ar? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
 | O que está estudando? | inglês → mensageria |
-| Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [contato@exemplo.invalid](mailto:contato@exemplo.invalid) |
+| Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com) |
 <!-- AUTO:recrutador:END -->
 
 <p align="center">
@@ -3390,7 +3390,7 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| ⚡ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`8a2ec7a`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/8a2ec7a299e2e68f0c77d8b251544bdce4324f33) perf(jpa): consultas em lote (batch fetch dos papéis e busca de um barbe | há 34 min |
+| ⚡ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`8a2ec7a`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/8a2ec7a299e2e68f0c77d8b251544bdce4324f33) perf(jpa): consultas em lote (batch fetch dos papéis e busca de um barbe | há 57 min |
 | 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`2dce4db`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/2dce4db3d0a5dc91e9ee7a78a2d104ca88f84bef) test: A29 de push e A10 do E2E usam a mesma fonte de tempo (venciam com  | há 3 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 8 dias |
 | 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 8 dias |
@@ -3399,7 +3399,7 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 | • | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`3d45c51`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/3d45c514de6442f93dc0dfa0c30290e6ce9ad765) Inserindo refatorações dos sources | 15/07/2022 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 10/12 às 12:53</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 10/12 às 13:16</sub>
 <!-- AUTO:atividade:END -->
 
 </details>

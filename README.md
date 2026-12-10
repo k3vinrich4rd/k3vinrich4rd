@@ -8,6 +8,9 @@
 Osasco/SP · disponível para início imediato
 
 <!-- AUTO:contato:START -->
+<a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail"/></a>
+<a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-1E3A8A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"/></a>
 <!-- AUTO:contato:END -->
 
 </div>
@@ -85,6 +88,9 @@ Tecnólogo em Análise e Desenvolvimento de Sistemas (Anhanguera, 2024), com cer
 ## Contato
 
 <!-- AUTO:contatoTexto:START -->
+- LinkedIn: [kevinrichard-java](https://www.linkedin.com/in/kevinrichard-java/)
+- E-mail: [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
+- Currículo: [PDF](assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf)
 <!-- AUTO:contatoTexto:END -->
 
 <p align="center"><sub>Mais: estudos, PDI, trilhas, diário e segundo cérebro em <a href="docs/README.md">docs/</a>.</sub></p>
