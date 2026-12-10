@@ -3390,16 +3390,16 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| ⚡ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`8a2ec7a`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/8a2ec7a299e2e68f0c77d8b251544bdce4324f33) perf(jpa): consultas em lote (batch fetch dos papéis e busca de um barbe | há 57 min |
-| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`2dce4db`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/2dce4db3d0a5dc91e9ee7a78a2d104ca88f84bef) test: A29 de push e A10 do E2E usam a mesma fonte de tempo (venciam com  | há 3 dias |
+| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 5 h |
+| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 5 h |
+| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`d114385`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/d114385573be63b9c00771c58d79976d7c14c8d2) docs(design): telas da versão final como referência do front | há 6 h |
+| ⚡ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`8a2ec7a`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/8a2ec7a299e2e68f0c77d8b251544bdce4324f33) perf(jpa): consultas em lote (batch fetch dos papéis e busca de um barbe | há 8 h |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 8 dias |
-| 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 8 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
-| • | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`3d45c51`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/3d45c514de6442f93dc0dfa0c30290e6ce9ad765) Inserindo refatorações dos sources | 15/07/2022 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 10/12 às 13:16</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 10/12 às 19:53</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
