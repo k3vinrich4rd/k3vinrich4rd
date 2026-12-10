@@ -2460,26 +2460,26 @@ dono só usa o id, que o proxy já tem) e `@EntityGraph` nas listas que mostram 
 
 <!-- AUTO:flashcards:START -->
 <details>
-<summary><b>🃏 Java · == ou equals para comparar dois BigDecimal?</b></summary>
+<summary><b>🃏 Java · Por que exceção de negócio deve ser unchecked num projeto Spring?</b></summary>
 <br/>
 
-Nenhum dos dois: <code>==</code> compara endereço e <code>equals</code> compara a escala (<code>1.0</code> ≠ <code>1.00</code>). Para valor, use <code>compareTo(...) == 0</code>.
+O <code>@Transactional</code> só faz rollback automático em <code>RuntimeException</code>. Uma exceção checked deixaria o débito gravado pela metade.
 
 </details>
 
 <details>
-<summary><b>🃏 Java · Por que records são ótimos para DTO e péssimos para entidade JPA?</b></summary>
+<summary><b>🃏 Spring · Qual a diferença entre 401 e 403?</b></summary>
 <br/>
 
-Records são imutáveis e já trazem <code>equals</code>, <code>hashCode</code> e <code>toString</code>. O Hibernate precisa de construtor vazio e de alterar campos, o que record não permite. Cuidado: o <code>toString</code> automático pode vazar senha no log.
+<code>401</code>: não sei quem você é (sem token, vencido ou adulterado). <code>403</code>: sei quem você é, mas não pode (conta de outro cliente). No RKF Bank a regra de dono mora no <code>ContaService</code>.
 
 </details>
 
 <details>
-<summary><b>🃏 Java · O que é uma race condition?</b></summary>
+<summary><b>🃏 Spring · Por que a senha vai em BCrypt e não em SHA-256?</b></summary>
 <br/>
 
-Duas threads leem o mesmo valor e gravam por cima uma da outra. Em memória resolve com <code>AtomicInteger</code>/<code>synchronized</code>; no banco, com lock otimista (<code>@Version</code>), que no RKF Bank vira <code>409</code>.
+BCrypt tem salt aleatório (senhas iguais viram hashes diferentes) e é lento de propósito, o que encarece a força bruta. SHA-256 é rápido demais para senha.
 
 </details>
 
@@ -3356,9 +3356,9 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:agora:END -->
 
 <!-- AUTO:dica:START -->
-> 💡 **Dica do dia: `BigDecimal`**  
-> Dinheiro nunca em double: 0.1 + 0.2 em double dá 0.30000000000000004.  
-> <sub>Muda todo dia sozinha · 4/20</sub>
+> 💡 **Dica do dia: `open-in-view=false`**  
+> Desligar evita consultas escondidas na camada web e expõe cedo o famoso LazyInitializationException.  
+> <sub>Muda todo dia sozinha · 5/20</sub>
 <!-- AUTO:dica:END -->
 
 <!-- A cobrinha é gerada pelo workflow .github/workflows/snake.yml deste repositório (branch "output"). -->
@@ -3376,15 +3376,15 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
 | 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`2dce4db`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/2dce4db3d0a5dc91e9ee7a78a2d104ca88f84bef) test: A29 de push e A10 do E2E usam a mesma fonte de tempo (venciam com  | há 2 dias |
-| ✨ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`165e3b3`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/165e3b3e1aad8ac1bb50485ec61f71327a2bc260) feat(banco): Fatia 24 · banco que dorme e acorda sozinho (pool sem conex | há 2 dias |
-| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 6 dias |
-| 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 6 dias |
+| ✨ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`165e3b3`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/165e3b3e1aad8ac1bb50485ec61f71327a2bc260) feat(banco): Fatia 24 · banco que dorme e acorda sozinho (pool sem conex | há 3 dias |
+| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 7 dias |
+| 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 7 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`3d45c51`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/3d45c514de6442f93dc0dfa0c30290e6ce9ad765) Inserindo refatorações dos sources | 15/07/2022 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 09/12 às 08:31</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 10/12 às 00:11</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
