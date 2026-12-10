@@ -2952,6 +2952,21 @@ gantt
 > O que estou estudando agora, com o progresso lido da própria plataforma do curso. Cada capítulo termina com um **desafio entregue no GitHub**, e é a teoria por trás do que eu pratico no [RKF Bank](#-rkf-bank--em-produção).
 
 <!-- AUTO:cursos:START -->
+**🧭 Trilha de estudos (cursos que já tenho, na ordem do plano):**
+
+| # | Curso | Plataforma | Quando | Progresso |
+|:-:|---|---|:-:|:-:|
+| 1 | [Java Spring Professional](https://devsuperior.club/courses/5) | DevSuperior | Agora (foco atual) | <img src="https://img.shields.io/badge/63%25-F97316?style=flat-square" alt="63%"/> |
+| 2 | Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS | Udemy | Seg/Qua | <img src="https://img.shields.io/badge/17%25-F97316?style=flat-square" alt="17%"/> |
+| 3 | Java Unit Testing com Spring Boot, TDD, Junit e Mockito | Udemy | Seg/Qua | <img src="https://img.shields.io/badge/0%25-6e7681?style=flat-square" alt="0%"/> |
+| 4 | Formação Inteligência Artificial: Do Zero ao Avançado | Udemy | Ter/Qui | <img src="https://img.shields.io/badge/0%25-6e7681?style=flat-square" alt="0%"/> |
+| 5 | Ultimate AWS Certified Cloud Practitioner CLF-C02 | Udemy | Sex | <img src="https://img.shields.io/badge/0%25-6e7681?style=flat-square" alt="0%"/> |
+| 6 | AWS, na prática! | Udemy | Sex | <img src="https://img.shields.io/badge/0%25-6e7681?style=flat-square" alt="0%"/> |
+| 7 | Terraform - Do Básico ao Avançado | Udemy | Sex | <img src="https://img.shields.io/badge/0%25-6e7681?style=flat-square" alt="0%"/> |
+
+**Concluídos:** ✅ Kotlin e Spring do ZERO ao Avançado (Udemy) · ✅ Java COMPLETO Programação Orientada a Objetos + Projetos (Udemy) · ✅ Algoritmo e Lógica de Programação do Absoluto ZERO! (Udemy)
+
+
 #### ☕ [Java Spring Professional](https://devsuperior.club/courses/5) · DevSuperior
 
 <div align="center">
@@ -2985,7 +3000,7 @@ flowchart TB
 
 **📌 Na fila (matriculado, ainda não comecei):** [Java Spring Expert](https://devsuperior.club/courses/6) (206 aulas) · [Java Spring Reference](https://devsuperior.club/courses/7) (151 aulas) · [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) (11 aulas) · [Análise de Requisitos Expert](https://devsuperior.club/courses/10) (50 aulas) · [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) (17 aulas)
 
-<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-05.</sub>
+<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-10.</sub>
 <!-- AUTO:cursos:END -->
 
 ##### 📖 O que aprendi no Java Spring Professional
@@ -3375,16 +3390,16 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`2dce4db`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/2dce4db3d0a5dc91e9ee7a78a2d104ca88f84bef) test: A29 de push e A10 do E2E usam a mesma fonte de tempo (venciam com  | há 2 dias |
-| ✨ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`165e3b3`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/165e3b3e1aad8ac1bb50485ec61f71327a2bc260) feat(banco): Fatia 24 · banco que dorme e acorda sozinho (pool sem conex | há 3 dias |
-| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 7 dias |
-| 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 7 dias |
+| ⚡ | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`8a2ec7a`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/8a2ec7a299e2e68f0c77d8b251544bdce4324f33) perf(jpa): consultas em lote (batch fetch dos papéis e busca de um barbe | há 34 min |
+| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`2dce4db`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/2dce4db3d0a5dc91e9ee7a78a2d104ca88f84bef) test: A29 de push e A10 do E2E usam a mesma fonte de tempo (venciam com  | há 3 dias |
+| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 8 dias |
+| 📝 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | há 8 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`3d45c51`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/3d45c514de6442f93dc0dfa0c30290e6ce9ad765) Inserindo refatorações dos sources | 15/07/2022 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 10/12 às 00:11</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 10/12 às 12:53</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
