@@ -58,7 +58,7 @@
     <text x="40" y="150" font-size="64" font-weight="800" fill="#ffffff" class="entra" style="animation-delay:.3s">Kevin Richard</text>
     <text x="42" y="196" font-size="28" font-weight="700" fill="url(#marca)" class="entra" style="animation-delay:.5s">Java Backend Developer</text>
     <text x="42" y="230" font-size="17" fill="#c9d1d9" class="entra" style="animation-delay:.7s">Spring Boot · JPA/Hibernate · Testes · CI/CD · Cloud</text>
-    <text x="42" y="258" font-size="15" fill="#8b949e" class="entra" style="animation-delay:.9s">4+ anos na Zup (Itaú, 2022–2026) · aberto a oportunidades · Osasco, SP</text>
+    <text x="42" y="258" font-size="15" fill="#8b949e" class="entra" style="animation-delay:.9s">4+ anos na Zup (serviço para o Itaú, jun/2022–dez/2026) · aberto a oportunidades · Osasco, SP</text>
 
     <g class="entra" style="animation-delay:1.1s">
       <rect x="40" y="296" width="170" height="58" rx="10" fill="#0d1117" stroke="#30363d"/>
@@ -109,7 +109,7 @@
     <text x="24" y="64" class="mono"><tspan fill="#F97316" font-weight="bold">➜ </tspan><tspan fill="#58a6ff">~ </tspan><tspan class="digita" fill="#e6edf3">kevin --status</tspan></text>
     <g>
       <text x="24" y="92" class="mono ln" style="animation-delay:1.20s"><tspan class="key">nível</tspan><tspan x="110" class="val">Junior → Pleno</tspan></text>
-      <text x="24" y="117" class="mono ln" style="animation-delay:1.55s"><tspan class="key">empresa</tspan><tspan x="110" class="val">Zup Innovation · 2022–2026</tspan></text>
+      <text x="24" y="117" class="mono ln" style="animation-delay:1.55s"><tspan class="key">empresa</tspan><tspan x="110" class="val">Zup Innovation · jun/2022–dez/2026</tspan></text>
       <text x="24" y="142" class="mono ln" style="animation-delay:1.90s"><tspan class="key">stack</tspan><tspan x="110" class="val">Java 25 · Spring Boot 4</tspan></text>
       <text x="24" y="167" class="mono ln" style="animation-delay:2.25s"><tspan class="key">projeto</tspan><tspan x="110" class="val">RKF Bank · projeto de portfólio</tspan></text>
       <text x="24" y="192" class="mono ln" style="animation-delay:2.60s"><tspan class="key">testes</tspan><tspan x="110" class="ok">360 ✔ BUILD SUCCESS</tspan></text>

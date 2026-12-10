@@ -4,10 +4,10 @@
 // Como executar: node scripts/atualizar-readme.mjs --api   (sem --api, pula as chamadas à API do GitHub)
 // Rodado por: Action "Atualizar README" (.github/workflows/atualizar-readme.yml) ou à mão.
 import path from 'node:path';
-import { RAIZ, ler, escrever, substituirBloco, xml } from './lib.mjs';
+import { RAIZ, ler, escrever, substituirBloco, xml, ARQUIVO_PERFIL_COMPLETO, paraDocs, deDocs } from './lib.mjs';
 import * as svg from './svgs.mjs';
 import { aplicar as aplicarVisuais } from './visuais.mjs';
-import { blocoCursos } from './cursos.mjs';
+import { blocoCursos, blocoCursosCompacto } from './cursos.mjs';
 
 const USUARIO = 'k3vinrich4rd';
 // O e-mail de contato vem de fora do código (variável PERFIL_EMAIL), para nenhum script guardar o endereço.
@@ -64,14 +64,14 @@ function blocoParaRecrutadores() {
 
 ### 🎯 Para recrutadores (30 segundos)
 
-- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que prestou serviço para o **Itaú**.
+- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **Zup Innovation (serviço para o Itaú), jun/2022–dez/2026: Programa Catalisa e Assistant, Dev Júnior desde mai/2023 — 4+ anos**.
 - ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java, **remoto ou Grande SP**.
 - 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
 - 📧 **E-mail:** [${EMAIL}](mailto:${EMAIL}?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
-  - **[RKF Bank](${R}/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (\`Idempotency-Key\`), lock otimista (\`@Version\`) e **350+ testes** automatizados.
-  - **[Barbearia Altas Horas](${R}/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint \`EXCLUDE\` no PostgreSQL contra horário duplicado e **650+ testes**.
-  - **4+ anos em produção** num squad do Itaú (2022–2026), com code review, CI/CD e testes no dia a dia.
+  - **[RKF Bank](${R}/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (\`Idempotency-Key\`), lock otimista (\`@Version\`) e **${rkf.testes} testes** automatizados.
+  - **[Barbearia Altas Horas](${R}/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint \`EXCLUDE\` no PostgreSQL contra horário duplicado e **673 testes** no backend.
+  - **Zup Innovation (serviço para o Itaú), jun/2022–dez/2026: Programa Catalisa e Assistant, Dev Júnior desde mai/2023 — 4+ anos**, com code review, CI/CD e testes no dia a dia.
   - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
 
 </td></tr>
@@ -87,9 +87,9 @@ function blocoParaRecrutadores() {
 function blocoRecrutador() {
   return `| Pergunta | Resposta rápida |
 |---|---|
-| Quem é? | Dev **Java backend**, **4+ anos na Zup Innovation** (serviço para o **Itaú**, 2022–2026), em transição para **Pleno** e **aberto a novas oportunidades** (**${regua.praticadas}/${regua.total}** competências já praticadas) |
+| Quem é? | Dev **Java backend**, **Zup Innovation (serviço para o Itaú), jun/2022–dez/2026: Programa Catalisa e Assistant, Dev Júnior desde mai/2023 — 4+ anos**, em transição para **Pleno** e **aberto a novas oportunidades** (**${regua.praticadas}/${regua.total}** competências já praticadas) |
 | Em produção? | **[RKF Bank](https://github.com/${USUARIO}/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **${rkf.testes} testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
-| Construindo agora? | **[Barbearia Altas Horas](https://github.com/${USUARIO}/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
+| Beta no ar? | **[Barbearia Altas Horas](https://github.com/${USUARIO}/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
 | O que está estudando? | ${p.trilha.map(apelido).join(' → ')} |
 | Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [${EMAIL}](mailto:${EMAIL}) |`;
@@ -301,7 +301,7 @@ function svgBanner() {
   }).join('\n    ');
   const linhas = [
     ['nível', 'Junior → Pleno', ''],
-    ['empresa', 'Zup Innovation · 2022–2026', ''],
+    ['empresa', 'Zup Innovation · jun/2022–dez/2026', ''],
     ['stack', 'Java 25 · Spring Boot 4', ''],
     ['projeto', 'RKF Bank · projeto de portfólio', ''],
     ['testes', `${rkf.testes} ✔ BUILD SUCCESS`, 'ok'],
@@ -356,7 +356,7 @@ function svgBanner() {
     <text x="40" y="150" font-size="64" font-weight="800" fill="#ffffff" class="entra" style="animation-delay:.3s">Kevin Richard</text>
     <text x="42" y="196" font-size="28" font-weight="700" fill="url(#marca)" class="entra" style="animation-delay:.5s">Java Backend Developer</text>
     <text x="42" y="230" font-size="17" fill="#c9d1d9" class="entra" style="animation-delay:.7s">Spring Boot · JPA/Hibernate · Testes · CI/CD · Cloud</text>
-    <text x="42" y="258" font-size="15" fill="#8b949e" class="entra" style="animation-delay:.9s">4+ anos na Zup (Itaú, 2022–2026) · aberto a oportunidades · Osasco, SP</text>
+    <text x="42" y="258" font-size="15" fill="#8b949e" class="entra" style="animation-delay:.9s">4+ anos na Zup (serviço para o Itaú, jun/2022–dez/2026) · aberto a oportunidades · Osasco, SP</text>
 
     <g class="entra" style="animation-delay:1.1s">
       <rect x="40" y="296" width="170" height="58" rx="10" fill="#0d1117" stroke="#30363d"/>
@@ -650,8 +650,10 @@ ${c.trilhas.map(detalhe).join('\n\n')}
 <sub>✅ praticado em projeto · 🔄 em andamento · 📅 planejado · 📘 estudado na teoria (nota completa, ainda sem projeto) · 🤖 gerado do meu Obsidian em ${p.atualizado}</sub>`;
 }
 
-const arquivoReadme = path.join(RAIZ, 'README.md');
-let readme = ler(arquivoReadme);
+// README.md é enxuto (contato, projetos e trilha); o perfil completo, com todos os blocos AUTO longos, fica em docs/.
+const arquivoReadme = ARQUIVO_PERFIL_COMPLETO;
+const ARQUIVO_README_ENXUTO = path.join(RAIZ, 'README.md');
+let readme = deDocs(ler(arquivoReadme));
 readme = substituirBloco(readme, 'status', blocoStatus());
 readme = substituirBloco(readme, 'recrutador', blocoRecrutador());
 readme = substituirBloco(readme, 'paraRecrutadores', blocoParaRecrutadores());
@@ -817,8 +819,23 @@ const botoes = {
   'email.svg': ['Enviar e-mail', { icone: '✉️', largura: 190, cor: '#ff7b72' }],
 };
 
+// ---------- README enxuto (README.md): só contato (e-mail vem de PERFIL_EMAIL), nº de testes e trilha de cursos ----------
+function botoesContato() {
+  const btn = (rotulo, cor, logo, url, alt) =>
+    `<a href="${url}"><img src="https://img.shields.io/badge/${rotulo}-${cor}?style=for-the-badge&logo=${logo}&logoColor=white" alt="${alt}"/></a>`;
+  return `${btn('LinkedIn-Kevin%20Richard', '0A66C2', 'linkedin', 'https://www.linkedin.com/in/kevinrichard-java/', 'LinkedIn')}
+${btn('E--mail-falar%20comigo', 'D14836', 'gmail', `mailto:${EMAIL}?subject=Oportunidade%20-%20Java%20Backend`, 'Enviar e-mail')}
+${btn('Curr%C3%ADculo-PDF', '1E3A8A', 'adobeacrobatreader', 'assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf', 'Currículo em PDF')}`;
+}
+let readmeEnxuto = ler(ARQUIVO_README_ENXUTO) ?? '';
+readmeEnxuto = substituirBloco(readmeEnxuto, 'contato', botoesContato());
+readmeEnxuto = substituirBloco(readmeEnxuto, 'contatoTexto', `- LinkedIn: [kevinrichard-java](https://www.linkedin.com/in/kevinrichard-java/)\n- E-mail: [${EMAIL}](mailto:${EMAIL}?subject=Oportunidade%20-%20Java%20Backend)\n- Currículo: [PDF](assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf)`);
+readmeEnxuto = substituirBloco(readmeEnxuto, 'cursos', blocoCursosCompacto(JSON.parse(ler(path.join(RAIZ, 'cursos.json')) ?? '{}')));
+readmeEnxuto = readmeEnxuto.replace(/\d+(?= testes automatizados no backend do RKF Bank)/, rkf.testes);
+
 const mudancas = [
-  escrever(arquivoReadme, readme) && 'README.md',
+  escrever(arquivoReadme, paraDocs(readme)) && 'docs/PERFIL-COMPLETO.md',
+  escrever(ARQUIVO_README_ENXUTO, readmeEnxuto) && 'README.md',
   ...Object.entries(arquivosSvg).map(([nome, conteudo]) => escrever(path.join(RAIZ, 'assets', nome), conteudo) && `assets/${nome}`),
   ...Object.entries(botoes).map(([nome, [texto, op]]) => escrever(path.join(RAIZ, 'assets', 'botoes', nome), svg.botao(texto, op)) && `assets/botoes/${nome}`),
   escrever(path.join(RAIZ, 'assets', 'banner.svg'), svgBanner()) && 'assets/banner.svg',

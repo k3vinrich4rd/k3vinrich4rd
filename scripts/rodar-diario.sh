@@ -28,7 +28,7 @@ if [ "$SECO" = "--seco" ]; then node scripts/perfil-diario.mjs --seco; exit 0; f
 saida="$(node scripts/perfil-diario.mjs)"; echo "$saida"
 node scripts/atualizar-readme.mjs >/dev/null # cabeçalhos das seções, índice e SVGs (sem API)
 
-git add README.md progresso.md diario metas assets
+git add README.md docs progresso.md diario metas assets
 if git diff --cached --quiet; then echo "Nada mudou: sem commit."; exit 0; fi
 dia="$(TZ=America/Sao_Paulo date +%F)"
 if git diff --cached --name-only | grep -qx "diario/$dia.md"; then

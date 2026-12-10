@@ -1,10 +1,10 @@
 // Rotina diária do perfil (workflow .github/workflows/perfil-diario.yml, também roda na máquina do Kevin).
 //
 // O que faz, sem nunca criar commit vazio (quem commita é o workflow, só se algum arquivo mudou):
-//  1. README, entre <!-- ULTIMOS-COMMITS:START/END -->: o último commit de cada projeto público recente do Kevin
+//  1. docs/PERFIL-COMPLETO.md, entre <!-- ULTIMOS-COMMITS:START/END -->: o último commit de cada projeto público recente do Kevin
 //     (branch padrão e develop). Repositório privado não aparece (nem nome, nem data, nem link). A frase de abertura
 //     imediatamente acima do marcador também é mantida por este script.
-//  2. README, entre <!-- METAS:START/END -->: desenha o que estiver em metas/progresso.json. Este script NÃO calcula
+//  2. docs/PERFIL-COMPLETO.md, entre <!-- METAS:START/END -->: desenha o que estiver em metas/progresso.json. Este script NÃO calcula
 //     meta nenhuma: quem decide quais commits contam é a rotina do Black, que reescreve aquele arquivo.
 //  3. diario/AAAA-MM-DD.md (data de Brasília): o resumo do dia. Fonte, nesta ordem:
 //     a) diario/inbox/AAAA-MM-DD.md (o resumo do diário do Obsidian, publicado pela rotina do Black);
@@ -25,6 +25,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { paraDocs, deDocs } from './lib.mjs';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const USUARIO = process.env.PERFIL_USUARIO || 'k3vinrich4rd';
@@ -262,8 +263,9 @@ const privado = (repo) => {
   const r = porNome.get(cheio);
   return !r || r.private; // desconhecido conta como privado: na dúvida, não expõe
 };
-const arquivoReadme = path.join(RAIZ, 'README.md');
-let readme = ler(arquivoReadme);
+// O bloco de últimos commits e metas mora no perfil completo (docs/PERFIL-COMPLETO.md), não no README enxuto.
+const arquivoReadme = path.join(RAIZ, 'docs', 'PERFIL-COMPLETO.md');
+let readme = deDocs(ler(arquivoReadme));
 const blocoAtual = (nome) => new RegExp(`<!-- ${nome}:START -->\\n?([\\s\\S]*?)\\n?<!-- ${nome}:END -->`).exec(readme)?.[1] ?? '';
 let ultimos;
 let diario = null;
@@ -284,7 +286,7 @@ if (!SO_METAS) readme = substituir(readme, 'ULTIMOS-COMMITS', ultimos);
 readme = substituir(readme, 'METAS', metasMd);
 const comFrase = readme.replace(/(## ⏱️ Últimos commits e metas\n\n)> [^\n]+/, `$1> ${FRASE_ABERTURA}`);
 if (comFrase === readme && !readme.includes(`> ${FRASE_ABERTURA}`)) console.warn('aviso: frase de abertura do bloco de últimos commits não encontrada no README');
-escrever('README.md', comFrase);
+escrever('docs/PERFIL-COMPLETO.md', paraDocs(comFrase));
 
 escrever('progresso.md', `---
 atualizado: ${diario?.dia ?? dia}

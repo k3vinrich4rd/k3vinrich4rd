@@ -190,7 +190,7 @@ export function atuacao(linhas) {
   <style>${animacoes}</style>
   <rect width="1200" height="${altura}" rx="16" fill="${FUNDO}" stroke="${BORDA}"/>
   <text x="22" y="40" style="font: 800 21px ${SANS}" fill="${TEXTO}">💼 O que eu levo para o time</text>
-  <text x="1178" y="40" text-anchor="end" style="font: 400 13px ${SANS}" fill="${APAGADO}">Zup Innovation (2022–2026) · serviço para o Itaú</text>
+  <text x="1178" y="40" text-anchor="end" style="font: 400 13px ${SANS}" fill="${APAGADO}">Zup Innovation (serviço para o Itaú), jun/2022–dez/2026</text>
 ${itens}
 </svg>
 `;

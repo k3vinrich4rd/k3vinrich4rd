@@ -10,7 +10,7 @@
     @keyframes pulsa { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }</style>
   <rect width="1200" height="370" rx="16" fill="#0d1117" stroke="#30363d"/>
   <text x="22" y="40" style="font: 800 21px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">💼 O que eu levo para o time</text>
-  <text x="1178" y="40" text-anchor="end" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">Zup Innovation (2022–2026) · serviço para o Itaú</text>
+  <text x="1178" y="40" text-anchor="end" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">Zup Innovation (serviço para o Itaú), jun/2022–dez/2026</text>
   <g class="entra" style="animation-delay:0.10s">
     <rect x="20" y="64" width="1160" height="46" rx="12" fill="#161b22" stroke="#30363d"/>
     <rect x="20" y="64" width="5" height="46" rx="2.5" fill="#58a6ff"/>

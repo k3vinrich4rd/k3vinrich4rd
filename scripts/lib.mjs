@@ -65,3 +65,14 @@ export function substituirBloco(md, nome, conteudo) {
 }
 
 export const hoje = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+
+// O perfil completo (tudo que saiu do README enxuto) vive em docs/PERFIL-COMPLETO.md. Os geradores trabalham com os
+// caminhos relativos à raiz (assets/..., diario/...) e só na hora de gravar/ler o arquivo em docs/ trocam por ../
+export const ARQUIVO_PERFIL_COMPLETO = path.join(RAIZ, 'docs', 'PERFIL-COMPLETO.md');
+const PASTAS_RAIZ = 'assets|diario|metas|scripts|automacao|progresso|cursos|revisao|COMO-FUNCIONA|LINKEDIN-RASCUNHO';
+export const paraDocs = (md) =>
+  md.replace(new RegExp(`((?:src|href|srcset)=")(?=(?:${PASTAS_RAIZ}))`, 'g'), '$1../')
+    .replace(new RegExp(`(\\]\\()(?=(?:${PASTAS_RAIZ}))`, 'g'), '$1../');
+export const deDocs = (md) =>
+  md.replace(new RegExp(`((?:src|href|srcset)=")\\.\\./(?=(?:${PASTAS_RAIZ}))`, 'g'), '$1')
+    .replace(new RegExp(`(\\]\\()\\.\\./(?=(?:${PASTAS_RAIZ}))`, 'g'), '$1');
