@@ -54,9 +54,25 @@ ${tabela.join('\n')}
 <sub>${curso.aulas.feitas} de ${curso.aulas.total} aulas assistidas</sub>`;
 }
 
+const barra = (p) => `<img src="https://img.shields.io/badge/${p}%25-${p >= 100 ? '3fb950' : p > 0 ? 'F97316' : '6e7681'}?style=flat-square" alt="${p}%"/>`;
+
+// Trilha de estudos: cursos que já tenho, na ordem do plano (campo "ordem"), com % e dia da semana; concluídos no fim.
+function trilha(dados) {
+  const lista = [...(dados?.cursos ?? [])].sort((a, b) => (a.ordem ?? 99) - (b.ordem ?? 99));
+  if (!lista.length) return '';
+  const linhas = lista.map((c, i) => `| ${i + 1} | ${c.url ? `[${c.nome}](${c.url})` : c.nome} | ${c.plataforma} | ${c.agenda ?? ''} | ${barra(c.progresso ?? 0)} |`);
+  const feitos = (dados?.concluidos ?? []).map((c) => `✅ ${c.nome} (${c.plataforma})`);
+  return `**🧭 Trilha de estudos (cursos que já tenho, na ordem do plano):**
+
+| # | Curso | Plataforma | Quando | Progresso |
+|:-:|---|---|:-:|:-:|
+${linhas.join('\n')}
+${feitos.length ? `\n**Concluídos:** ${feitos.join(' · ')}\n` : ''}`;
+}
+
 export function blocoCursos(dados) {
-  const cursos = (dados?.cursos ?? []).filter((c) => c.progresso > 0);
-  const partes = cursos.length ? cursos.map(painel) : ['<sub>Nenhum curso em andamento agora.</sub>'];
+  const cursos = (dados?.cursos ?? []).filter((c) => c.progresso > 0 && c.aulas);
+  const partes = [trilha(dados), ...(cursos.length ? cursos.map(painel) : ['<sub>Nenhum curso em andamento agora.</sub>'])].filter(Boolean);
   const fila = dados?.naFila ?? [];
   if (fila.length) partes.push(`**📌 Na fila (matriculado, ainda não comecei):** ${fila.map((c) => `[${c.nome}](${c.url}) (${c.aulas} aulas)`).join(' · ')}`);
   partes.push(`<sub>🤖 Progresso lido da plataforma do curso pela minha automação em ${dados?.atualizado ?? '—'}.</sub>`);

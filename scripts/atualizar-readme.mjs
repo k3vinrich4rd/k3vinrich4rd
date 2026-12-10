@@ -10,6 +10,12 @@ import { aplicar as aplicarVisuais } from './visuais.mjs';
 import { blocoCursos } from './cursos.mjs';
 
 const USUARIO = 'k3vinrich4rd';
+// O e-mail de contato vem de fora do código (variável PERFIL_EMAIL), para nenhum script guardar o endereço.
+const EMAIL = process.env.PERFIL_EMAIL || process.env.KEVIN_EMAIL;
+if (!EMAIL) {
+  console.error('Defina a variável de ambiente PERFIL_EMAIL com o e-mail de contato antes de gerar o README.');
+  process.exit(1);
+}
 const usarApi = process.argv.includes('--api');
 const p = JSON.parse(ler(path.join(RAIZ, 'progresso.json')));
 const { regua, rkf, historico = [] } = p;
@@ -61,7 +67,7 @@ function blocoParaRecrutadores() {
 - 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que prestou serviço para o **Itaú**.
 - ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java, **remoto ou Grande SP**.
 - 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
-- 📧 **E-mail:** [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
+- 📧 **E-mail:** [${EMAIL}](mailto:${EMAIL}?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
   - **[RKF Bank](${R}/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (\`Idempotency-Key\`), lock otimista (\`@Version\`) e **350+ testes** automatizados.
   - **[Barbearia Altas Horas](${R}/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint \`EXCLUDE\` no PostgreSQL contra horário duplicado e **650+ testes**.
@@ -73,7 +79,7 @@ function blocoParaRecrutadores() {
 
 <p align="center">
   ${btn('LinkedIn-Kevin%20Richard', '0A66C2', 'linkedin', 'https://www.linkedin.com/in/kevinrichard-java/')}
-  ${btn('E--mail-falar%20comigo', 'D14836', 'gmail', 'mailto:kevinrichardve@gmail.com')}
+  ${btn('E--mail-falar%20comigo', 'D14836', 'gmail', `mailto:${EMAIL}`)}
   ${btn('Curr%C3%ADculo-PDF', '1E3A8A', 'adobeacrobatreader', 'assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf')}
 </p>`;
 }
@@ -86,7 +92,7 @@ function blocoRecrutador() {
 | Construindo agora? | **[Barbearia Altas Horas](https://github.com/${USUARIO}/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
 | O que está estudando? | ${p.trilha.map(apelido).join(' → ')} |
-| Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com) |`;
+| Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [${EMAIL}](mailto:${EMAIL}) |`;
 }
 
 function blocoRegua() {

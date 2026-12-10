@@ -46,3 +46,18 @@ A Action também roda a cada 6 horas e pelo botão "Run workflow", mesmo sem com
 | `manter-barbearia-no-ar.yml` | Mantém a API da Barbearia acordada na janela de funcionamento | terça a sábado |
 
 Regra de ouro: **não mover arquivos de lugar**; as Actions e os scripts dependem dos caminhos atuais.
+
+## Conferir o % dos cursos da Udemy
+
+O `cursos.json` guarda a trilha de estudos (campos `ordem`, `agenda` e `progresso`; `cursos[0]` precisa continuar sendo a DevSuperior, porque um badge do README lê `$.cursos[0].progresso`). O % da DevSuperior vem do Obsidian; o da Udemy se confere assim:
+
+1. Logado na Udemy no Chrome, abra o console (F12) e cole:
+
+```js
+const r=await fetch('/api-2.0/users/me/subscribed-courses/?page_size=100&fields[course]=title,completion_ratio',{headers:{accept:'application/json'}}); copy(JSON.stringify((await r.json()).results.map(c=>({title:c.title,completion_ratio:Math.round(c.completion_ratio||0)}))))
+```
+
+2. Cole o resultado (já copiado) num arquivo, por exemplo `udemy.json`.
+3. Rode `node scripts/progresso-udemy.mjs udemy.json` e depois `node scripts/atualizar-readme.mjs`.
+
+O script casa pelo título (campo `titulo` do curso), ignora acentos e o prefixo `[NEW]`, e avisa os cursos sem correspondência.

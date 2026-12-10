@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-05",
+  "atualizado": "2026-12-10",
   "cursos": [
     {
       "id": "devsuperior-5",
@@ -8,23 +8,163 @@
       "url": "https://devsuperior.club/courses/5",
       "nota": "🎓 Curso - Java Spring Professional (DevSuperior)",
       "progresso": 63,
-      "aulas": { "feitas": 90, "total": 142 },
-      "desafios": { "feitos": 4, "total": 5 },
+      "aulas": {
+        "feitas": 90,
+        "total": 142
+      },
+      "desafios": {
+        "feitos": 4,
+        "total": 5
+      },
       "capitulos": [
-        { "nome": "Componentes e injeção de dependência", "feitas": 14, "total": 14, "duracao": "1h26", "entrega": "[Cálculo de pedido](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) com `OrderService` + `ShippingService` injetados pelo Spring" },
-        { "nome": "Modelo de domínio e ORM", "feitas": 15, "total": 15, "duracao": "2h17", "entrega": "[Sistema de eventos](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) no H2 e o modelo do [DSCommerce](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM)" },
-        { "nome": "API REST, camadas, CRUD, exceções, validações", "feitas": 23, "total": 23, "duracao": "3h14", "entrega": "[CRUD de clientes](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) com **10/10** no checklist de correção" },
-        { "nome": "JPA, consultas SQL e JPQL", "feitas": 38, "total": 38, "duracao": "6h52", "entrega": "[Consulta vendas](https://github.com/k3vinrich4rd/desafio-consulta-vendas): relatório paginado + sumário por vendedor com JPQL" },
-        { "nome": "Login e controle de acesso", "feitas": 0, "total": 34, "duracao": "4h53", "entrega": "DSCommerce completo com login (OAuth2 + JWT) e pedidos" },
-        { "nome": "Homologação e implantação com CI/CD", "feitas": 0, "total": 18, "duracao": "2h09", "entrega": "Perfis dev/prod, PostgreSQL no Docker e deploy com CI/CD" }
-      ]
+        {
+          "nome": "Componentes e injeção de dependência",
+          "feitas": 14,
+          "total": 14,
+          "duracao": "1h26",
+          "entrega": "[Cálculo de pedido](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) com `OrderService` + `ShippingService` injetados pelo Spring"
+        },
+        {
+          "nome": "Modelo de domínio e ORM",
+          "feitas": 15,
+          "total": 15,
+          "duracao": "2h17",
+          "entrega": "[Sistema de eventos](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) no H2 e o modelo do [DSCommerce](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM)"
+        },
+        {
+          "nome": "API REST, camadas, CRUD, exceções, validações",
+          "feitas": 23,
+          "total": 23,
+          "duracao": "3h14",
+          "entrega": "[CRUD de clientes](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) com **10/10** no checklist de correção"
+        },
+        {
+          "nome": "JPA, consultas SQL e JPQL",
+          "feitas": 38,
+          "total": 38,
+          "duracao": "6h52",
+          "entrega": "[Consulta vendas](https://github.com/k3vinrich4rd/desafio-consulta-vendas): relatório paginado + sumário por vendedor com JPQL"
+        },
+        {
+          "nome": "Login e controle de acesso",
+          "feitas": 0,
+          "total": 34,
+          "duracao": "4h53",
+          "entrega": "DSCommerce completo com login (OAuth2 + JWT) e pedidos"
+        },
+        {
+          "nome": "Homologação e implantação com CI/CD",
+          "feitas": 0,
+          "total": 18,
+          "duracao": "2h09",
+          "entrega": "Perfis dev/prod, PostgreSQL no Docker e deploy com CI/CD"
+        }
+      ],
+      "agenda": "Agora (foco atual)",
+      "ordem": 1
+    },
+    {
+      "id": "udemy-spring-boot-expert",
+      "nome": "Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS",
+      "plataforma": "Udemy",
+      "titulo": "Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS",
+      "progresso": 17,
+      "agenda": "Seg/Qua",
+      "ordem": 2
+    },
+    {
+      "id": "udemy-java-unit-testing",
+      "nome": "Java Unit Testing com Spring Boot, TDD, Junit e Mockito",
+      "plataforma": "Udemy",
+      "titulo": "Java Unit Testing com Spring Boot, TDD, Junit e Mockito",
+      "progresso": 0,
+      "agenda": "Seg/Qua",
+      "ordem": 3
+    },
+    {
+      "id": "udemy-formacao-ia",
+      "nome": "Formação Inteligência Artificial: Do Zero ao Avançado",
+      "plataforma": "Udemy",
+      "titulo": "Formação Inteligência Artificial: Do Zero ao Avançado",
+      "progresso": 0,
+      "agenda": "Ter/Qui",
+      "ordem": 4
+    },
+    {
+      "id": "udemy-aws-clf-c02",
+      "nome": "Ultimate AWS Certified Cloud Practitioner CLF-C02",
+      "plataforma": "Udemy",
+      "titulo": "[NEW] Ultimate AWS Certified Cloud Practitioner CLF-C02",
+      "progresso": 0,
+      "agenda": "Sex",
+      "ordem": 5
+    },
+    {
+      "id": "udemy-aws-na-pratica",
+      "nome": "AWS, na prática!",
+      "plataforma": "Udemy",
+      "titulo": "AWS, na prática!",
+      "progresso": 0,
+      "agenda": "Sex",
+      "ordem": 6
+    },
+    {
+      "id": "udemy-terraform",
+      "nome": "Terraform - Do Básico ao Avançado",
+      "plataforma": "Udemy",
+      "titulo": "Terraform - Do Básico ao Avançado",
+      "progresso": 0,
+      "agenda": "Sex",
+      "ordem": 7
     }
   ],
   "naFila": [
-    { "nome": "Java Spring Expert", "plataforma": "DevSuperior", "url": "https://devsuperior.club/courses/6", "aulas": 206 },
-    { "nome": "Java Spring Reference", "plataforma": "DevSuperior", "url": "https://devsuperior.club/courses/7", "aulas": 151 },
-    { "nome": "Java Spring Tópicos Avançados", "plataforma": "DevSuperior", "url": "https://devsuperior.club/courses/63", "aulas": 11 },
-    { "nome": "Análise de Requisitos Expert", "plataforma": "DevSuperior", "url": "https://devsuperior.club/courses/10", "aulas": 50 },
-    { "nome": "Bônus Estudo de caso CI/CD AWS e Github Actions", "plataforma": "DevSuperior", "url": "https://devsuperior.club/courses/12", "aulas": 17 }
+    {
+      "nome": "Java Spring Expert",
+      "plataforma": "DevSuperior",
+      "url": "https://devsuperior.club/courses/6",
+      "aulas": 206
+    },
+    {
+      "nome": "Java Spring Reference",
+      "plataforma": "DevSuperior",
+      "url": "https://devsuperior.club/courses/7",
+      "aulas": 151
+    },
+    {
+      "nome": "Java Spring Tópicos Avançados",
+      "plataforma": "DevSuperior",
+      "url": "https://devsuperior.club/courses/63",
+      "aulas": 11
+    },
+    {
+      "nome": "Análise de Requisitos Expert",
+      "plataforma": "DevSuperior",
+      "url": "https://devsuperior.club/courses/10",
+      "aulas": 50
+    },
+    {
+      "nome": "Bônus Estudo de caso CI/CD AWS e Github Actions",
+      "plataforma": "DevSuperior",
+      "url": "https://devsuperior.club/courses/12",
+      "aulas": 17
+    }
+  ],
+  "concluidos": [
+    {
+      "nome": "Kotlin e Spring do ZERO ao Avançado",
+      "plataforma": "Udemy",
+      "progresso": 100
+    },
+    {
+      "nome": "Java COMPLETO Programação Orientada a Objetos + Projetos",
+      "plataforma": "Udemy",
+      "progresso": 100
+    },
+    {
+      "nome": "Algoritmo e Lógica de Programação do Absoluto ZERO!",
+      "plataforma": "Udemy",
+      "progresso": 100
+    }
   ]
 }
