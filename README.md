@@ -965,6 +965,8 @@ Cookie `HttpOnly` via BFF, refresh rotativo (token copiado derruba a sessão), l
 
 No produto: **RAG + MCP + Tool Calling** sobre a documentação (busca híbrida acerta 15 de 17 perguntas; só vetor, 10). No processo: um time de **13 agentes de IA**, com nomes de personalidades negras, e um **QA independente em cada PR**, que não revisa o que ele mesmo escreveu.
 
+Estudo próprio em andamento: como 4 IAs (Claude, Grok, Gemini e GitHub Copilot) dividem o trabalho, cada uma no que faz melhor. O Gemini pesquisa, o Claude confere os fatos e escreve a especificação, o Copilot faz a primeira revisão do PR e o Grok coordena. Eu sempre faço a aprovação final.
+
 </details>
 
 <details>
@@ -2944,6 +2946,7 @@ gantt
 - Isso inclui o uso estratégico de assistentes e agentes em arquitetura, documentação, code review, estudos e refinamento técnico.
 - No RKF Bank, isso virou processo: **11 skills de IA** do time (Claude Code) para implementar explicando, revisar migração, conferir o contrato, varrer CVEs, testar ponta a ponta e entregar seguindo o Git Flow.
 - Faz parte dessa trilha desenvolver comunicação técnica, visão sistêmica e capacidade de revisar criticamente o que a IA produz.
+- Caso de estudo "time de 4 IAs" (em andamento, 54%): como Claude, Grok, Gemini e Copilot passam o trabalho entre si gastando poucos tokens. São 4 partes: mapear a comunicação (75%), escolher a IA certa para cada tarefa (55%), otimizar custo e tokens (50%) e medir e contar (35%). Os 54% são a média simples das quatro (215 ÷ 4 = 53,75), em 11/12/2026.
 
 </details>
 
