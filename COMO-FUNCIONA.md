@@ -1,6 +1,6 @@
 # Como este repositório funciona
 
-O `README.md` é o perfil do GitHub do Kevin: **enxuto** (topo, sobre, stack, 2 projetos, experiência, trilha de estudos, formação, contato). Os blocos `AUTO:contato`, `AUTO:contatoTexto` e `AUTO:cursos` dele e o nº de testes do RKF Bank vêm de `scripts/atualizar-readme.mjs`. Todo o resto do perfil (estudos, PDI, régua, segundo cérebro, trajetória, ao vivo, diário) mora em [`docs/PERFIL-COMPLETO.md`](docs/PERFIL-COMPLETO.md), **parcialmente gerado**: os blocos entre marcadores
+O `README.md` é o perfil do GitHub do Kevin e é **parcialmente gerado**: os blocos entre marcadores
 `<!-- AUTO:nome:START -->` e `<!-- AUTO:nome:END -->` são reescritos por scripts. O resto do texto é manual.
 Antes de editar um trecho, procure se ele está dentro de um bloco `AUTO`; se estiver, altere o gerador em `scripts/`.
 
@@ -8,8 +8,7 @@ Antes de editar um trecho, procure se ele está dentro de um bloco `AUTO`; se es
 
 | Pasta ou arquivo | O que é | Quem mexe |
 |---|---|---|
-| `README.md` | O perfil enxuto (manual + 3 blocos `AUTO`) | Kevin e a Action |
-| `docs/` | `PERFIL-COMPLETO.md` (o perfil longo, com os blocos `AUTO`) e o índice `docs/README.md` | Action |
+| `README.md` | O perfil (manual + blocos `AUTO`) | Kevin e a Action |
 | `scripts/` | Geradores do README e dos SVGs ([guia](scripts/README.md)) | Kevin |
 | `assets/` | SVGs, cards, botões e currículo ([guia](assets/README.md)) | Action e Kevin |
 | `automacao/` | Hooks e rotinas da máquina do Kevin ([guia](automacao/README.md)) | Kevin |

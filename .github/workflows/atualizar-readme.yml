@@ -61,6 +61,6 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             mensagem="docs(perfil): atualização automática do README"
           fi
-          git add README.md docs assets
+          git add README.md assets
           git commit -m "$mensagem"
           git push || { git pull --rebase -X theirs && git push; }

@@ -78,15 +78,3 @@ export function blocoCursos(dados) {
   partes.push(`<sub>🤖 Progresso lido da plataforma do curso pela minha automação em ${dados?.atualizado ?? '—'}.</sub>`);
   return partes.join('\n\n');
 }
-
-// Versão enxuta para o README: só a tabela da trilha (sem painéis por curso), % em texto para não pesar com imagens.
-export function blocoCursosCompacto(dados) {
-  const lista = [...(dados?.cursos ?? [])].sort((a, b) => (a.ordem ?? 99) - (b.ordem ?? 99));
-  const linhas = lista.map((c, i) => `| ${i + 1} | ${c.url ? `[${c.nome}](${c.url})` : c.nome} | ${c.plataforma} | ${c.agenda ?? ''} | ${c.progresso ?? 0}% |`);
-  const feitos = (dados?.concluidos ?? []).map((c) => `${c.nome} (${c.plataforma})`);
-  return `| # | Curso | Plataforma | Quando | Progresso |
-|:-:|---|---|:-:|:-:|
-${linhas.join('\n')}
-${feitos.length ? `\n**Concluídos:** ${feitos.join(' · ')}\n` : ''}
-<sub>Progresso lido da plataforma do curso em ${dados?.atualizado ?? '—'}. Detalhe de cada curso em [docs/PERFIL-COMPLETO.md](docs/PERFIL-COMPLETO.md#-cursos-em-andamento).</sub>`;
-}

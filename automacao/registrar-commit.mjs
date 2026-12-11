@@ -133,7 +133,7 @@ function atualizarPerfil(c) {
   execFileSync(process.execPath, [path.join(RAIZ, 'scripts', 'coletar-progresso.mjs')], { cwd: RAIZ, stdio: 'ignore' });
   execFileSync(process.execPath, [path.join(RAIZ, 'scripts', 'atualizar-readme.mjs')], { cwd: RAIZ, stdio: 'ignore' });
   if (!temGit) return log('perfil sem git: README regenerado, sem commit');
-  git(['add', 'README.md', 'docs', 'progresso.json', 'assets'], RAIZ);
+  git(['add', 'README.md', 'progresso.json', 'assets'], RAIZ);
   if (!git(['diff', '--cached', '--name-only'], RAIZ)) return;
   const origem = ehPrivado(c) ? '' : ` (${c.nome} ${c.curto})`;
   git(['commit', '-m', `docs(perfil): atualiza progresso${origem}`], RAIZ, env);
