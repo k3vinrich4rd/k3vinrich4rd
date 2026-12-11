@@ -227,7 +227,7 @@ mindmap
 | Bancos | [![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/backend/src/main/resources/db/migration) [![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/backend/src/main/resources/db/migration) [![](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb) [![](https://img.shields.io/badge/H2-003545?style=flat-square)](https://github.com/k3vinrich4rd/workshop-springboot4-jpa) |
 | Testes | [![](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/services/IdempotenciaServiceTest.java) [![](https://img.shields.io/badge/Mockito-78A641?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockito) [![](https://img.shields.io/badge/MockMvc-6DB33F?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockMvc) [![](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/PostgresTestcontainers.java) [![](https://img.shields.io/badge/JaCoCo-C21325?style=flat-square)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
 | DevOps | [![](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/Dockerfile) [![](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/.github/workflows) [![](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/pom.xml) [![](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](#-cursos-em-andamento) |
-| Observabilidade | [![](https://img.shields.io/badge/Log4j2-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/FiltroLogRequisicao.java) |
+| Observabilidade | [![](https://img.shields.io/badge/Log4j2-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/FiltroLogRequisicao.java) · Datadog e Splunk no trabalho (uso prático: dashboards e consulta de logs) |
 | Ferramentas | [![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/pulls?q=is%3Apr+is%3Amerged) [![](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/.run) [![](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank) [![](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
 
 </details>
@@ -964,6 +964,8 @@ Cookie `HttpOnly` via BFF, refresh rotativo (token copiado derruba a sessão), l
 <br/>
 
 No produto: **RAG + MCP + Tool Calling** sobre a documentação (busca híbrida acerta 15 de 17 perguntas; só vetor, 10). No processo: um time de **13 agentes de IA**, com nomes de personalidades negras, e um **QA independente em cada PR**, que não revisa o que ele mesmo escreveu.
+
+**Estudo próprio, em andamento:** como 4 IAs (Claude, Grok, Gemini e GitHub Copilot) dividem o trabalho. O Gemini pesquisa, o Claude confere os fatos e escreve a especificação, o Copilot faz a primeira revisão do PR e o Grok coordena. Eu aprovo cada entrega.
 
 </details>
 
@@ -2944,6 +2946,7 @@ gantt
 - Isso inclui o uso estratégico de assistentes e agentes em arquitetura, documentação, code review, estudos e refinamento técnico.
 - No RKF Bank, isso virou processo: **11 skills de IA** do time (Claude Code) para implementar explicando, revisar migração, conferir o contrato, varrer CVEs, testar ponta a ponta e entregar seguindo o Git Flow.
 - Faz parte dessa trilha desenvolver comunicação técnica, visão sistêmica e capacidade de revisar criticamente o que a IA produz.
+- Caso de estudo “time de 4 IAs” (em andamento): como Claude, Grok, Gemini e Copilot passam o trabalho entre si gastando poucos tokens, em 4 partes: mapear a comunicação, escolher a IA certa para cada tarefa, otimizar custo e tokens, e medir e contar o resultado.
 
 </details>
 
