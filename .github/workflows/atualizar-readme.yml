@@ -41,7 +41,6 @@ jobs:
         run: node scripts/atualizar-readme.mjs --api
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PERFIL_EMAIL: kevinrichardve@gmail.com # contato público do README (o script não guarda o endereço)
 
       # Ofensiva com o PC desligado: a primeira atualização do dia (a dica muda à meia-noite de Brasília) sai
       # com o autor Kevin quando ele ainda não tem commit hoje; as demais seguem como github-actions[bot].
