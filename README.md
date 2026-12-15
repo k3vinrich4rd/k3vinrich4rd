@@ -24,7 +24,7 @@
 
 - 💼 **4+ anos na Zup Innovation** (2022–2026), em squad que prestou serviço para o **Itaú**: code review, CI/CD e testes no dia a dia.
 - 🛠️ **Java · Spring Boot · JPA/Hibernate · PostgreSQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions**
-- 📍 Osasco/SP · PcD · **foco em 100% remoto (Brasil ou exterior)** · também avalio híbrido ou presencial · início imediato · vaga Júnior ou Pleno em backend Java
+- 📍 Osasco/SP · PcD · início imediato · vaga Júnior ou Pleno em backend Java
 
 </td></tr></table>
 
@@ -57,21 +57,23 @@
         <source media="(prefers-color-scheme: light)" srcset="assets/destaques/rkf-bank-claro.svg"/>
         <img src="assets/destaques/rkf-bank-escuro.svg" width="100%" alt="RKF Bank, banco digital de portfólio: ver o código"/>
       </picture></a>
+      <sub>🎓 <b>Projeto de portfólio:</b> banco simulado para estudo, sem clientes nem dinheiro real.</sub><br/>
       <sub>Idempotência com <code>Idempotency-Key</code> · lock otimista (<code>@Version</code>) · JWT · Flyway · <b>350+ testes</b></sub><br/>
       <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml/badge.svg?branch=develop" alt="CI do RKF Bank"/></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas"><picture>
         <source media="(prefers-color-scheme: light)" srcset="assets/destaques/barbearia-claro.svg"/>
-        <img src="assets/destaques/barbearia-escuro.svg" width="100%" alt="Barbearia Altas Horas, agenda online: ver o código"/>
+        <img src="assets/destaques/barbearia-escuro.svg" width="100%" alt="Barbearia Altas Horas, agenda online em beta (portfólio e projeto real): ver o código"/>
       </picture></a>
+      <sub>💈 <b>Portfólio que vai virar app real:</b> depois do beta, site e app na Play Store para os clientes da barbearia do meu pai.</sub><br/>
       <sub>Spring Modulith · constraint <code>EXCLUDE</code> no PostgreSQL contra horário duplicado · <b>650+ testes</b></sub><br/>
       <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml/badge.svg?branch=main" alt="CI da Barbearia Altas Horas"/></a>
     </td>
   </tr>
 </table>
 
-<sub>🚧 Os dois sistemas estão migrando o banco de dados para o <b>Neon</b>. Os links de demonstração voltam aqui quando a migração terminar.</sub>
+<sub>🚧 Os dois projetos estão migrando o banco de dados para o <b>Neon</b>. Os links para testar voltam aqui quando a migração terminar.</sub>
 </div>
 
 <p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>

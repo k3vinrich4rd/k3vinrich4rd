@@ -26,7 +26,7 @@
   </g>
   <rect x=".5" y=".5" width="399" height="189" rx="15.5" fill="none" stroke="#D0D7DE"/>
   <circle class="dot" cx="30" cy="30" r="5" fill="#F59E0B"/>
-  <text class="tag" x="44" y="34">MIGRANDO P/ NEON</text>
+  <text class="tag" x="44" y="34">PORTFÓLIO · EM BETA</text>
   <g class="in"><text class="t" x="24" y="80">Barbearia Altas Horas</text>
   <text class="s" x="24" y="108">Agendamento online · barbearia do meu pai</text>
   <text class="m" x="24" y="130">Java 25 · Spring Boot · PostgreSQL · Next.js</text>

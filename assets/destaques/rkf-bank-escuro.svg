@@ -26,7 +26,7 @@
   </g>
   <rect x=".5" y=".5" width="399" height="189" rx="15.5" fill="none" stroke="#30363D"/>
   <circle class="dot" cx="30" cy="30" r="5" fill="#22C55E"/>
-  <text class="tag" x="44" y="34">MIGRANDO P/ NEON</text>
+  <text class="tag" x="44" y="34">PORTFÓLIO</text>
   <g class="in"><text class="t" x="24" y="80">RKF Bank</text>
   <text class="s" x="24" y="102">Projeto de portfólio</text>
   <text class="s" x="24" y="120">Banco digital full stack · eu cuido do backend</text>
