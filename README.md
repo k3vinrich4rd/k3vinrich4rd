@@ -24,7 +24,7 @@
 
 - 💼 **4+ anos na Zup Innovation** (2022–2026), em squad que prestou serviço para o **Itaú**: code review, CI/CD e testes no dia a dia.
 - 🛠️ **Java · Spring Boot · JPA/Hibernate · PostgreSQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions**
-- 📍 Osasco/SP · PcD · **Grande SP (presencial/híbrido) ou remoto para empresas do exterior** · início imediato · vaga Júnior ou Pleno em backend Java
+- 📍 Osasco/SP · PcD · **foco em 100% remoto (Brasil ou exterior)** · também avalio híbrido ou presencial · início imediato · vaga Júnior ou Pleno em backend Java
 
 </td></tr></table>
 
