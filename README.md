@@ -28,6 +28,25 @@
 
 </td></tr></table>
 
+<!-- AUTO:indice:START -->
+<details>
+<summary><b>📓 Sumário do caderno · 🗺️ Índice do perfil</b> · 6 seções (clique para abrir)</summary>
+<br/>
+
+> 📝 *Anotação de margem: cada seção abaixo é um capítulo deste caderno de estudos, com folha pautada e número de página.*
+
+
+| | |
+|---|---|
+| <a href="#-projetos-em-destaque">Cap. 01 · 🚀 Projetos em destaque</a> | <a href="#-minha-atividade-no-github">Cap. 04 · 📊 Minha atividade no GitHub</a> |
+| <a href="#️-tecnologias">Cap. 02 · 🛠️ Tecnologias</a> | <a href="#-quer-ver-como-eu-estudo">Cap. 05 · 📓 Quer ver como eu estudo?</a> |
+| <a href="#-estudando-agora">Cap. 03 · 📚 Estudando agora</a> | <a href="#️-livro-de-visitas">Cap. 06 · ✍️ Livro de visitas</a> |
+
+</details>
+<!-- AUTO:indice:END -->
+
+<img src="assets/secoes/projetos-em-destaque.svg" width="100%" alt=""/>
+
 ## 🚀 Projetos em destaque
 
 <div align="center">
@@ -55,6 +74,10 @@
 <sub>🚧 Os dois sistemas estão migrando o banco de dados para o <b>Neon</b>. Os links de demonstração voltam aqui quando a migração terminar.</sub>
 </div>
 
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+
+<img src="assets/secoes/tecnologias.svg" width="100%" alt=""/>
+
 ## 🛠️ Tecnologias
 
 <div align="center">
@@ -62,6 +85,10 @@
 <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,docker,githubactions,git,maven,aws&theme=dark" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Docker, GitHub Actions, Git, Maven e AWS"/>
 
 </div>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+
+<img src="assets/secoes/estudando-agora.svg" width="100%" alt=""/>
 
 ## 📚 Estudando agora
 
@@ -129,6 +156,10 @@ flowchart TB
 
 </details>
 
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+
+<img src="assets/secoes/minha-atividade-no-github.svg" width="100%" alt=""/>
+
 ## 📊 Minha atividade no GitHub
 
 <div align="center">
@@ -163,15 +194,19 @@ flowchart TB
 | 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`715dd00`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/715dd000ad1a30e5186ca2386980d08f137ee054) fix(front): cobrança da aba valida o formato e some em EXPIRADO e CANCEL | há 4 dias |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 5 dias |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 5 dias |
-| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 12 dias |
+| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 13 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 15/12 às 09:33</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 15/12 às 15:29</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+
+<img src="assets/secoes/quer-ver-como-eu-estudo.svg" width="100%" alt=""/>
 
 ## 📓 Quer ver como eu estudo?
 
@@ -182,6 +217,10 @@ PDI, régua Júnior → Pleno, diário de entregas, cursos, flashcards e o meu "
 <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/tree/main/caderno"><img src="https://img.shields.io/badge/%F0%9F%93%93%20Abrir%20o%20caderno%20de%20estudos-6A1B9A?style=for-the-badge" alt="Abrir o caderno de estudos"/></a>
 
 </div>
+
+<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+
+<img src="assets/secoes/livro-de-visitas.svg" width="100%" alt=""/>
 
 ## ✍️ Livro de visitas
 
