@@ -2462,26 +2462,26 @@ dono só usa o id, que o proxy já tem) e `@EntityGraph` nas listas que mostram 
 
 <!-- AUTO:flashcards:START -->
 <details>
-<summary><b>🃏 Java · Por que nunca usar double para dinheiro?</b></summary>
+<summary><b>🃏 Java · == ou equals para comparar dois BigDecimal?</b></summary>
 <br/>
 
-Porque double guarda em base 2 e 0.1 não tem representação exata: <code>0.1 + 0.2</code> dá <code>0.30000000000000004</code>. No RKF Bank o saldo é <code>BigDecimal</code> e a coluna é <code>DECIMAL(19,2)</code>.
+Nenhum dos dois: <code>==</code> compara endereço e <code>equals</code> compara a escala (<code>1.0</code> ≠ <code>1.00</code>). Para valor, use <code>compareTo(...) == 0</code>.
 
 </details>
 
 <details>
-<summary><b>🃏 Java · Diferença entre JDK, JRE e JVM?</b></summary>
+<summary><b>🃏 Java · Por que records são ótimos para DTO e péssimos para entidade JPA?</b></summary>
 <br/>
 
-A JVM executa bytecode; o JRE é JVM + bibliotecas para rodar; o JDK é JRE + ferramentas de desenvolvimento (<code>javac</code>). O mesmo <code>.jar</code> roda no Windows e no Linux do CI porque o bytecode é da JVM, não do sistema.
+Records são imutáveis e já trazem <code>equals</code>, <code>hashCode</code> e <code>toString</code>. O Hibernate precisa de construtor vazio e de alterar campos, o que record não permite. Cuidado: o <code>toString</code> automático pode vazar senha no log.
 
 </details>
 
 <details>
-<summary><b>🃏 Java · Java tem vazamento de memória?</b></summary>
+<summary><b>🃏 Java · O que é uma race condition?</b></summary>
 <br/>
 
-Tem: o GC só recolhe objetos inalcançáveis. Um <code>static Map</code> que nunca é limpo mantém tudo vivo até o <code>OutOfMemoryError</code>. A solução é cache com limite e expiração.
+Duas threads leem o mesmo valor e gravam por cima uma da outra. Em memória resolve com <code>AtomicInteger</code>/<code>synchronized</code>; no banco, com lock otimista (<code>@Version</code>), que no RKF Bank vira <code>409</code>.
 
 </details>
 
@@ -3359,9 +3359,9 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:agora:END -->
 
 <!-- AUTO:dica:START -->
-> 💡 **Dica do dia: `Optional.orElseThrow`**  
-> Transforma "não achei" em exceção de negócio numa linha, sem if de null espalhado pelo código.  
-> <sub>Muda todo dia sozinha · 9/20</sub>
+> 💡 **Dica do dia: `@RestControllerAdvice`**  
+> Centraliza o tratamento de erros: cada exceção vira um status HTTP e um JSON no mesmo formato.  
+> <sub>Muda todo dia sozinha · 10/20</sub>
 <!-- AUTO:dica:END -->
 
 <!-- A cobrinha é gerada pelo workflow .github/workflows/snake.yml deste repositório (branch "output"). -->
@@ -3380,14 +3380,14 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 |:-:|---|---|---|
 | 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`ca8e5b7`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/ca8e5b7ca806bb6aaaed4fadd4c61f7694e79fbe) fix(front): lista de serviços torta bloqueia o pagamento, chave e reserv | há 3 dias |
 | 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`715dd00`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/715dd000ad1a30e5186ca2386980d08f137ee054) fix(front): cobrança da aba valida o formato e some em EXPIRADO e CANCEL | há 3 dias |
-| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 4 dias |
-| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 4 dias |
+| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 5 dias |
+| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 5 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 12 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 14/12 às 21:47</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 15/12 às 03:38</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
