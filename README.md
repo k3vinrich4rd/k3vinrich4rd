@@ -86,6 +86,11 @@
 
 <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,docker,githubactions,git,maven,aws&theme=dark" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Docker, GitHub Actions, Git, Maven e AWS"/>
 
+<img src="https://img.shields.io/badge/Datadog-iniciante-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog, nível iniciante"/>
+<img src="https://img.shields.io/badge/Splunk-iniciante-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk, nível iniciante"/>
+
+<sub>📈 Observabilidade (nível iniciante): já montei alguns dashboards no Datadog e fiz consultas de logs no Splunk.</sub>
+
 </div>
 
 <p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
