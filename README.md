@@ -3378,8 +3378,8 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`ca8e5b7`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/ca8e5b7ca806bb6aaaed4fadd4c61f7694e79fbe) fix(front): lista de serviços torta bloqueia o pagamento, chave e reserv | há 3 dias |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`715dd00`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/715dd000ad1a30e5186ca2386980d08f137ee054) fix(front): cobrança da aba valida o formato e some em EXPIRADO e CANCEL | há 3 dias |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`ca8e5b7`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/ca8e5b7ca806bb6aaaed4fadd4c61f7694e79fbe) fix(front): lista de serviços torta bloqueia o pagamento, chave e reserv | há 4 dias |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`715dd00`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/715dd000ad1a30e5186ca2386980d08f137ee054) fix(front): cobrança da aba valida o formato e some em EXPIRADO e CANCEL | há 4 dias |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 5 dias |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 5 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 12 dias |
@@ -3387,7 +3387,7 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 15/12 às 03:38</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 15/12 às 09:33</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
