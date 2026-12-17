@@ -97,12 +97,9 @@ Desenvolvedor **Java backend** de Osasco/SP, com **4+ anos na Zup Innovation** (
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,docker,githubactions,git,maven,aws&theme=dark" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Docker, GitHub Actions, Git, Maven e AWS"/>
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,docker,githubactions,git,maven,aws&theme=dark" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Docker, GitHub Actions, Git, Maven e AWS"/> <img src="assets/icones/datadog.svg" width="48" height="48" alt="Datadog"/> <img src="assets/icones/splunk.svg" width="48" height="48" alt="Splunk"/>
 
-<img src="https://img.shields.io/badge/Datadog-dashboards%20%C2%B7%20inicial-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog, nível iniciante"/>
-<img src="https://img.shields.io/badge/Splunk-an%C3%A1lise%20de%20logs%20%C2%B7%20inicial-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk, nível iniciante"/>
-
-<sub>📈 <b>Observabilidade</b> · vivência profissional em nível inicial: construí dashboards no Datadog para acompanhar a saúde e o desempenho das aplicações e conduzi consultas de logs no Splunk para rastrear comportamentos e apoiar a investigação de falhas.</sub>
+<sub>📈 <b>Observabilidade</b> · vivência profissional: construí dashboards no Datadog para acompanhar a saúde e o desempenho das aplicações e conduzi consultas de logs no Splunk para rastrear comportamentos e apoiar a investigação de falhas.</sub>
 
 </div>
 
