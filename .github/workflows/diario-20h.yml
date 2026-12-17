@@ -1,0 +1,53 @@
+# Diário do perfil às 20h (Brasília), sem depender do Grok nem do PC ligado.
+# Substitui a rotina "Todo dia 20h · publicar o diário" que o Grok rodava com scripts/rodar-diario.sh
+# (o Grok sai em 30/12/2026; o diário estava parado desde 13/11).
+# Gera diario/AAAA-MM-DD.md (com o resumo do Obsidian se houver diario/inbox/AAAA-MM-DD.md; senão, a atividade
+# pública no GitHub nas últimas 24h), as metas, o progresso.md e os cabeçalhos do README.
+# Commita com o e-mail noreply do GitHub do Kevin, que conta na ofensiva sem expor o e-mail pessoal.
+name: Diário do perfil (20h)
+
+on:
+  schedule:
+    - cron: "0 23 * * *" # 20h em Brasília (UTC-3, sem horário de verão)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-readme # mesma fila do atualizar-readme.yml e do perfil-diario.yml
+  cancel-in-progress: false
+
+jobs:
+  diario:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Gerar diário, metas e README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/perfil-diario.mjs
+          node scripts/atualizar-readme.mjs >/dev/null
+
+      - name: Commitar como o Kevin se mudou
+        run: |
+          git add README.md progresso.md diario metas assets
+          if git diff --cached --quiet; then echo "Nada mudou: sem commit."; exit 0; fi
+          dia="$(TZ=America/Sao_Paulo date +%F)"
+          git config user.name "k3vinrich4rd"
+          git config user.email "97575002+k3vinrich4rd@users.noreply.github.com"
+          if git diff --cached --name-only | grep -qx "diario/$dia.md"; then
+            git commit -m "docs(diario): $dia"
+          else
+            git commit -m "docs(perfil): atualização diária ($dia)"
+          fi
+          git push || { git pull --rebase -X theirs && git push; }
