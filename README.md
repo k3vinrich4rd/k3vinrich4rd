@@ -31,6 +31,8 @@ Desenvolvedor **Java backend** de Osasco/SP, com **4+ anos na Zup Innovation** (
   </tr>
 </table>
 
+<sub>✍️ <b>Passou por aqui?</b> <a href="#visitas">Assine o livro de visitas</a> e deixe seu recado, ou <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20">faça uma pergunta técnica</a>: eu respondo.</sub>
+
 </div>
 
 <a id="resumo"></a>
