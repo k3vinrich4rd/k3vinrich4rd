@@ -1,3 +1,14 @@
+<a id="top"></a>
+<div align="center">
+
+<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-6A1B9A?style=for-the-badge" alt="Sumário do caderno"/></a>
+
+<img src="../assets/caderno/pagina-completo.svg" width="100%" alt="Página 5 de 5: O caderno completo"/>
+
+<p align="center"><sub><a href="03-quiz.md">← anterior</a> · <b>Página 5 de 5</b> · <a href="README.md">voltar ao sumário</a></sub></p>
+
+</div>
+
 <div align="center">
 
 <a href="https://github.com/k3vinrich4rd"><img src="https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20Voltar%20ao%20perfil-k3vinrich4rd-F97316?style=for-the-badge&logo=github" alt="Voltar ao perfil"/></a>
@@ -3560,5 +3571,13 @@ flowchart LR
 <sub>🛠️ <a href="../COMO-FUNCIONA.md">Como este repositório funciona</a> · <a href="../scripts/README.md">como executar os scripts</a></sub>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1500&color=F97316&center=true&vCenter=true&width=500&lines=Sempre+tem+mais+para+aprender.;Sempre+tem+pr%C3%B3ximo+n%C3%ADvel.;C%C3%B3digo+todo+dia.)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+<div align="center">
+
+<p align="center"><sub><a href="03-quiz.md">← anterior</a> · <b>Página 5 de 5</b> · <a href="README.md">voltar ao sumário</a></sub></p>
 
 </div>

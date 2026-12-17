@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="Quiz e flashcards: Java, Spring, JPA, testes e SQL. Pense, clique e confira a resposta; Perguntas tiradas dos meus projetos; Dá para treinar para entrevista">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0F2747"/></linearGradient>
+    <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#A371F7" stop-opacity="0"/><stop offset=".5" stop-color="#A371F7" stop-opacity=".9"/><stop offset="1" stop-color="#A371F7" stop-opacity="0"/></linearGradient>
+    <clipPath id="c"><rect width="400" height="190" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .t{font:700 22px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F0F6FC}
+    .s{font:500 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F0F6FC;opacity:.9}
+    .i{font:400 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#C9D1D9}
+    .tag{font:700 10.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:1.4px;fill:#A371F7}
+    .cta{font:700 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#A371F7}
+    .sweep{animation:s 4.5s ease-in-out infinite}
+    .seta{animation:a 1.4s ease-in-out infinite}
+    @keyframes s{0%{transform:translateX(-420px)}60%,100%{transform:translateX(420px)}}
+    @keyframes a{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+    @media (prefers-reduced-motion:reduce){.sweep,.seta{animation:none}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="400" height="190" fill="url(#g)"/>
+    <rect class="sweep" x="0" y="0" width="400" height="3" fill="url(#brilho)"/>
+    <rect x="0" y="187" width="400" height="3" fill="#A371F7" opacity=".85"/>
+  </g>
+  <rect x=".5" y=".5" width="399" height="189" rx="15.5" fill="none" stroke="#30363D"/>
+  <text class="tag" x="24" y="30">PÁGINA 4 · QUIZ</text>
+  <text x="376" y="46" text-anchor="end" font-size="30">🃏</text>
+  <text class="t" x="24" y="62">Quiz e flashcards</text>
+  <text class="s" x="24" y="84">Java, Spring, JPA, testes e SQL</text>
+  <text class="i" x="24" y="108"><tspan fill="#A371F7">▸ </tspan>Pense, clique e confira a resposta</text>
+  <text class="i" x="24" y="130"><tspan fill="#A371F7">▸ </tspan>Perguntas tiradas dos meus projetos</text>
+  <text class="i" x="24" y="152"><tspan fill="#A371F7">▸ </tspan>Dá para treinar para entrevista</text>
+  <text class="cta" x="24" y="172">Testar o que eu sei <tspan class="seta">›</tspan></text>
+</svg>
