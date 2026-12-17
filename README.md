@@ -1,53 +1,65 @@
 <a id="top"></a>
 <div align="center">
 
-<!-- Banner gerado por scripts/atualizar-readme.mjs. -->
+<!-- 1. Abertura: banner (gerado por scripts/atualizar-readme.mjs), avatar acenando (assets/avatar-acenando.svg) e uma frase. -->
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/banner.svg" width="100%" alt="Kevin Richard, desenvolvedor Java backend, 4+ anos na Zup Innovation, aberto a oportunidades"/></a>
 
-<img src="https://github.com/k3vinrich4rd.png?size=280" width="140" style="border-radius:50%" alt="Avatar do Kevin Richard"/>
+<img src="assets/avatar-acenando.svg" width="460" alt="Avatar do Kevin acenando: Oi! Eu sou o Kevin, dev Java backend"/>
 
-### Olá, eu sou o Kevin 👋
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1200&color=F97316&center=true&vCenter=true&width=560&lines=Desenvolvedor+Java+Backend+%C2%B7+J%C3%BAnior%2FPleno;Spring+Boot+%C2%B7+APIs+REST+%C2%B7+PostgreSQL;4%2B+anos+na+Zup+%C2%B7+squad+do+Ita%C3%BA;Dispon%C3%ADvel+para+in%C3%ADcio+imediato)](https://git.io/typing-svg)
-
-<a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-<a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-1E3A8A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/tree/main/caderno"><img src="https://img.shields.io/badge/%F0%9F%93%93%20Caderno-de%20estudos-6A1B9A?style=for-the-badge" alt="Caderno de estudos"/></a>
+Desenvolvedor **Java backend** de Osasco/SP, com **4+ anos na Zup Innovation** (serviço para o Itaú), em transição para **Pleno** e **disponível para início imediato**.
 
 </div>
 
-<!-- Resumo manual (fora dos marcadores AUTO): o script não reescreve este bloco. -->
+<a id="caminhos"></a>
+<div align="center">
+
+### 🧭 Escolha o seu caminho
+
+<sub>Este perfil é um caderno com 6 capítulos. Escolha como quer lê-lo, do mais rápido ao mais curioso:</sub>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="#resumo"><img src="assets/trilhas/recrutador.svg" width="100%" alt="Trilha do recrutador, 30 segundos: quem eu sou, stack e provas, currículo e contato"/></a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="#projetos"><img src="assets/trilhas/tech-lead.svg" width="100%" alt="Trilha do tech lead, 5 minutos: os dois projetos com CI e testes, tecnologias, arquitetura e decisões"/></a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="#caderno"><img src="assets/trilhas/dev-curioso.svg" width="100%" alt="Trilha do dev curioso: o que estou estudando, caderno, quiz e flashcards, atividade no GitHub"/></a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<a id="resumo"></a>
+<!-- Resumo manual (fora dos marcadores AUTO): o script não reescreve este bloco. É o passo 1 da trilha do recrutador. -->
 <table align="center"><tr><td>
 
-**🎯 Em 30 segundos**
+**🎯 Em 30 segundos** · <sub>trilha do recrutador</sub>
 
 - 💼 **4+ anos na Zup Innovation** (2022–2026), em squad que prestou serviço para o **Itaú**: code review, CI/CD e testes no dia a dia.
 - 🛠️ **Java · Spring Boot · JPA/Hibernate · PostgreSQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions**
+- 🧪 **Provas, não promessas:** [RKF Bank](#projetos) (350+ testes) e [Barbearia Altas Horas](#projetos) (650+ testes), os dois em migração do banco para o Neon.
 - 📍 Osasco/SP · PcD · início imediato · vaga Júnior ou Pleno em backend Java
+
+<p align="center">
+<a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-1E3A8A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"/></a>
+</p>
+
+<p align="center"><sub>Quer ver a prova? Siga para os <a href="#projetos">projetos em destaque</a> ↓</sub></p>
 
 </td></tr></table>
 
-<!-- AUTO:indice:START -->
-<details>
-<summary><b>📓 Sumário do caderno · 🗺️ Índice do perfil</b> · 6 seções (clique para abrir)</summary>
-<br/>
-
-> 📝 *Anotação de margem: cada seção abaixo é um capítulo deste caderno de estudos, com folha pautada e número de página.*
-
-
-| | |
-|---|---|
-| <a href="#-projetos-em-destaque">Cap. 01 · 🚀 Projetos em destaque</a> | <a href="#-minha-atividade-no-github">Cap. 04 · 📊 Minha atividade no GitHub</a> |
-| <a href="#️-tecnologias">Cap. 02 · 🛠️ Tecnologias</a> | <a href="#-quer-ver-como-eu-estudo">Cap. 05 · 📓 Quer ver como eu estudo?</a> |
-| <a href="#-estudando-agora">Cap. 03 · 📚 Estudando agora</a> | <a href="#️-livro-de-visitas">Cap. 06 · ✍️ Livro de visitas</a> |
-
-</details>
-<!-- AUTO:indice:END -->
-
+<a id="projetos"></a>
 <img src="assets/secoes/projetos-em-destaque.svg" width="100%" alt=""/>
 
 ## 🚀 Projetos em destaque
+
+> Os dois projetos que melhor mostram como eu trabalho. O status de cada um está no próprio cartão; clique para ver o código.
 
 <div align="center">
 <table>
@@ -55,32 +67,33 @@
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/k3vinrich4rd/rkf_bank"><picture>
         <source media="(prefers-color-scheme: light)" srcset="assets/destaques/rkf-bank-claro.svg"/>
-        <img src="assets/destaques/rkf-bank-escuro.svg" width="100%" alt="RKF Bank, banco digital de portfólio: ver o código"/>
+        <img src="assets/destaques/rkf-bank-escuro.svg" width="100%" alt="RKF Bank, projeto de portfólio, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código."/>
       </picture></a>
-      <sub>🎓 <b>Projeto de portfólio:</b> banco simulado para estudo, sem clientes nem dinheiro real.</sub><br/>
-      <sub>Idempotência com <code>Idempotency-Key</code> · lock otimista (<code>@Version</code>) · JWT · Flyway · <b>350+ testes</b></sub><br/>
+      <br/>
       <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml/badge.svg?branch=develop" alt="CI do RKF Bank"/></a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas"><picture>
         <source media="(prefers-color-scheme: light)" srcset="assets/destaques/barbearia-claro.svg"/>
-        <img src="assets/destaques/barbearia-escuro.svg" width="100%" alt="Barbearia Altas Horas, agenda online em beta (portfólio e projeto real): ver o código"/>
+        <img src="assets/destaques/barbearia-escuro.svg" width="100%" alt="Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código."/>
       </picture></a>
-      <sub>💈 <b>Portfólio que vai virar app real:</b> depois do beta, site e app na Play Store para os clientes da barbearia do meu pai.</sub><br/>
-      <sub>Spring Modulith · constraint <code>EXCLUDE</code> no PostgreSQL contra horário duplicado · <b>650+ testes</b></sub><br/>
+      <br/>
       <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml/badge.svg?branch=main" alt="CI da Barbearia Altas Horas"/></a>
     </td>
   </tr>
 </table>
 
-<sub>🚧 Os dois projetos estão migrando o banco de dados para o <b>Neon</b>. Os links para testar voltam aqui quando a migração terminar.</sub>
+<sub>Quer saber com quais ferramentas eu construí isso? Veja as <a href="#tecnologias">tecnologias</a> ↓</sub>
 </div>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+<p align="right"><sub><a href="#top">↑ voltar ao topo</a> · <a href="#caminhos">trocar de caminho</a></sub></p>
 
+<a id="tecnologias"></a>
 <img src="assets/secoes/tecnologias.svg" width="100%" alt=""/>
 
 ## 🛠️ Tecnologias
+
+> As ferramentas que uso nos projetos e no trabalho, e a observabilidade que pratiquei em produção.
 
 <div align="center">
 
@@ -93,11 +106,14 @@
 
 </div>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+<p align="right"><sub><a href="#top">↑ voltar ao topo</a> · <a href="#caminhos">trocar de caminho</a></sub></p>
 
+<a id="estudando"></a>
 <img src="assets/secoes/estudando-agora.svg" width="100%" alt=""/>
 
 ## 📚 Estudando agora
+
+> O que eu estudo hoje, o que já entreguei por último e como o curso em andamento está indo. Os números vêm da minha automação.
 
 <div align="center">
 
@@ -113,11 +129,13 @@
 </div>
 
 <!-- AUTO:agora:START -->
-**🔥 Esta semana**
+**📦 Últimas entregas**
 
-- 🔨 Revisar a branch `refactor/monolito-modular`
+- 💈 **Barbearia Altas Horas:** beta 100% no ar (release #166)
+- 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 05/12/2026
+- ✅ **RKF Bank:** Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações (29/10/2026)
+- 🔨 Em aberto: Revisar a branch `refactor/monolito-modular`
 - 🎯 Foco de estudo: **inglês**
-- ✅ Última entrega: Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações — 2026-10-29
 <!-- AUTO:agora:END -->
 
 <details open>
@@ -163,11 +181,14 @@ flowchart TB
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+<p align="right"><sub><a href="#top">↑ voltar ao topo</a> · <a href="#caminhos">trocar de caminho</a></sub></p>
 
+<a id="atividade"></a>
 <img src="assets/secoes/minha-atividade-no-github.svg" width="100%" alt=""/>
 
 ## 📊 Minha atividade no GitHub
+
+> A prova de que o estudo vira código: constância, contribuições e os commits mais recentes.
 
 <div align="center">
 
@@ -211,25 +232,43 @@ flowchart TB
 
 </details>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+<p align="right"><sub><a href="#top">↑ voltar ao topo</a> · <a href="#caminhos">trocar de caminho</a></sub></p>
 
+<a id="caderno"></a>
 <img src="assets/secoes/quer-ver-como-eu-estudo.svg" width="100%" alt=""/>
 
 ## 📓 Quer ver como eu estudo?
 
+> Aqui fica o método por trás dos projetos: o que eu estudo, como eu treino e como eu confiro se aprendi. Escolha uma página do caderno:
+
 <div align="center">
 
-PDI, régua Júnior → Pleno, diário de entregas, cursos, flashcards e o meu "segundo cérebro" ficam no **caderno**, para este perfil ficar direto ao ponto.
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="caderno/02-regua-junior-pleno.md"><img src="assets/caderno/cartao-regua.svg" width="100%" alt="Régua Júnior para Pleno: as competências e a prova de cada uma"/></a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="caderno/03-quiz.md"><img src="assets/caderno/cartao-quiz.svg" width="100%" alt="Quiz e flashcards de Java, Spring, JPA, testes e SQL"/></a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="caderno/01-como-eu-estudo.md"><img src="assets/caderno/cartao-cerebro.svg" width="100%" alt="Segundo cérebro: como cada nota de estudo é montada"/></a>
+    </td>
+  </tr>
+</table>
 
 <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/tree/main/caderno"><img src="https://img.shields.io/badge/%F0%9F%93%93%20Abrir%20o%20caderno%20de%20estudos-6A1B9A?style=for-the-badge" alt="Abrir o caderno de estudos"/></a>
 
 </div>
 
-<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>
+<p align="right"><sub><a href="#top">↑ voltar ao topo</a> · <a href="#caminhos">trocar de caminho</a></sub></p>
 
+<a id="visitas"></a>
 <img src="assets/secoes/livro-de-visitas.svg" width="100%" alt=""/>
 
 ## ✍️ Livro de visitas
+
+> Passou por aqui? Deixe um recado ou faça uma pergunta técnica: eu respondo na própria issue.
 
 <div align="center">
 
@@ -240,8 +279,11 @@ PDI, régua Júnior → Pleno, diário de entregas, cursos, flashcards e o meu "
 <!-- AUTO:visitas:END -->
 
 <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=visita.yml&title=%5Bvisita%5D%20Ol%C3%A1%2C%20Kevin!"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Assinar%20o%20livro%20de%20visitas-3fb950?style=for-the-badge" alt="Assinar o livro de visitas"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Pergunte%20ao%20Kevin-1E3A8A?style=for-the-badge" alt="Pergunte ao Kevin"/></a>
 
 </div>
+
+<p align="right"><sub><a href="#top">↑ voltar ao topo</a> · <a href="#caminhos">trocar de caminho</a></sub></p>
 
 ---
 

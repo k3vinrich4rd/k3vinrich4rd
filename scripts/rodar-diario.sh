@@ -3,7 +3,7 @@
 # Rodado por: a máquina de automação (agendador local), com o gh logado; não roda em Action.
 # Rotina diária do perfil, rodada na máquina de automação (gh logado como k3vinrich4rd).
 # Faz tudo: atualiza a main, gera o diário do dia, a tabela de últimos commits (só projetos públicos; privados não entram),
-# as metas e o progresso.md, ajusta cabeçalhos/índice do README, commita como o Kevin (conta na ofensiva) e dá push.
+# as metas e o progresso.md, ajusta cabeçalhos do README, commita como o Kevin (conta na ofensiva) e dá push.
 # Sem mudança, não commita.
 #
 # Antes de chamar, a rotina pode deixar no clone (o commit leva junto):
@@ -26,7 +26,7 @@ git pull -q --rebase --autostash origin main
 unset GH_TOKEN GITHUB_TOKEN # usa o gh logado (enxerga os privados)
 if [ "$SECO" = "--seco" ]; then node scripts/perfil-diario.mjs --seco; exit 0; fi
 saida="$(node scripts/perfil-diario.mjs)"; echo "$saida"
-node scripts/atualizar-readme.mjs >/dev/null # cabeçalhos das seções, índice e SVGs (sem API)
+node scripts/atualizar-readme.mjs >/dev/null # cabeçalhos das seções, "voltar ao topo" e SVGs (sem API)
 
 git add README.md progresso.md diario metas assets
 if git diff --cached --quiet; then echo "Nada mudou: sem commit."; exit 0; fi

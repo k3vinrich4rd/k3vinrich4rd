@@ -34,16 +34,22 @@ function blocoStatus() {
   ].join('\n');
 }
 
-/** "Esta semana": o que está aberto agora no checklist do Obsidian, sem detalhes entre parênteses. */
+const dataBr = (iso) => String(iso ?? '').replace(/^(\d{4})-(\d{2})-(\d{2}).*$/, '$3/$2/$1');
+
+/** "Últimas entregas": o que fechou por último (curso, projetos) e o que está aberto agora, tudo vindo dos arquivos versionados. */
 function blocoAgora() {
   const abertos = (ck.agora ?? []).filter((i) => !i.feito).map((i) => i.texto.replace(/\s*[—(].*$/, '').replace(/^⏫\s*/, '').trim());
   const fechado = ck.recentes[0];
+  const cursos = JSON.parse(ler(path.join(RAIZ, 'cursos.json')) ?? '{}');
+  const curso = (cursos.cursos ?? [])[0];
   const linhas = [
-    ...abertos.slice(0, 3).map((t) => `- 🔨 ${t}`),
+    '- 💈 **Barbearia Altas Horas:** beta 100% no ar (release #166)',
+    curso && `- 🎓 **${curso.nome}:** ${curso.progresso}% (${curso.aulas.feitas} de ${curso.aulas.total} aulas), lido na plataforma em ${dataBr(cursos.atualizado)}`,
+    fechado && `- ✅ **RKF Bank:** ${fechado.replace(/ — (\d{4}-\d{2}-\d{2})$/, (_, d) => ` (${dataBr(d)})`)}`,
+    ...abertos.slice(0, 2).map((t) => `- 🔨 Em aberto: ${t}`),
     `- 🎯 Foco de estudo: **${apelido(p.foco)}**`,
-    fechado && `- ✅ Última entrega: ${fechado}`,
   ].filter(Boolean);
-  return `**🔥 Esta semana**\n\n${linhas.join('\n')}`;
+  return `**📦 Últimas entregas**\n\n${linhas.join('\n')}`;
 }
 
 /** "Para recrutadores (30 segundos)": logo abaixo do banner. Currículo em assets/curriculo/ (sem nada confidencial). */
@@ -333,7 +339,7 @@ function svgBanner() {
     @keyframes enche { to { transform: scaleX(1); } }
     .pulso { animation: pulso 1.8s ease-in-out infinite; transform-origin: 54px 64px; }
     @keyframes pulso { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
-    .scan { animation: scan 6s linear infinite; }${svg.estiloAvatar}
+    .scan { animation: scan 6s linear infinite; }
     @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(440px); } }
   </style>
 
@@ -364,8 +370,6 @@ function svgBanner() {
       <text x="420" y="342" font-size="12" fill="#8b949e">${ck.mvp.feitos ? 'entregas do MVP' : 'entregas recentes'}</text>
     </g>
   </g>
-
-  <g class="entra" style="animation-delay:1.3s">${svg.avatar(566, 214, 0.95, { acenar: true })}</g>
 
   <g transform="translate(680 40)">
     <rect width="480" height="320" rx="12" fill="#0d1117" fill-opacity=".92" stroke="#30363d"/>
@@ -717,43 +721,23 @@ readme = visuais.readme;
 
 // Navegação de um perfil longo: índice clicável das seções ## logo depois dos números do topo e um "voltar ao topo"
 // no fim de cada seção. Âncora igual à do GitHub: minúsculas, sem pontuação/emoji (o U+FE0F fica), espaço vira hífen.
-const ancora = (titulo) => '#' + titulo.toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Pc} -]/gu, '').replace(/ /g, '-');
-const VOLTAR = '<p align="right"><sub><a href="#top">⬆️ voltar ao índice · trocar trilha</a></sub></p>';
+// O índice escondido (<details>) saiu: a escolha do caminho no topo (âncora #caminhos) faz esse papel.
+// Âncoras de capítulo (<a id="projetos">, #tecnologias, #estudando, #atividade, #caderno, #visitas) ficam no README, antes de cada cabeçalho.
+const VOLTAR = '<p align="right"><sub><a href="#top">↑ voltar ao topo</a> · <a href="#caminhos">trocar de caminho</a></sub></p>';
 {
   const linhas = readme.split('\n');
-  let dentroDeCodigo = false;
-  const titulos = [];
-  linhas.forEach((l) => {
-    if (l.startsWith('```')) dentroDeCodigo = !dentroDeCodigo;
-    else if (!dentroDeCodigo && l.startsWith('## ')) titulos.push(l.slice(3).trim());
-  });
-  const metade = Math.ceil(titulos.length / 2);
-  const rotuloIndice = (t) => t.includes('RKF Bank') ? t.replace('RKF Bank', 'RKF Bank · projeto de portfólio') : t;
-  const item = (t, i) => (t ? `<a href="${ancora(t)}">Cap. ${String(i + 1).padStart(2, '0')} · ${rotuloIndice(t)}</a>` : '');
-  const indice = `<details>
-<summary><b>📓 Sumário do caderno · 🗺️ Índice do perfil</b> · ${titulos.length} seções (clique para abrir)</summary>
-<br/>
-
-> 📝 *Anotação de margem: cada seção abaixo é um capítulo deste caderno de estudos, com folha pautada e número de página.*
-
-
-| | |
-|---|---|
-${titulos.slice(0, metade).map((t, i) => `| ${item(t, i)} | ${item(titulos[metade + i], metade + i)} |`).join('\n')}
-
-</details>`;
-  if (!readme.includes('<!-- AUTO:indice:START -->')) {
-    const primeiro = linhas.findIndex((l) => /^<img src="assets\/secoes\/[^"]+\.svg"/.test(l));
-    linhas.splice(primeiro, 0, '<!-- AUTO:indice:START -->', '<!-- AUTO:indice:END -->', '');
-  }
   // "voltar ao topo" antes do cabeçalho de cada seção, a partir da segunda (o fim da seção anterior)
   const cabecalhos = linhas.map((l, i) => (/^<img src="assets\/secoes\/[^"]+\.svg"/.test(l) ? i : -1)).filter((i) => i >= 0);
   for (const i of cabecalhos.slice(1).reverse()) {
-    let j = i - 1;
+    // a âncora <a id="..."></a> fica logo antes da imagem do cabeçalho: o "voltar" entra antes dela
+    const ehAncora = (l) => /^<a id="[\w-]+"><\/a>$/.test(l);
+    let k = i;
+    while (k > 0 && ehAncora(linhas[k - 1])) k--;
+    let j = k - 1;
     while (j >= 0 && linhas[j].trim() === '') j--;
-    if (linhas[j] !== VOLTAR) linhas.splice(i, 0, VOLTAR, '');
+    if (linhas[j] !== VOLTAR) linhas.splice(k, 0, VOLTAR, '');
   }
-  readme = substituirBloco(linhas.join('\n'), 'indice', indice);
+  readme = linhas.join('\n');
 }
 
 // O pulso usa a página pública de contribuições: funciona com ou sem token. Se falhar, fica o anterior.
