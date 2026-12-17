@@ -42,7 +42,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 - 📧 **E-mail:** [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
   - **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (`Idempotency-Key`), lock otimista (`@Version`) e **350+ testes** automatizados.
-  - **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** ([no ar](https://barbearia-altas-horas.vercel.app)): Spring Modulith, constraint `EXCLUDE` no PostgreSQL contra horário duplicado e **650+ testes**.
+  - **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** (beta, 🔄 em migração do banco para o Neon): Spring Modulith, constraint `EXCLUDE` no PostgreSQL contra horário duplicado e **1.000+ testes**.
   - **4+ anos em produção** num squad do Itaú (2022–2026), com code review, CI/CD e testes no dia a dia.
   - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
 

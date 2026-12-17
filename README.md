@@ -41,7 +41,7 @@ Desenvolvedor **Java backend** de Osasco/SP, com **4+ anos na Zup Innovation** (
 
 - 💼 **4+ anos na Zup Innovation** (2022–2026), em squad que prestou serviço para o **Itaú**: code review, CI/CD e testes no dia a dia.
 - 🛠️ **Java · Spring Boot · JPA/Hibernate · PostgreSQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions**
-- 🧪 **Provas, não promessas:** [RKF Bank](#projetos) (350+ testes) e [Barbearia Altas Horas](#projetos) (650+ testes), os dois em migração do banco para o Neon.
+- 🧪 **Provas, não promessas:** [RKF Bank](#projetos) (350+ testes) e [Barbearia Altas Horas](#projetos) (1.000+ testes), os dois em migração do banco para o Neon.
 - 📍 Osasco/SP · PcD · início imediato · vaga Júnior ou Pleno em backend Java
 
 <p align="center">
@@ -128,7 +128,7 @@ Desenvolvedor **Java backend** de Osasco/SP, com **4+ anos na Zup Innovation** (
 <!-- AUTO:agora:START -->
 **📦 Últimas entregas**
 
-- 💈 **Barbearia Altas Horas:** beta 100% no ar (release #166)
+- 💈 **Barbearia Altas Horas:** beta em reta final (painel e últimos ajustes), depois na web e na Play Store
 - 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 05/12/2026
 - ✅ **RKF Bank:** Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações (29/10/2026)
 - 🔨 Em aberto: Revisar a branch `refactor/monolito-modular`
