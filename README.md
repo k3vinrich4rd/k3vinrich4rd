@@ -6,7 +6,7 @@
 
 <img src="assets/avatar-acenando.svg" width="460" alt="Avatar do Kevin acenando: Oi! Eu sou o Kevin, dev Java backend"/>
 
-Desenvolvedor **Java backend** de Osasco/SP, com **4+ anos na Zup Innovation** (serviço para o Itaú), em transição para **Pleno** e **disponível para início imediato**.
+Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, integridade de dados e CI/CD.
 
 </div>
 
@@ -31,7 +31,7 @@ Desenvolvedor **Java backend** de Osasco/SP, com **4+ anos na Zup Innovation** (
   </tr>
 </table>
 
-<sub>✍️ <b>Passou por aqui?</b> <a href="#visitas">Assine o livro de visitas</a> e deixe seu recado, ou <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20">faça uma pergunta técnica</a>: eu respondo.</sub>
+<sub>✍️ <b>Passou por aqui?</b> <a href="#visitas">Assine o livro de visitas</a> e deixe seu recado, ou <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20">faça uma pergunta técnica</a>: eu respondo. Já assinou: <a href="https://github.com/renanbarrostech-cmd">@renanbarrostech-cmd</a></sub>
 
 </div>
 
@@ -61,7 +61,7 @@ Desenvolvedor **Java backend** de Osasco/SP, com **4+ anos na Zup Innovation** (
 
 ## 🚀 Projetos em destaque
 
-> Os dois projetos que melhor mostram como eu trabalho. O status de cada um está no próprio cartão; clique para ver o código.
+> Os dois projetos que melhor mostram como eu trabalho, ambos com código aberto, CI verde e testes rodando a cada PR. Os links de demonstração voltam quando terminar a migração do banco para o Neon.
 
 <div align="center">
 <table>
@@ -133,7 +133,7 @@ Desenvolvedor **Java backend** de Osasco/SP, com **4+ anos na Zup Innovation** (
 - 💈 **Barbearia Altas Horas:** beta em reta final (painel e últimos ajustes), depois na web e na Play Store
 - 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 05/12/2026
 - ✅ **RKF Bank:** Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações (29/10/2026)
-- 🔨 Em aberto: Revisar a branch `refactor/monolito-modular`
+- 🔨 Em aberto no RKF Bank: Revisar a branch `refactor/monolito-modular`
 - 🎯 Foco de estudo: **inglês**
 <!-- AUTO:agora:END -->
 
@@ -258,6 +258,27 @@ flowchart TB
 
 <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/tree/main/caderno"><img src="https://img.shields.io/badge/%F0%9F%93%93%20Abrir%20o%20caderno%20de%20estudos-6A1B9A?style=for-the-badge" alt="Abrir o caderno de estudos"/></a>
 
+<details>
+<summary><b>🧠 Pergunta da semana</b> · clique para tentar</summary>
+<br/>
+
+**Quanto dá `0.1 + 0.2` com `double` em Java?**
+
+- **A)** `0.3`
+- **B)** `0.30000000000000004`
+- **C)** Erro de compilação
+
+<details>
+<summary>Ver a resposta</summary>
+
+**B.** O `double` guarda números em base 2 e `0.1` não tem representação exata. Por isso o saldo do RKF Bank é `BigDecimal` (criado a partir de `String`) e a coluna é `DECIMAL(19,2)`.
+
+</details>
+
+Acertou? Veja as outras perguntas no Quiz → [caderno/03-quiz.md](caderno/03-quiz.md)
+
+</details>
+
 </div>
 
 <p align="right"><sub><a href="#top">↑ voltar ao topo</a> · <a href="#caminhos">trocar de caminho</a></sub></p>
@@ -279,6 +300,14 @@ flowchart TB
 
 <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=visita.yml&title=%5Bvisita%5D%20Ol%C3%A1%2C%20Kevin!"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Assinar%20o%20livro%20de%20visitas-3fb950?style=for-the-badge" alt="Assinar o livro de visitas"/></a>
 <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Pergunte%20ao%20Kevin-1E3A8A?style=for-the-badge" alt="Pergunte ao Kevin"/></a>
+
+<br/>
+
+**🗳️ Enquete de 1 clique:** o que você quer ver primeiro depois da migração para o Neon?
+
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Demo%20do%20RKF%20Bank%20no%20ar"><img src="https://img.shields.io/badge/%F0%9F%8F%A6%20Demo%20do%20RKF%20Bank%20no%20ar-F97316?style=for-the-badge" alt="Votar: Demo do RKF Bank no ar"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Barbearia%20com%20agendamento%20real"><img src="https://img.shields.io/badge/%F0%9F%92%88%20Barbearia%20com%20agendamento%20real-F97316?style=for-the-badge" alt="Votar: Barbearia com agendamento real"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Post%20contando%20a%20migra%C3%A7%C3%A3o"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20Post%20contando%20a%20migra%C3%A7%C3%A3o-F97316?style=for-the-badge" alt="Votar: Post contando a migração"/></a>
 
 </div>
 
