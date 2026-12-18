@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" role="img" aria-labelledby="t d">
 <title id="t">DSCommerce: e-commerce da formação Spring Professional (DevSuperior)</title>
+<desc id="d">DSCommerce: e-commerce da formação Spring Professional (DevSuperior)</desc>
 <!-- Card estático de repositório (substitui o /api/pin do github-readme-stats.vercel.app, fora do ar). Dados do repo k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM. -->
 <style>
 .t{font:600 18px 'Segoe UI',Ubuntu,Sans-Serif;fill:#22D3EE}

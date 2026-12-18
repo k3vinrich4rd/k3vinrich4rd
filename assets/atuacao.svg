@@ -2,7 +2,7 @@
   <title>Atuação profissional</title>
   <desc>Atuação profissional: Técnico: Java, Spring Boot, APIs REST, JPA/Hibernate, MongoDB, testes; Colaboração: trabalho em equipe, comunicação técnica, code review; Entregas: responsabilidade, proatividade, foco em qualidade; Evolução: aprendizado contínuo, mentoria, adaptação a desafios; Inglês: básico — em desenvolvimento ativo</desc>
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#2496ED"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
   <style>
     .entra { opacity: 0; animation: entra .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -38,14 +38,14 @@
   </g>
   <g class="entra" style="animation-delay:0.52s">
     <rect x="20" y="238" width="1160" height="46" rx="12" fill="#161b22" stroke="#30363d"/>
-    <rect x="20" y="238" width="5" height="46" rx="2.5" fill="#a78bfa"/>
-    <text x="42" y="267" style="font: 700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#a78bfa">Evolução</text>
-    <rect x="210" y="246" width="172" height="30" rx="15" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="296" y="266" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">aprendizado contínuo</text><rect x="392" y="246" width="84" height="30" rx="15" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="434" y="266" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">mentoria</text><rect x="486" y="246" width="172" height="30" rx="15" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="572" y="266" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">adaptação a desafios</text>
+    <rect x="20" y="238" width="5" height="46" rx="2.5" fill="#2496ED"/>
+    <text x="42" y="267" style="font: 700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#2496ED">Evolução</text>
+    <rect x="210" y="246" width="172" height="30" rx="15" fill="#2496ED" fill-opacity=".12" stroke="#2496ED" stroke-opacity=".5"/><text x="296" y="266" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">aprendizado contínuo</text><rect x="392" y="246" width="84" height="30" rx="15" fill="#2496ED" fill-opacity=".12" stroke="#2496ED" stroke-opacity=".5"/><text x="434" y="266" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">mentoria</text><rect x="486" y="246" width="172" height="30" rx="15" fill="#2496ED" fill-opacity=".12" stroke="#2496ED" stroke-opacity=".5"/><text x="572" y="266" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">adaptação a desafios</text>
   </g>
   <g class="entra" style="animation-delay:0.66s">
     <rect x="20" y="296" width="1160" height="46" rx="12" fill="#161b22" stroke="#30363d"/>
-    <rect x="20" y="296" width="5" height="46" rx="2.5" fill="#a78bfa"/>
-    <text x="42" y="325" style="font: 700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#a78bfa">Inglês</text>
-    <rect x="210" y="304" width="70" height="30" rx="15" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="245" y="324" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">básico</text><rect x="290" y="304" width="201" height="30" rx="15" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="390.5" y="324" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">em desenvolvimento ativo</text>
+    <rect x="20" y="296" width="5" height="46" rx="2.5" fill="#2496ED"/>
+    <text x="42" y="325" style="font: 700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#2496ED">Inglês</text>
+    <rect x="210" y="304" width="70" height="30" rx="15" fill="#2496ED" fill-opacity=".12" stroke="#2496ED" stroke-opacity=".5"/><text x="245" y="324" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">básico</text><rect x="290" y="304" width="201" height="30" rx="15" fill="#2496ED" fill-opacity=".12" stroke="#2496ED" stroke-opacity=".5"/><text x="390.5" y="324" text-anchor="middle" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">em desenvolvimento ativo</text>
   </g>
 </svg>

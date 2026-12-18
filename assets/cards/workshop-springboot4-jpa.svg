@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" role="img" aria-labelledby="t d">
 <title id="t">Workshop JPA: e-commerce com todos os tipos de relacionamento JPA</title>
+<desc id="d">Workshop JPA: e-commerce com todos os tipos de relacionamento JPA</desc>
 <!-- Card estático de repositório (substitui o /api/pin do github-readme-stats.vercel.app, fora do ar). Dados do repo k3vinrich4rd/workshop-springboot4-jpa. -->
 <style>
 .t{font:600 18px 'Segoe UI',Ubuntu,Sans-Serif;fill:#22D3EE}

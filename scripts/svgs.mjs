@@ -163,7 +163,7 @@ export function historia({ testes, praticadas, total, foco }) {
 
 /** Mapa de calor das últimas semanas (as células acendem em sequência) com os números da semana ao lado. */
 export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado }) {
-  const cores = [CARTAO, '#27501B', '#3E7B25', SPRING, '#A6E07A'];
+  const cores = [CARTAO, '#3E7B25', '#52A02F', SPRING, '#A6E07A'];
   const tam = 20;
   const passo = 24;
   const x0 = 40;

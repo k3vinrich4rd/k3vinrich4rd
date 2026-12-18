@@ -106,7 +106,7 @@ export function finalizar(svg, { extra = '' } = {}) {
   const rotulo = /aria-label="([^"]*)"/.exec(tag)?.[1];
   if (!/\brole=/.test(tag)) tag = tag.replace('<svg', '<svg role="img"');
   s = s.replace(raiz[0], tag);
-  if (rotulo && !/<title>/.test(s)) {
+  if (rotulo && !/<svg\b[^>]*>\s*(<!--[\s\S]*?-->\s*)?<title>/.test(s)) {
     const curto = rotulo.split(/[.:]/)[0].trim().slice(0, 90);
     s = s.replace(tag, `${tag}\n  <title>${curto}</title>\n  <desc>${rotulo}</desc>`);
   }

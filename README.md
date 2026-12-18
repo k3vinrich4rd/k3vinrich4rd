@@ -337,6 +337,6 @@ Acertou? Veja as outras perguntas no Quiz → [caderno/03-quiz.md](caderno/03-qu
 
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/chamada.svg" width="100%" alt="Vamos conversar? Desenvolvedor Java backend, aberto a oportunidades. Falar no LinkedIn"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,50:2496ED,100:0D1117&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="Rodapé decorativo em gradiente do ciano ao violeta, com a frase: Informação e conhecimento nunca são demais"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,50:2496ED,100:0D1117&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="Rodapé decorativo em gradiente do verde ao azul, com a frase: Informação e conhecimento nunca são demais"/>
 
 </div>
