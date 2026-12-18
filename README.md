@@ -121,7 +121,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 <!-- AUTO:status:START -->
 <img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=0E7490&labelColor=161B22&style=flat-square" alt="Régua Pleno: 13/15"/>
-<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=3FB950&labelColor=161B22&style=flat-square&logo=junit5&logoColor=white" alt="Testes RKF Bank (portfólio): 360 ✔"/>
+<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=1A7F37&labelColor=161B22&style=flat-square&logo=junit5&logoColor=white" alt="Testes RKF Bank (portfólio): 360 ✔"/>
 <img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=0B63B5&labelColor=161B22&style=flat-square" alt="MVP: 13/13"/>
 <img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=0B63B5&labelColor=161B22&style=flat-square" alt="Foco agora: inglês"/>
 <!-- AUTO:status:END -->
@@ -156,8 +156,8 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/progresso-63%25-0E7490?style=for-the-badge&labelColor=161B22" alt="progresso: 63%"/>
-<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-1A7F37?style=for-the-badge&labelColor=161B22" alt="capítulos concluídos: 4 de 6"/>
+<img src="https://img.shields.io/badge/progresso-63%25-22D3EE?style=for-the-badge&labelColor=161B22" alt="progresso: 63%"/>
+<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-3FB950?style=for-the-badge&labelColor=161B22" alt="capítulos concluídos: 4 de 6"/>
 <img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-0B63B5?style=for-the-badge&labelColor=161B22" alt="desafios entregues: 4 de 5"/>
 
 </div>
@@ -235,8 +235,8 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`0ca0234`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/0ca0234f7c892a648c4ac1cd0bd85db30e7f02b8) fix(e2e): A86 e A96 criam reserva no último horário de dias mais à frent | há 3 h |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`3e73c38`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/3e73c38a145bd46115460853f44b28ae1b7b6e23) fix(e2e): A96 confere as horas somadas no novo rodapé da reserva manual | há 3 h |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`0ca0234`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/0ca0234f7c892a648c4ac1cd0bd85db30e7f02b8) fix(e2e): A86 e A96 criam reserva no último horário de dias mais à frent | há 4 h |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`3e73c38`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/3e73c38a145bd46115460853f44b28ae1b7b6e23) fix(e2e): A96 confere as horas somadas no novo rodapé da reserva manual | há 5 h |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 8 dias |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 8 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 15 dias |
@@ -244,7 +244,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 18/12 às 09:25</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 18/12 às 10:52</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
