@@ -40,7 +40,7 @@
 
 ### 🔎 Atalhos para o caderno completo
 
-[🏦 RKF Bank](04-caderno-completo.md#-rkf-bank--em-produção) · [✂️ Barbearia Altas Horas](04-caderno-completo.md#️-barbearia-altas-horas--beta-no-ar) · [📈 Júnior → Pleno](04-caderno-completo.md#-junior--pleno--onde-estou) · [📚 Estudos e PDI](04-caderno-completo.md#-estudos-e-pdi) · [🧭 Trajetória](04-caderno-completo.md#-trajetória) · [💬 Pergunte ao Kevin](04-caderno-completo.md#-pergunte-ao-kevin)
+[🏦 RKF Bank](04-caderno-completo.md#-rkf-bank--projeto-de-portfólio) · [✂️ Barbearia Altas Horas](04-caderno-completo.md#️-barbearia-altas-horas--beta-no-ar) · [📈 Júnior → Pleno](04-caderno-completo.md#-junior--pleno--onde-estou) · [📚 Estudos e PDI](04-caderno-completo.md#-estudos-e-pdi) · [🧭 Trajetória](04-caderno-completo.md#-trajetória) · [💬 Pergunte ao Kevin](04-caderno-completo.md#-pergunte-ao-kevin)
 
 ### 📊 Em números <sub>(atualizam sozinhos)</sub>
 

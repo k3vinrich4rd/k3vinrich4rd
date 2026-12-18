@@ -281,7 +281,9 @@ mindmap
 
 <img src="../assets/secoes/rkf-bank.svg" width="100%" alt=""/>
 
-## 🏦 RKF Bank — em produção
+<a name="-rkf-bank--em-produção"></a>
+
+## 🏦 RKF Bank — projeto de portfólio
 
 <sub>Projeto de portfólio · em produção desde 03/11/2026</sub>
 
