@@ -3,7 +3,7 @@
   <desc>Rumo ao Pleno: 13 de 15 competências praticadas em projeto. 1 em andamento e 1 planejadas. Praticadas: APIs em camadas, JPA, testes, transações, API externa, logs, CI/CD, Git Flow, NoSQL, Flyway, JWT, Testcontainers, AWS.</desc>
   <!-- Gerado por scripts/atualizar-readme.mjs (scripts/banner.mjs) a partir de progresso.json. Não edite à mão. -->
   <defs>
-    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#6DB33F"/><stop offset="1" stop-color="#2496ED"/></linearGradient>
   </defs>
   <style>
     .t { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #E6EDF3; }

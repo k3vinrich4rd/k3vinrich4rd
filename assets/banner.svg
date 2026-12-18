@@ -3,20 +3,21 @@
   <desc>Kevin Richard, desenvolvedor Java backend. Ex-Zup Innovation (2022–2026, serviço para o Itaú). 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. Régua Pleno 13 de 15, 360 testes no RKF Bank, projeto de portfólio.</desc>
   <!-- Gerado por scripts/atualizar-readme.mjs (scripts/banner.mjs) a partir de progresso.json. Não edite à mão. -->
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset=".55" stop-color="#15112B"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
-    <radialGradient id="glowL" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".30"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowR" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="#22D3EE" stop-opacity=".22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
-    <linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
-    <linearGradient id="prog" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset=".55" stop-color="#0F1B1A"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+    <radialGradient id="glowL" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="#6DB33F" stop-opacity=".22"/><stop offset="1" stop-color="#6DB33F" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowR" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="#2496ED" stop-opacity=".26"/><stop offset="1" stop-color="#2496ED" stop-opacity="0"/></radialGradient>
+    <linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#6DB33F"/><stop offset="1" stop-color="#2496ED"/></linearGradient>
+    <linearGradient id="prog" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#6DB33F"/><stop offset="1" stop-color="#2496ED"/></linearGradient>
     <linearGradient id="varre" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <clipPath id="linhaTitulo"><rect x="42" y="158" width="420" height="4" rx="2"/></clipPath>
     <pattern id="grade" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#22D3EE" stroke-opacity=".07"/></pattern>
+    <pattern id="bn-grade" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#22D3EE" stroke-opacity="0.06" stroke-width="1"/></pattern>
   </defs>
   <style>
     .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
     .mono { font-family: Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace; font-size: 15px; }
     .tok { font-family: Consolas, Menlo, monospace; font-size: 13px; fill: #22D3EE; opacity: 0; animation: subir 14s linear infinite; }
-    @keyframes subir { 0% { opacity: 0; transform: translateY(30px); } 15% { opacity: .16; } 85% { opacity: .16; } 100% { opacity: 0; transform: translateY(-60px); } }
+    @keyframes subir { 0% { opacity: 0; transform: translateY(30px); } 15% { opacity: .08; } 85% { opacity: .08; } 100% { opacity: 0; transform: translateY(-60px); } }
     .entra { opacity: 0; animation: entra .8s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
     .ln { opacity: 0; animation: mostra .01s forwards; }
@@ -47,6 +48,12 @@
 
   <rect width="1200" height="400" fill="url(#bg)"/>
   <rect width="1200" height="400" fill="url(#grade)"/>
+  <g aria-hidden="true">
+    
+    <g fill="none" stroke="#6DB33F" stroke-opacity="0.06" stroke-width="1.5"><path d="M660 60 H720 L760 20 H800"/><path d="M800 160 H860 L900 200 H980"/><path d="M660 260 H720 L760 220 H880"/><path d="M800 360 H860 L900 400 H1060"/></g>
+    <g fill="#6DB33F" fill-opacity="0.06"><circle cx="660" cy="60" r="3"/><circle cx="800" cy="20" r="3"/><circle cx="800" cy="160" r="3"/><circle cx="980" cy="200" r="3"/><circle cx="660" cy="260" r="3"/><circle cx="880" cy="220" r="3"/><circle cx="800" cy="360" r="3"/><circle cx="1060" cy="400" r="3"/></g>
+    <g font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12" fill="#E6EDF3" fill-opacity="0.06"><text x="20" y="28">$ docker compose up -d</text><text x="231" y="125">HTTP/1.1 201 Created</text><text x="442" y="222">FROM eclipse-temurin:25</text><text x="653" y="319">SELECT * FROM tb_conta;</text><text x="864" y="56">@DataJpaTest</text><text x="115" y="153">@RestController</text></g>
+  </g>
   <rect width="1200" height="400" fill="url(#glowL)"/>
   <rect width="1200" height="400" fill="url(#glowR)"/>
   <rect class="scan" width="1200" height="40" fill="#22D3EE" opacity=".035"/>
@@ -87,7 +94,7 @@
       <text x="238" y="328" font-size="22" font-weight="800" fill="#3FB950">360</text>
       <text x="238" y="348" font-size="12" fill="#8B949E">testes no RKF (portfólio)</text>
       <rect x="404" y="302" width="170" height="58" rx="10" fill="#161B22" stroke="#30363D"/>
-      <text x="420" y="328" font-size="22" font-weight="800" fill="#A78BFA">13/13</text>
+      <text x="420" y="328" font-size="22" font-weight="800" fill="#2496ED">13/13</text>
       <text x="420" y="348" font-size="12" fill="#8B949E">entregas do MVP</text>
     </g>
   </g>
@@ -96,9 +103,9 @@
     <rect width="480" height="320" rx="12" fill="#0D1117" fill-opacity=".92" stroke="#30363D"/>
     <rect width="480" height="34" rx="12" fill="#161B22"/>
     <rect y="22" width="480" height="12" fill="#161B22"/>
-    <circle cx="20" cy="17" r="6" fill="#F85149"/><circle cx="40" cy="17" r="6" fill="#A78BFA"/><circle cx="60" cy="17" r="6" fill="#3FB950"/>
+    <circle cx="20" cy="17" r="6" fill="#F85149"/><circle cx="40" cy="17" r="6" fill="#E76F00"/><circle cx="60" cy="17" r="6" fill="#3FB950"/>
     <text x="240" y="22" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">kevin@dev: ~ — bash</text>
-    <text x="24" y="64" class="mono"><tspan fill="#22D3EE" font-weight="bold">➜ </tspan><tspan fill="#A78BFA">~ </tspan><tspan class="digita" fill="#E6EDF3">kevin --status</tspan></text>
+    <text x="24" y="64" class="mono"><tspan fill="#22D3EE" font-weight="bold">➜ </tspan><tspan fill="#2496ED">~ </tspan><tspan class="digita" fill="#E6EDF3">kevin --status</tspan></text>
     <g>
       <text x="24" y="92" class="mono ln" style="animation-delay:1.20s"><tspan class="key">nível</tspan><tspan x="114" class="val">Junior → Pleno</tspan></text>
       <text x="24" y="117" class="mono ln" style="animation-delay:1.55s"><tspan class="key">ex-empresa</tspan><tspan x="114" class="val">Zup Innovation · 2022–2026</tspan></text>
@@ -114,6 +121,6 @@
       <rect x="114" y="258" width="235" height="14" rx="7" fill="url(#prog)" class="enche"/>
       <text x="394" y="271" class="mono cy">87%</text>
     </g>
-    <text x="24" y="303" class="mono ln" style="animation-delay:4.25s"><tspan fill="#22D3EE" font-weight="bold">➜ </tspan><tspan fill="#A78BFA">~ </tspan><tspan class="cursor" fill="#E6EDF3">▌</tspan></text>
+    <text x="24" y="303" class="mono ln" style="animation-delay:4.25s"><tspan fill="#22D3EE" font-weight="bold">➜ </tspan><tspan fill="#2496ED">~ </tspan><tspan class="cursor" fill="#E6EDF3">▌</tspan></text>
   </g>
 </svg>
