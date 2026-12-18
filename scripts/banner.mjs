@@ -1,16 +1,17 @@
 // Como executar: não roda sozinho; é importado por scripts/atualizar-readme.mjs (node scripts/atualizar-readme.mjs).
 // Rodado por: Action "Atualizar README", via atualizar-readme.mjs.
-// Banner do topo do perfil e a barra "Rumo ao Pleno", na paleta "crepúsculo tech" (ciano → violeta).
+// Banner do topo do perfil e a barra "Rumo ao Pleno", na paleta "cara de tech" (Spring → Docker).
 // Animações: cursor de terminal piscando (1 vez por segundo), linha de gradiente que percorre o título, barra de progresso
 // que enche, ponto de status pulsando. Tudo desligado em prefers-reduced-motion (ver finalizar em tema.mjs).
 import { xml } from './lib.mjs';
-import { ESCURO as C, SANS, MONO, crepusculo, finalizar } from './tema.mjs';
+import { ESCURO as C, SANS, MONO, assinatura, texturaTech, finalizar } from './tema.mjs';
 
 const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
 
 /** @param {{regua: object, rkf: {testes: number}, ck: object, trilha: string}} d  `trilha` já vem resumida ("JPA → testes → ..."). */
 export function svgBanner({ regua, rkf, ck, trilha }) {
   const pctPleno = pct(regua.praticadas, regua.total);
+  const tx = texturaTech(1200, 400, C, 'bn', { trechos: 6, grade: false });
   const tokens = ['@Transactional', '@Version', 'git push origin develop', 'HTTP 201 Created', 'SELECT * FROM tb_conta', '@DataJpaTest', 'X-Request-Id', 'mvn verify', 'docker compose up', '@RestController', 'BigDecimal saldo', 'Spring Boot 4'];
   const flutuantes = tokens.map((t, i) => {
     const x = 30 + ((i * 97) % 640);
@@ -35,20 +36,21 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
   return finalizar(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="${xml(rotulo)}">
   <!-- Gerado por scripts/atualizar-readme.mjs (scripts/banner.mjs) a partir de progresso.json. Não edite à mão. -->
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.fundo}"/><stop offset=".55" stop-color="#15112B"/><stop offset="1" stop-color="${C.fundo}"/></linearGradient>
-    <radialGradient id="glowL" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="${C.violetaFill}" stop-opacity=".30"/><stop offset="1" stop-color="${C.violetaFill}" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowR" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="${C.ciano}" stop-opacity=".22"/><stop offset="1" stop-color="${C.ciano}" stop-opacity="0"/></radialGradient>
-    <linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="${C.ciano}"/><stop offset="1" stop-color="${C.violeta}"/></linearGradient>
-    ${crepusculo('prog')}
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.fundo}"/><stop offset=".55" stop-color="#0F1B1A"/><stop offset="1" stop-color="${C.fundo}"/></linearGradient>
+    <radialGradient id="glowL" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="${C.spring}" stop-opacity=".22"/><stop offset="1" stop-color="${C.spring}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowR" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="${C.docker}" stop-opacity=".26"/><stop offset="1" stop-color="${C.docker}" stop-opacity="0"/></radialGradient>
+    ${assinatura('marca')}
+    ${assinatura('prog')}
     <linearGradient id="varre" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <clipPath id="linhaTitulo"><rect x="42" y="158" width="420" height="4" rx="2"/></clipPath>
     <pattern id="grade" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="${C.ciano}" stroke-opacity=".07"/></pattern>
+    ${tx.defs}
   </defs>
   <style>
     .sans { font-family: ${SANS}; }
     .mono { font-family: ${MONO}; font-size: 15px; }
     .tok { font-family: Consolas, Menlo, monospace; font-size: 13px; fill: ${C.ciano}; opacity: 0; animation: subir 14s linear infinite; }
-    @keyframes subir { 0% { opacity: 0; transform: translateY(30px); } 15% { opacity: .16; } 85% { opacity: .16; } 100% { opacity: 0; transform: translateY(-60px); } }
+    @keyframes subir { 0% { opacity: 0; transform: translateY(30px); } 15% { opacity: .08; } 85% { opacity: .08; } 100% { opacity: 0; transform: translateY(-60px); } }
     .entra { opacity: 0; animation: entra .8s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
     .ln { opacity: 0; animation: mostra .01s forwards; }
@@ -70,6 +72,7 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
 
   <rect width="1200" height="400" fill="url(#bg)"/>
   <rect width="1200" height="400" fill="url(#grade)"/>
+  ${tx.corpo}
   <rect width="1200" height="400" fill="url(#glowL)"/>
   <rect width="1200" height="400" fill="url(#glowR)"/>
   <rect class="scan" width="1200" height="40" fill="${C.ciano}" opacity=".035"/>
@@ -99,7 +102,7 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
       <text x="238" y="328" font-size="22" font-weight="800" fill="${C.verde}">${rkf.testes}</text>
       <text x="238" y="348" font-size="12" fill="${C.apagado}">testes no RKF (portfólio)</text>
       <rect x="404" y="302" width="170" height="58" rx="10" fill="${C.cartao}" stroke="${C.borda}"/>
-      <text x="420" y="328" font-size="22" font-weight="800" fill="${C.violeta}">${mvp}</text>
+      <text x="420" y="328" font-size="22" font-weight="800" fill="${C.docker}">${mvp}</text>
       <text x="420" y="348" font-size="12" fill="${C.apagado}">${ck.mvp.feitos ? 'entregas do MVP' : 'entregas recentes'}</text>
     </g>
   </g>
@@ -108,9 +111,9 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
     <rect width="480" height="320" rx="12" fill="${C.fundo}" fill-opacity=".92" stroke="${C.borda}"/>
     <rect width="480" height="34" rx="12" fill="${C.cartao}"/>
     <rect y="22" width="480" height="12" fill="${C.cartao}"/>
-    <circle cx="20" cy="17" r="6" fill="#F85149"/><circle cx="40" cy="17" r="6" fill="${C.violeta}"/><circle cx="60" cy="17" r="6" fill="${C.verde}"/>
+    <circle cx="20" cy="17" r="6" fill="#F85149"/><circle cx="40" cy="17" r="6" fill="${C.java}"/><circle cx="60" cy="17" r="6" fill="${C.verde}"/>
     <text x="240" y="22" text-anchor="middle" class="mono" font-size="12" fill="${C.apagado}">kevin@dev: ~ — bash</text>
-    <text x="24" y="64" class="mono"><tspan fill="${C.ciano}" font-weight="bold">➜ </tspan><tspan fill="${C.violeta}">~ </tspan><tspan class="digita" fill="${C.texto}">kevin --status</tspan></text>
+    <text x="24" y="64" class="mono"><tspan fill="${C.ciano}" font-weight="bold">➜ </tspan><tspan fill="${C.docker}">~ </tspan><tspan class="digita" fill="${C.texto}">kevin --status</tspan></text>
     <g>
       ${termo}
     </g>
@@ -120,7 +123,7 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
       <rect x="114" y="${yBarra - 9}" width="${Math.round((270 * pctPleno) / 100)}" height="14" rx="7" fill="url(#prog)" class="enche"/>
       <text x="394" y="${yBarra + 4}" class="mono cy">${pctPleno}%</text>
     </g>
-    <text x="24" y="${yBarra + 36}" class="mono ln" style="animation-delay:${(Number(atraso) + 0.6).toFixed(2)}s"><tspan fill="${C.ciano}" font-weight="bold">➜ </tspan><tspan fill="${C.violeta}">~ </tspan><tspan class="cursor" fill="${C.texto}">▌</tspan></text>
+    <text x="24" y="${yBarra + 36}" class="mono ln" style="animation-delay:${(Number(atraso) + 0.6).toFixed(2)}s"><tspan fill="${C.ciano}" font-weight="bold">➜ </tspan><tspan fill="${C.docker}">~ </tspan><tspan class="cursor" fill="${C.texto}">▌</tspan></text>
   </g>
 </svg>
 `, { extra: '.tok { opacity: 0 !important; } .percorre { display: none; }' });
@@ -136,7 +139,7 @@ export function svgRumoAoPleno({ regua, atualizado, nomes: lista }) {
   return finalizar(`<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-label="${xml(rotulo)}">
   <!-- Gerado por scripts/atualizar-readme.mjs (scripts/banner.mjs) a partir de progresso.json. Não edite à mão. -->
   <defs>
-    ${crepusculo('g')}
+    ${assinatura('g')}
   </defs>
   <style>
     .t { font-family: ${SANS}; fill: ${C.texto}; }

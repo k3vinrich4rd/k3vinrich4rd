@@ -2,7 +2,7 @@
   <title>Competências de Pleno</title>
   <desc>Competências de Pleno: 13 de 15 praticadas. API REST em camadas com DTOs e erros padronizados (praticada); Modelagem JPA: relacionamentos, chave composta, cascata (praticada); Testes unitários, web e de repositório (praticada); Transações e concorrência (praticada); Integração com API externa e falhas (praticada); Logs e rastreabilidade (praticada); CI/CD, segurança e dependências (praticada); Git Flow, PRs e commits semânticos (praticada); Banco NoSQL (praticada); Migrações versionadas (praticada); Autenticação e autorização (praticada); Testes de integração com banco real (praticada); Deploy em nuvem (praticada); Inglês técnico (andamento); Mensageria e microsserviços (planejada)</desc>
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#6DB33F"/><stop offset="1" stop-color="#2496ED"/></linearGradient>
     <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
   </defs>
   <style>
@@ -166,13 +166,13 @@
     <text x="378" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:1.32s">
-    <rect x="408" y="558" width="376" height="104" rx="12" fill="#161B22" stroke="#A78BFA" stroke-opacity=".55"/>
-    <rect x="408" y="572" width="4" height="76" rx="2" fill="#A78BFA" class="pulsa"/>
+    <rect x="408" y="558" width="376" height="104" rx="12" fill="#161B22" stroke="#2496ED" stroke-opacity=".55"/>
+    <rect x="408" y="572" width="4" height="76" rx="2" fill="#2496ED" class="pulsa"/>
     
     <text x="428" y="594" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🗣️</text>
     <text x="466" y="588" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Inglês técnico</text>
     <text x="466" y="642" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">em andamento</text>
-    <text x="770" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#A78BFA">🔄 em andamento</text>
+    <text x="770" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#2496ED">🔄 em andamento</text>
   </g>
   <g class="card" style="animation-delay:1.41s">
     <rect x="800" y="558" width="376" height="104" rx="12" fill="#161B22" stroke="#8B949E" stroke-opacity=".55" stroke-dasharray="6 5"/>

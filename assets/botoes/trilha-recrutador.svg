@@ -2,7 +2,7 @@
   <title>Sou recrutador(a) e tenho 1 minuto</title>
   <desc>Sou recrutador(a) e tenho 1 minuto: Quem sou, melhor projeto, stack e contato</desc>
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#6DB33F"/><stop offset="1" stop-color="#2496ED"/></linearGradient>
     <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <clipPath id="forma"><rect x="1" y="1" width="398" height="62" rx="31"/></clipPath>
   </defs>

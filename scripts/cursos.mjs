@@ -72,17 +72,17 @@ export function svgTrilha(dados, T = ESCURO) {
     const x = xs[i];
     const feito = c.feitas >= c.total;
     const agora = i === atual && emAndamento;
-    const cor = feito ? T.verde : agora ? T.violeta : T.apagado;
+    const cor = feito ? T.verde : agora ? T.docker : T.apagado;
     const nome = quebrar(c.nome, 24, 3);
     const miolo = feito
       ? `<path d="M-6 0.5 L-2 5 L7 -5" fill="none" stroke="${T.fundo}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`
       : `<text y="5" text-anchor="middle" style="font: 700 14px ${SANS}" fill="${agora ? T.fundo : T.texto}">${i + 1}</text>`;
     return `  <g class="pop" style="animation-delay:${(0.3 + i * 0.25).toFixed(2)}s">
-    ${agora ? `<circle class="onda" cx="${x}" cy="${Y1}" r="16" fill="none" stroke="${T.violeta}" stroke-width="2"/>` : ''}
+    ${agora ? `<circle class="onda" cx="${x}" cy="${Y1}" r="16" fill="none" stroke="${T.docker}" stroke-width="2"/>` : ''}
     <circle cx="${x}" cy="${Y1}" r="16" fill="${feito || agora ? cor : T.cartao}" stroke="${cor}" stroke-width="2.5"${!feito && !agora ? ' stroke-dasharray="4 3"' : ''}/>
     <g transform="translate(${x} ${Y1})">${miolo}</g>
     ${nome.map((l, k) => `<text x="${x}" y="${Y1 + 42 + k * 15}" text-anchor="middle" style="font: 600 12.5px ${SANS}" fill="${T.texto}">${xml(l)}</text>`).join('\n    ')}
-    <text x="${x}" y="${Y1 + 42 + nome.length * 15 + 4}" text-anchor="middle" style="font: 500 12px ${SANS}" fill="${agora ? T.violeta : T.apagado}">${status(c)} ${c.feitas}/${c.total} aulas${agora ? ' · agora' : ''}</text>
+    <text x="${x}" y="${Y1 + 42 + nome.length * 15 + 4}" text-anchor="middle" style="font: 500 12px ${SANS}" fill="${agora ? T.docker : T.apagado}">${status(c)} ${c.feitas}/${c.total} aulas${agora ? ' · agora' : ''}</text>
   </g>`;
   }).join('\n');
   const alturaLabels = 42 + 3 * 15 + 24; // espaço máximo dos rótulos dos capítulos
@@ -151,7 +151,7 @@ export function svgTrilha(dados, T = ESCURO) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${xml(rotulo)}">
   <!-- Gerado por scripts/cursos.mjs a partir de cursos.json. Não edite à mão. -->
   <defs>
-    <linearGradient id="cre" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${W}" y2="0"><stop offset="0" stop-color="${T.ciano}"/><stop offset="1" stop-color="${T.violetaFill}"/></linearGradient>
+    <linearGradient id="cre" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${W}" y2="0"><stop offset="0" stop-color="${T.ciano}"/><stop offset="1" stop-color="${T.docker}"/></linearGradient>
   </defs>
   <style>
     .desenha { stroke-dasharray: 100; stroke-dashoffset: 100; animation: desenha 2.6s cubic-bezier(.4,0,.2,1) .3s forwards; }
@@ -186,7 +186,7 @@ function painel(curso) {
   const selos = [
     selo('progresso', `${curso.progresso}%`, '22D3EE'),
     caps.length && selo('capítulos concluídos', `${concluidos} de ${caps.length}`, '3FB950'),
-    curso.desafios?.total && selo('desafios entregues', `${curso.desafios.feitos} de ${curso.desafios.total}`, '8B5CF6'),
+    curso.desafios?.total && selo('desafios entregues', `${curso.desafios.feitos} de ${curso.desafios.total}`, '0B63B5'),
   ].filter(Boolean);
   const tabela = caps.map((c, i) => `| ${i + 1} | ${c.nome} | ${c.feitas}/${c.total} | ${c.duracao ?? ''} | ${status(c)} ${estado(c)} | ${c.entrega ?? ''} |`);
   const textoCaps = caps.length

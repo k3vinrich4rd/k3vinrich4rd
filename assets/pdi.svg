@@ -2,7 +2,7 @@
   <title>PDI 2026, pilares</title>
   <desc>PDI 2026, pilares: ☕ Java + Spring (Em andamento): Spring Boot, JPA, MongoDB, testes; ☁️ AWS (Em estudo): EC2, S3, Lambda, IAM, Cloud Practitioner; 🤖 Agent IA (Iniciando): LLMs, agentes, integração Java + IA; 🧠 Spec-Driven Dev (Iniciando): API First, OpenAPI, contratos; 📈 Skill em IA (Iniciando): Copilot, produtividade técnica com IA</desc>
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#2496ED"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
   <style>
     .entra { opacity: 0; animation: entra .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -42,12 +42,12 @@
     <text x="275" y="229" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">Practitioner</text>
   </g>
   <g class="entra" style="animation-delay:0.36s">
-    <rect x="490" y="70" width="220" height="190" rx="14" fill="#161b22" stroke="#412991" stroke-opacity=".6"/>
-    <rect x="490" y="70" width="220" height="5" rx="2.5" fill="#412991"/>
+    <rect x="490" y="70" width="220" height="190" rx="14" fill="#161b22" stroke="#1B4F7A" stroke-opacity=".6"/>
+    <rect x="490" y="70" width="220" height="5" rx="2.5" fill="#1B4F7A"/>
     <text x="510" y="118" style="font: 30px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🤖</text>
     <text x="510" y="152" style="font: 700 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Agent IA</text>
-    <rect x="510" y="164" width="92" height="24" rx="12" fill="#412991" fill-opacity=".18" stroke="#412991"/>
-    <circle cx="523" cy="176" r="4" fill="#412991" class="pulsa"/>
+    <rect x="510" y="164" width="92" height="24" rx="12" fill="#1B4F7A" fill-opacity=".18" stroke="#1B4F7A"/>
+    <circle cx="523" cy="176" r="4" fill="#1B4F7A" class="pulsa"/>
     <text x="533" y="181" style="font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Iniciando</text>
     <text x="510" y="212" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">LLMs, agentes, integração</text>
     <text x="510" y="229" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">Java + IA</text>

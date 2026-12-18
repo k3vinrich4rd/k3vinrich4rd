@@ -133,13 +133,13 @@ const corPct = (pct) => (pct === null ? '8b949e' : pct >= 100 ? '3fb950' : pct >
 const esc = (t) => encodeURIComponent(String(t)).replace(/-/g, '--').replace(/_/g, '__');
 const selo = (rotulo, pct, estilo = 'flat-square') =>
   `https://img.shields.io/badge/${rotulo ? `${esc(rotulo)}-` : ''}${esc(pct === null ? 'a atualizar' : `${pct}%`)}-${corPct(pct)}?style=${estilo}`;
-/** Barra de progresso em SVG (assets/metas/<id>.svg), gerada sem API, no gradiente ciano → violeta do perfil. */
+/** Barra de progresso em SVG (assets/metas/<id>.svg), gerada sem API, no gradiente Spring → Docker do perfil. */
 function svgBarra(meta) {
   const largura = 240, w = meta.pct ? Math.round((largura - 4) * meta.pct / 100) : 0;
   const texto = meta.pct === null ? 'a atualizar' : `${meta.pct}%`;
   const cheio = meta.pct >= 100;
   return finalizar(`<svg xmlns="http://www.w3.org/2000/svg" width="${largura}" height="18" viewBox="0 0 ${largura} 18" role="img" aria-label="${xml(meta.titulo)}: ${texto}">
-<defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="${cheio ? '#3FB950' : '#22D3EE'}"/><stop offset="1" stop-color="${cheio ? '#3FB950' : '#8B5CF6'}"/></linearGradient></defs>
+<defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="${cheio ? '#3FB950' : '#6DB33F'}"/><stop offset="1" stop-color="${cheio ? '#3FB950' : '#2496ED'}"/></linearGradient></defs>
 <style>
 .b { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: enche 1.4s cubic-bezier(.2,.8,.2,1) .2s forwards; }
 @keyframes enche { to { transform: scaleX(1); } }

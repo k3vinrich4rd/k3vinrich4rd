@@ -4,10 +4,10 @@
 // formação e a conversa do "Pergunte ao Kevin". Os dados saem do próprio README (ou do progresso.json, no caso do
 // cérebro): o texto continua lá, recolhido em "ver em tabela", e o SVG só desenha o mesmo conteúdo.
 import { xml } from './lib.mjs';
-import { ESCURO as C, SANS, crepusculo, finalizar } from './tema.mjs';
+import { ESCURO as C, SANS, assinatura, finalizar } from './tema.mjs';
 
-// Paleta "crepúsculo tech" (scripts/tema.mjs). Em andamento = violeta (com ícone e texto, nunca só cor).
-const VIOLETA_FILL = C.violetaFill;
+// Paleta "cara de tech" (scripts/tema.mjs). Em andamento = azul Docker (com ícone e texto, nunca só cor).
+const DOCKER = C.docker;
 const AZUL_CLARO = C.ciano; // nome antigo: acento de destaque, agora o ciano
 const CIANO = C.ciano;
 const FUNDO = C.fundo;
@@ -16,12 +16,12 @@ const BORDA = C.borda;
 const TEXTO = C.texto;
 const APAGADO = C.apagado;
 const VERDE = C.verde;
-const AMARELO = C.violeta; // "em andamento"
+const ANDAMENTO = C.docker; // "em andamento"
 
 const cabecalho = (w, h, rotulo) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${xml(rotulo)}">
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->`;
-const marca = crepusculo('marca');
+const marca = assinatura('marca');
 const animacoes = `
     .entra { opacity: 0; animation: entra .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -98,7 +98,7 @@ export function cerebro({ cerebro: c, biblioteca: b = {}, estudos = [] }) {
       const f = conta(m.notas, 'praticado');
       const larg = Math.round((210 * f) / (m.notas.length || 1));
       const ym = y + 146 + mi * 30;
-      const cor = f / (m.notas.length || 1) >= 0.6 ? VERDE : f || conta(m.notas, 'andamento') ? AMARELO : APAGADO;
+      const cor = f / (m.notas.length || 1) >= 0.6 ? VERDE : f || conta(m.notas, 'andamento') ? ANDAMENTO : APAGADO;
       return `    <text x="${x + 24}" y="${ym}" style="font: 500 13px ${SANS}" fill="${TEXTO}">${xml(quebrar(m.nome, 34, 1)[0])}</text>
     <rect x="${x + 300}" y="${ym - 10}" width="210" height="10" rx="5" fill="#21262d"/>
     ${larg ? `<rect x="${x + 300}" y="${ym - 10}" width="${larg}" height="10" rx="5" fill="${cor}" class="barra" style="animation-delay:${(0.8 + mi * 0.12).toFixed(2)}s"/>` : ''}
@@ -167,7 +167,7 @@ ${cards}
 // ---------- 💼 atuação profissional ----------
 
 export function atuacao(linhas) {
-  const cores = [CIANO, VERDE, VIOLETA_FILL, C.violeta, AMARELO];
+  const cores = [CIANO, VERDE, DOCKER, C.spring, C.postgres];
   const altura = 70 + linhas.length * 58 + 10;
   const itens = linhas.map(([area, competencia], i) => {
     const y = 64 + i * 58;

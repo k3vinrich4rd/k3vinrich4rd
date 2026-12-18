@@ -2,7 +2,7 @@
   <title>Segundo cérebro</title>
   <desc>Segundo cérebro: 24 dias com registro (nos últimos 30), 175 notas de estudo (61 com exemplo com × sem), 3 trilhas (18 módulos), 53 assuntos (praticados em projeto). ☕🌱 Java &amp; Spring: 59 de 62 praticados; 🤖 Inteligência Artificial: 13 de 15 praticados; Trilha 3 - Stack dos projetos: 34 de 36 praticados</desc>
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#6DB33F"/><stop offset="1" stop-color="#2496ED"/></linearGradient></defs>
   <style>
     .entra { opacity: 0; animation: entra .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -93,7 +93,7 @@
     <text x="742" y="260" style="font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">✅ 13   🔄 0   📅 0   📘 2</text>
     <text x="634" y="306" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">① Fundamentos</text>
     <rect x="910" y="296" width="210" height="10" rx="5" fill="#21262d"/>
-    <rect x="910" y="296" width="105" height="10" rx="5" fill="#A78BFA" class="barra" style="animation-delay:0.80s"/>
+    <rect x="910" y="296" width="105" height="10" rx="5" fill="#2496ED" class="barra" style="animation-delay:0.80s"/>
     <text x="1166" y="306" text-anchor="end" style="font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">1/2</text>
     <text x="634" y="336" style="font: 500 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">② Conhecimento: RAG</text>
     <rect x="910" y="326" width="210" height="10" rx="5" fill="#21262d"/>
