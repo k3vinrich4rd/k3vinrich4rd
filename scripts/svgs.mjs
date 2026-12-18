@@ -410,7 +410,7 @@ export function competencias(itens) {
     @keyframes traca { to { stroke-dashoffset: 0; } }
     .pulsa { animation: pulsa 1.8s ease-in-out infinite; }
     @keyframes pulsa { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
-    .barra { transform: scaleX(0); transform-origin: left; animation: cresce 2s cubic-bezier(.2,.8,.2,1) .2s forwards; }
+    .barra { transform: scaleX(0); transform-box: fill-box; transform-origin: left; animation: cresce 2s cubic-bezier(.2,.8,.2,1) .2s forwards; }
     @keyframes cresce { to { transform: scaleX(1); } }
   </style>
   <rect width="1200" height="${altura}" rx="16" fill="${FUNDO}" stroke="${BORDA}"/>
