@@ -2782,7 +2782,7 @@ Exemplo do padrão: na nota de **lock otimista**, o "sem" é duas transferência
 |---|---|---|
 | ☕ Java + Spring | ![](https://img.shields.io/badge/Em%20andamento-3FB950?style=flat-square) | Spring Boot, JPA, MongoDB, testes |
 | ☁️ AWS | ![](https://img.shields.io/badge/Em%20estudo-FF9900?style=flat-square) | EC2, S3, Lambda, IAM, Cloud Practitioner |
-| 🤖 Agent IA | ![](https://img.shields.io/badge/Iniciando-412991?style=flat-square) | LLMs, agentes, integração Java + IA |
+| 🤖 Agent IA | ![](https://img.shields.io/badge/Iniciando-1B4F7A?style=flat-square) | LLMs, agentes, integração Java + IA |
 | 🧠 Spec-Driven Dev | ![](https://img.shields.io/badge/Iniciando-0D47A1?style=flat-square) | API First, OpenAPI, contratos |
 | 📈 Skill em IA | ![](https://img.shields.io/badge/Iniciando-22D3EE?style=flat-square) | Copilot, produtividade técnica com IA |
 
@@ -2931,7 +2931,7 @@ gantt
 <br/>
 
 <p>
-  <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LLMs-1B4F7A?style=flat-square"/>
   <img src="https://img.shields.io/badge/Java%20%2B%20IA-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 </p>
 
