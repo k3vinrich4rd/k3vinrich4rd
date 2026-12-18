@@ -1,34 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="Barbearia Altas Horas: agendamento online, no ar (beta)">
-  <!-- Proposta do Vitrine · GitHub (bento do topo). Sem números, para nunca ficar desatualizado. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="262" viewBox="0 0 400 262" role="img" aria-label="Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.">
+  <!-- Cartão estático dos projetos em destaque, com o status dentro. Tema claro e escuro usam o mesmo desenho (fundo próprio). -->
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#2A1A08"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0F2747"/></linearGradient>
     <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#F59E0B" stop-opacity="0"/><stop offset=".5" stop-color="#F59E0B" stop-opacity=".9"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/></linearGradient>
-    <clipPath id="c"><rect width="400" height="190" rx="16"/></clipPath>
+    <clipPath id="c"><rect width="400" height="262" rx="16"/></clipPath>
   </defs>
   <style>
-    .t{font:700 26px 'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;fill:#F0F6FC}
-    .s{font:500 14px 'Segoe UI',Ubuntu,sans-serif;fill:#F0F6FC;opacity:.9}
-    .m{font:400 12.5px 'Segoe UI',Ubuntu,sans-serif;fill:#8B949E}
-    .tag{font:700 10.5px 'Segoe UI',Ubuntu,sans-serif;letter-spacing:1.4px;fill:#F59E0B}
-    .cta{font:700 13px 'Segoe UI',Ubuntu,sans-serif;fill:#F59E0B}
+    .t{font:700 26px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F0F6FC}
+    .s{font:500 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F0F6FC;opacity:.92}
+    .m{font:400 12.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8B949E}
+    .tag{font:700 10.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:1.4px;fill:#F59E0B}
+    .cta{font:700 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F59E0B}
+    .pill{font:700 10.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:.8px;fill:#FBBF24}
+    .st{font:400 12.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#FDE68A}
     .dot{animation:p 1.6s ease-in-out infinite;transform-origin:30px 30px}
+    .gira{animation:r 3s linear infinite;transform-box:fill-box;transform-origin:center}
     .sweep{animation:s 4.5s ease-in-out infinite}
     .in{animation:f .9s ease-out both}
     @keyframes p{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.6)}}
+    @keyframes r{to{transform:rotate(360deg)}}
     @keyframes s{0%{transform:translateX(-420px)}60%,100%{transform:translateX(420px)}}
     @keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-    @media (prefers-reduced-motion:reduce){.dot,.sweep,.in{animation:none}}
+    @media (prefers-reduced-motion:reduce){.dot,.sweep,.in,.gira{animation:none}}
   </style>
   <g clip-path="url(#c)">
-    <rect width="400" height="190" fill="url(#g)"/>
+    <rect width="400" height="262" fill="url(#g)"/>
     <rect class="sweep" x="0" y="0" width="400" height="3" fill="url(#brilho)"/>
-    <rect x="0" y="187" width="400" height="3" fill="#F59E0B" opacity=".85"/>
+    <rect x="0" y="259" width="400" height="3" fill="#F59E0B" opacity=".85"/>
   </g>
-  <rect x=".5" y=".5" width="399" height="189" rx="15.5" fill="none" stroke="#30363D"/>
+  <rect x=".5" y=".5" width="399" height="261" rx="15.5" fill="none" stroke="#30363D"/>
   <circle class="dot" cx="30" cy="30" r="5" fill="#F59E0B"/>
-  <text class="tag" x="44" y="34">PORTFÓLIO · EM BETA</text>
-  <g class="in"><text class="t" x="24" y="80">Barbearia Altas Horas</text>
-  <text class="s" x="24" y="108">Agendamento online · barbearia do meu pai</text>
-  <text class="m" x="24" y="130">Java 25 · Spring Boot · PostgreSQL · Next.js</text>
-  <text class="cta" x="24" y="165">Desde 1997 · ver o código ›</text></g>
+  <text class="tag" x="44" y="34">BETA</text>
+  <rect x="258" y="18" width="122" height="24" rx="12" fill="#FBBF24" fill-opacity=".14" stroke="#FBBF24" stroke-opacity=".7"/>
+  <text class="pill" x="269" y="34">🔄 EM MIGRAÇÃO</text>
+  <g class="in">
+    <text class="t" x="24" y="82">Barbearia Altas Horas</text>
+    <text class="s" x="24" y="106">Beta · depois na web e na Play Store</text>
+    <text class="m" x="24" y="128">Agenda online da barbearia do meu pai</text>
+    <text class="m" x="24" y="146">Modulith · EXCLUDE no PostgreSQL · 1.000+ testes</text>
+    <rect x="20" y="170" width="360" height="50" rx="10" fill="#FBBF24" fill-opacity=".08" stroke="#FBBF24" stroke-opacity=".45"/>
+    <text x="32" y="190" font-size="13" class="gira">🔄</text>
+    <text class="st" x="52" y="190">Banco de dados indo para o Neon.</text>
+    <text class="st" x="52" y="208">Os links de teste voltam quando terminar.</text>
+    <text class="cta" x="24" y="244">Ver o código e os testes ›</text>
+  </g>
 </svg>
