@@ -134,7 +134,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 **📦 Últimas entregas**
 
 - 💈 **Barbearia Altas Horas:** beta em reta final (painel e últimos ajustes), depois na web e na Play Store
-- 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 05/12/2026
+- 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 17/12/2026
 - ✅ **RKF Bank:** Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações (29/10/2026)
 - 🔨 Em aberto no RKF Bank: Revisar a branch `refactor/monolito-modular`
 - 🎯 Foco de estudo: **inglês**, e agora também **Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code)**
@@ -236,7 +236,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
 | 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`930ff74`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/930ff748851c706d5f7886e641a8a125811c15da) fix(painel): reserva a altura do calendário e da página enquanto a sessã | há 2 h |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`67082e8`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/67082e80842d41aec97f9ba759df23dfa2aa4cc3) fix(painel): reserva a altura da agenda, dos filtros e dos cadastros e c | há 2 h |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`67082e8`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/67082e80842d41aec97f9ba759df23dfa2aa4cc3) fix(painel): reserva a altura da agenda, dos filtros e dos cadastros e c | há 3 h |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 7 dias |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 7 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 15 dias |
@@ -244,7 +244,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 17/12 às 22:18</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 17/12 às 22:39</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
