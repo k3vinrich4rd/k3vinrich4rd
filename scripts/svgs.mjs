@@ -4,12 +4,13 @@
 // Tudo é gerado a partir do progresso.json, para continuar se atualizando sozinho.
 // O GitHub mostra SVG como imagem: animação CSS funciona, clique só no <a> ou <summary> em volta.
 import { xml } from './lib.mjs';
-import { ESCURO as C, SANS, MONO, crepusculo, finalizar } from './tema.mjs';
+import { ESCURO as C, SANS, MONO, assinatura, texturaTech, finalizar } from './tema.mjs';
 
-// Paleta "crepúsculo tech": ciano elétrico + violeta sobre o cinza-carvão do GitHub escuro (scripts/tema.mjs).
-const VIOLETA_FILL = C.violetaFill; // #8B5CF6, preenchimentos
+// Paleta "cara de tech": verde Spring + azul Docker (Java laranja só em detalhes) sobre o cinza-carvão do GitHub escuro (scripts/tema.mjs).
+const DOCKER = C.docker; // #2496ED, preenchimentos, texto e traços secundários
+const SPRING = C.spring; // #6DB33F
+const JAVA = C.java; // #E76F00, só detalhe pequeno
 const CIANO = C.ciano; // #22D3EE, acento principal
-const VIOLETA = C.violeta; // #A78BFA, texto e traços em violeta
 const FUNDO = C.fundo;
 const CARTAO = C.cartao;
 const BORDA = C.borda;
@@ -21,42 +22,66 @@ const cabecalho = (w, h, rotulo) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${xml(rotulo)}">
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->`;
 
-const gradientes = crepusculo('marca');
+const gradientes = assinatura('marca');
 
 // ---------- 🧑🏿 avatar do Kevin ----------
 
 const PELE = '#5a3520';
 const PELE_SOMBRA = '#45281a';
 const CABELO = '#121212';
+const BEGE = '#D8C3A5'; // camiseta polo
+const BEGE_SOMBRA = '#B9A27F'; // dobras, gola e sombra da camiseta
+const BOTAO = '#6B5A3E';
+const METAL = '#E6EDF3'; // armação do óculos, brinco e piercing
 
 /**
- * Avatar vetorial do Kevin: homem negro, cabelo na máquina 1, bigode e barbicha, moletom violeta com detalhe ciano.
+ * Avatar vetorial do Kevin: homem negro, cabelo na máquina 1, bigode e barbicha, óculos de armação visível, brinco de
+ * argola, piercing na sobrancelha e camiseta polo bege (gola e 3 botões). Sem nenhum roxo.
  * Desenhado numa caixa de 100x120; `escala` e a posição (canto superior esquerdo) vêm de fora.
  * Com `acenar`, o braço direito acena; com `andar`, o corpo balança como quem caminha.
  */
 export function avatar(x, y, escala = 1, { acenar = false, andar = false } = {}) {
   const braco = acenar
     ? `<g class="aceno" style="transform-origin: 80px 92px">
-        <path d="M78 92 Q92 74 94 56" stroke="${VIOLETA_FILL}" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <path d="M78 92 Q92 74 94 56" stroke="${BEGE}" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <path d="M80 94 Q94 76 96 58" stroke="${BEGE_SOMBRA}" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".7"/>
         <circle cx="94" cy="52" r="7" fill="${PELE}"/>
       </g>`
     : '';
   return `<g transform="translate(${x} ${y}) scale(${escala})">
     <g class="${andar ? 'anda-avatar' : ''}">
       <ellipse cx="50" cy="121" rx="30" ry="3" fill="#000" opacity=".35"/>
-      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="${VIOLETA_FILL}"/>
-      <path d="M50 80 L50 120" stroke="${CIANO}" stroke-width="2.5"/>
-      <path d="M38 80 Q50 92 62 80" fill="none" stroke="#5B21B6" stroke-width="3"/>
+      <!-- camiseta polo bege: corpo, dobra lateral, gola com abertura em V, carcela e 3 botões -->
+      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="${BEGE}"/>
+      <path d="M13 120 C13 100 19 88 29 82" fill="none" stroke="${BEGE_SOMBRA}" stroke-width="2" stroke-linecap="round" opacity=".8"/>
       <rect x="42" y="62" width="16" height="18" rx="5" fill="${PELE_SOMBRA}"/>
+      <path d="M41 79 L50 91 L59 79 Z" fill="${PELE_SOMBRA}"/>
+      <path d="M36 78.5 L50 92 L43.5 98 L29.5 84 Z" fill="${BEGE}" stroke="${BEGE_SOMBRA}" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M64 78.5 L50 92 L56.5 98 L70.5 84 Z" fill="${BEGE}" stroke="${BEGE_SOMBRA}" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M50 92 V120" stroke="${BEGE_SOMBRA}" stroke-width="3.2"/>
+      <circle cx="50" cy="100" r="1.6" fill="${BOTAO}"/><circle cx="50" cy="108" r="1.6" fill="${BOTAO}"/><circle cx="50" cy="116" r="1.6" fill="${BOTAO}"/>
       <circle cx="28" cy="46" r="5.5" fill="${PELE_SOMBRA}"/>
       <circle cx="72" cy="46" r="5.5" fill="${PELE_SOMBRA}"/>
+      <!-- brinco: argola pequena no lóbulo da orelha esquerda -->
+      <circle cx="28" cy="53.6" r="2.7" fill="none" stroke="#A9B3C1" stroke-width="1.4"/>
       <ellipse cx="50" cy="44" rx="22" ry="25" fill="${PELE}"/>
       <!-- cabelo na máquina 1: sombra fina e rente, acompanhando o formato do crânio -->
       <path d="M28.5 40 C27 24 37 19.5 50 19.5 C63 19.5 73 24 71.5 40 C69 31 61 28.5 50 28.5 C39 28.5 31 31 28.5 40 Z" fill="${CABELO}" opacity=".88"/>
       <path d="M30 38 C32 27 40 23 50 23 C60 23 68 27 70 38" fill="none" stroke="${CABELO}" stroke-width="1" opacity=".5"/>
-      <path d="M38 38 h7 M55 38 h7" stroke="${CABELO}" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M38 36 h7 M55 36 h7" stroke="${CABELO}" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- piercing na sobrancelha direita: duas bolinhas metálicas na ponta externa -->
+      <path d="M60.6 33.6 V38.4" stroke="${METAL}" stroke-width=".7"/>
+      <circle cx="60.6" cy="33.5" r="1.25" fill="${METAL}" stroke="#8B949E" stroke-width=".35"/>
+      <circle cx="60.6" cy="38.5" r="1.25" fill="${METAL}" stroke="#8B949E" stroke-width=".35"/>
       <circle cx="42" cy="45" r="2.4" fill="#0d0d0d"/>
       <circle cx="58" cy="45" r="2.4" fill="#0d0d0d"/>
+      <!-- óculos de armação visível: duas lentes, ponte e hastes até as orelhas -->
+      <g fill="#9FD6F5" fill-opacity=".14" stroke="${METAL}" stroke-width="1.35" stroke-linejoin="round">
+        <rect x="34.5" y="40.3" width="15" height="11.4" rx="4.2"/>
+        <rect x="50.5" y="40.3" width="15" height="11.4" rx="4.2"/>
+      </g>
+      <path d="M49.6 44.4 Q50 43.2 50.4 44.4" fill="none" stroke="${METAL}" stroke-width="1.35"/>
+      <path d="M34.5 43.8 L29.2 43 M65.5 43.8 L70.8 43" stroke="${METAL}" stroke-width="1.6" stroke-linecap="round"/>
       <!-- bigode e barbicha -->
       <path d="M40.5 54 C43 51.5 47.5 52.5 50 54.2 C52.5 52.5 57 51.5 59.5 54 C57 56.6 53 56 50 55.4 C47 56 43 56.6 40.5 54 Z" fill="${CABELO}"/>
       <path d="M45 63.5 C46 66 48 69.5 50 70.5 C52 69.5 54 66 55 63.5 C53 64.6 47 64.6 45 63.5 Z" fill="${CABELO}"/>
@@ -106,7 +131,7 @@ export function historia({ testes, praticadas, total, foco }) {
     <text x="${xs[i]}" y="346" text-anchor="middle" class="marco">${xml(ano)}</text>`).join('');
   return finalizar(`${cabecalho(1200, 370, `Minha história em ${n} cenas, de 2022 até agora: ${cenas.map((c) => `${c[0]} ${c[2]}`).join('; ')}`)}
   <defs>${gradientes}
-    <radialGradient id="brilho" cx=".85" cy=".2" r=".6"><stop offset="0" stop-color="${VIOLETA_FILL}" stop-opacity=".22"/><stop offset="1" stop-color="${VIOLETA_FILL}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="brilho" cx=".85" cy=".2" r=".6"><stop offset="0" stop-color="${DOCKER}" stop-opacity=".22"/><stop offset="1" stop-color="${DOCKER}" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .ano { font: 800 34px ${SANS}; fill: ${CIANO}; }
@@ -138,7 +163,7 @@ export function historia({ testes, praticadas, total, foco }) {
 
 /** Mapa de calor das últimas semanas (as células acendem em sequência) com os números da semana ao lado. */
 export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado }) {
-  const cores = [CARTAO, '#33275F', VIOLETA_FILL, VIOLETA, CIANO];
+  const cores = [CARTAO, '#27501B', '#3E7B25', SPRING, '#A6E07A'];
   const tam = 20;
   const passo = 24;
   const x0 = 40;
@@ -153,7 +178,7 @@ export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado
   const xs = x0 + semanas * passo + 40;
   const cards = [
     ['🔥', sequencia, sequencia === 1 ? 'dia seguido' : 'dias seguidos', CIANO],
-    ['⚡', semana, 'contribuições em 7 dias', VIOLETA],
+    ['⚡', semana, 'contribuições em 7 dias', DOCKER],
     ['📅', mes, 'contribuições em 30 dias', VERDE],
     ['🗓️', ativos, 'dias ativos no mês', CIANO],
   ];
@@ -273,7 +298,7 @@ export function ide(linhas) {
   const realce = (l) => xml(l)
     .replace(/(&quot;[^&]*?&quot;)/g, '<tspan fill="#a5d6ff">$1</tspan>')
     .replace(/\b(public|class|extends|implements|return|String|List)\b/g, '<tspan fill="#ff7b72">$1</tspan>')
-    .replace(/(@Override)/g, '<tspan fill="${VIOLETA}">$1</tspan>')
+    .replace(/(@Override)/g, '<tspan fill="${DOCKER}">$1</tspan>')
     .replace(/\b(Kevin|Developer|AprendizContinuo)\b/g, '<tspan fill="${CIANO}">$1</tspan>');
   const corpo = linhas.map((l, i) => `<text x="64" y="${74 + i * 24}" class="cod ln" style="animation-delay:${(0.4 + i * 0.12).toFixed(2)}s" xml:space="preserve">${realce(l)}</text>
     <text x="40" y="${74 + i * 24}" text-anchor="end" class="num ln" style="animation-delay:${(0.4 + i * 0.12).toFixed(2)}s">${i + 1}</text>`).join('\n    ');
@@ -289,7 +314,7 @@ export function ide(linhas) {
   </style>
   <rect width="1200" height="${altura}" rx="12" fill="${FUNDO}" stroke="${BORDA}"/>
   <rect width="1200" height="38" rx="12" fill="${CARTAO}"/><rect y="26" width="1200" height="12" fill="${CARTAO}"/>
-  <circle cx="22" cy="19" r="6" fill="#F85149"/><circle cx="42" cy="19" r="6" fill="${VIOLETA}"/><circle cx="62" cy="19" r="6" fill="${VERDE}"/>
+  <circle cx="22" cy="19" r="6" fill="#F85149"/><circle cx="42" cy="19" r="6" fill="${JAVA}"/><circle cx="62" cy="19" r="6" fill="${VERDE}"/>
   <rect x="90" y="8" width="130" height="30" rx="6" fill="${FUNDO}"/>
   <text x="104" y="28" style="font: 600 13px ${SANS}" fill="${TEXTO}">☕ Kevin.java</text>
   <text x="1180" y="25" text-anchor="end" style="font: 400 12px ${SANS}" fill="${APAGADO}">Java 25 · UTF-8 · LF</text>
@@ -302,7 +327,7 @@ export function ide(linhas) {
 // ---------- ➖ divisor ----------
 
 export function divisor() {
-  return finalizar(`${cabecalho(1200, 14, 'Divisor decorativo em gradiente do ciano ao violeta')}
+  return finalizar(`${cabecalho(1200, 14, 'Divisor decorativo em gradiente do verde ao azul')}
   <defs>${gradientes}
     <radialGradient id="luz"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="${CIANO}" stop-opacity=".8"/><stop offset="1" stop-color="${CIANO}" stop-opacity="0"/></radialGradient>
   </defs>
@@ -321,7 +346,7 @@ export function divisor() {
 export function chamada() {
   return finalizar(`${cabecalho(1200, 210, 'Vamos conversar? Desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o Itaú), 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. Clique para falar comigo no LinkedIn.')}
   <defs>${gradientes}
-    <radialGradient id="g1" cx=".2" cy=".3" r=".7"><stop offset="0" stop-color="${VIOLETA_FILL}" stop-opacity=".35"/><stop offset="1" stop-color="${VIOLETA_FILL}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g1" cx=".2" cy=".3" r=".7"><stop offset="0" stop-color="${DOCKER}" stop-opacity=".35"/><stop offset="1" stop-color="${DOCKER}" stop-opacity="0"/></radialGradient>
     <radialGradient id="g2" cx=".85" cy=".8" r=".6"><stop offset="0" stop-color="${CIANO}" stop-opacity=".22"/><stop offset="1" stop-color="${CIANO}" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
@@ -374,7 +399,7 @@ export function competencias(itens) {
   const COLUNAS = 3, W = 376, H = 104, GAP = 16, TOPO = 78;
   const linhas = Math.ceil(itens.length / COLUNAS);
   const altura = TOPO + linhas * (H + GAP) + 6;
-  const cor = { praticada: VERDE, andamento: VIOLETA, planejada: APAGADO };
+  const cor = { praticada: VERDE, andamento: DOCKER, planejada: APAGADO };
   const selo = { praticada: '✅ praticada', andamento: '🔄 em andamento', planejada: '⏳ planejada' };
   const praticadas = itens.filter((i) => i.status === 'praticada').length;
   const cards = itens.map((item, n) => {
@@ -428,7 +453,7 @@ ${cards.join('\n')}
 
 /**
  * Faixa animada de capítulo (README) ou de página (caderno): "prompt" ciano com cursor piscando, título, posição
- * ("Cap. 03 de 06" / "Página 3 de 5") com barra de progresso que enche e uma linha de gradiente (ciano → violeta)
+ * ("Cap. 03 de 06" / "Página 3 de 5") com barra de progresso que enche e uma linha de gradiente (Spring → Docker)
  * onde passa um brilho. Tema claro/escuro dentro do SVG, com texto sempre acima de 4,5:1.
  * `segmentos` desenha a barra em pedaços (páginas do caderno); sem ele, a barra é contínua (capítulos do README).
  */
@@ -453,14 +478,14 @@ function faixa({ titulo, posicao, atual, total, rotuloAria, segmentos = false })
     .leve { fill: ${APAGADO}; }
     .prompt { fill: ${CIANO}; }
     .trilho { fill: ${C.trilho}; }
-    .g1 { stop-color: ${CIANO}; } .g2 { stop-color: ${VIOLETA_FILL}; }
+    .g1 { stop-color: ${SPRING}; } .g2 { stop-color: ${DOCKER}; }
     @media (prefers-color-scheme: light) {
       .fundo { fill: #F6F8FA; stroke: #D0D7DE; }
       .titulo { fill: #1F2328; }
       .leve { fill: #59636E; }
       .prompt { fill: #0E7490; }
       .trilho { fill: #D8DEE4; }
-      .g1 { stop-color: #0E7490; } .g2 { stop-color: #6D28D9; }
+      .g1 { stop-color: #3B7A1E; } .g2 { stop-color: #0B63B5; }
     }
     .cursor { animation: pisca 1.1s step-end infinite; }
     @keyframes pisca { 50% { opacity: 0; } }
@@ -523,10 +548,58 @@ export const BOTOES = {
   'perguntas.svg': ['Perguntas', { icone: '💬', largura: 148 }],
   'formacao.svg': ['Formação', { icone: '🎓', largura: 146 }],
   'trilha-recrutador.svg': ['Sou recrutador(a) e tenho 1 minuto', { icone: '💼', largura: 400, destaque: true, sub: 'Quem sou, melhor projeto, stack e contato' }],
-  'trilha-dev.svg': ['Sou dev e quero ver código', { icone: '👩‍💻', largura: 400, cor: VIOLETA, sub: 'Roteiro de leitura do mais simples ao mais completo' }],
+  'trilha-dev.svg': ['Sou dev e quero ver código', { icone: '👩‍💻', largura: 400, cor: DOCKER, sub: 'Roteiro de leitura do mais simples ao mais completo' }],
   'trilha-iniciante.svg': ['Também estou começando na área', { icone: '🌱', largura: 400, cor: VERDE, sub: 'O caminho que funcionou para mim' }],
-  'ver-codigo.svg': ['Ver código', { icone: '📂', largura: 170, cor: VIOLETA }],
+  'ver-codigo.svg': ['Ver código', { icone: '📂', largura: 170, cor: DOCKER }],
   'ler-readme.svg': ['Ler o README', { icone: '📖', largura: 190 }],
   'linkedin.svg': ['Chamar no LinkedIn', { icone: '📩', largura: 240, destaque: true }],
-  'email.svg': ['Enviar e-mail', { icone: '✉️', largura: 190, cor: VIOLETA }],
+  'email.svg': ['Enviar e-mail', { icone: '✉️', largura: 190, cor: DOCKER }],
 };
+
+// ---------- 👋 avatar com balão e foto de conta ----------
+
+const TEXTO_BALAO = 'Oi! Eu sou o Kevin, dev Java backend. Osasco/SP, Júnior ou Pleno, remoto, presencial ou híbrido, início imediato';
+
+/** Avatar acenando com balão de fala (assets/avatar-acenando.svg). Fundo claro, texto escuro, borda Spring → Docker. */
+export function avatarAcenando() {
+  return finalizar(`${cabecalho(640, 240, `Avatar do Kevin acenando: ${TEXTO_BALAO}`)}
+  <defs>${assinatura('cre', { de: '#3B7A1E', ate: '#0B63B5' })}</defs>
+  <style>
+    .balao { transform-box: fill-box; transform-origin: 0% 60%; animation: balao .7s cubic-bezier(.2,.8,.2,1) .2s both; }
+    @keyframes balao { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+    .a { font: 800 26px ${SANS}; fill: #0d1117; }
+    .b { font: 400 13px ${SANS}; fill: #4A545F; }${estiloAvatar}
+  </style>
+  <g class="balao">
+    <path d="M232 112 L214 126 L232 134 Z" fill="#ffffff" stroke="#3B7A1E" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="232" y="52" width="388" height="144" rx="20" fill="#ffffff" stroke="url(#cre)" stroke-width="3"/>
+    <rect x="231" y="114" width="4" height="18" fill="#ffffff"/>
+    <text x="258" y="98" class="a">Oi! Eu sou o Kevin,</text>
+    <text x="258" y="132" class="a">dev Java backend 👋</text>
+    <text x="258" y="160" class="b">Osasco/SP · Júnior ou Pleno</text>
+    <text x="258" y="180" class="b">remoto, presencial ou híbrido · início imediato</text>
+  </g>
+  ${avatar(28, 22, 1.75, { acenar: true })}
+</svg>
+`);
+}
+
+/** Foto de conta 460x460: rosto e busto em fundo escuro tech (grade, circuito e trechos de terminal discretos). */
+export function avatarFoto() {
+  const tx = texturaTech(460, 460, C, 'ft', { trechos: 7 });
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 460 460" role="img" aria-label="Foto do Kevin: rosto e busto do avatar, de óculos e camiseta polo bege, em fundo escuro com grade e circuito">
+  <title>Foto do Kevin</title>
+  <desc>Rosto e busto do avatar do Kevin, de óculos e camiseta polo bege, em fundo escuro com grade e circuito.</desc>
+  <!-- Gerado por scripts/avatar.mjs (função avatarFoto em scripts/svgs.mjs). Não edite à mão. -->
+  <defs>
+    ${tx.defs}
+    <radialGradient id="luzS" cx=".3" cy=".25" r=".7"><stop offset="0" stop-color="${SPRING}" stop-opacity=".30"/><stop offset="1" stop-color="${SPRING}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="luzD" cx=".85" cy=".9" r=".7"><stop offset="0" stop-color="${DOCKER}" stop-opacity=".34"/><stop offset="1" stop-color="${DOCKER}" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="460" height="460" fill="${FUNDO}"/>
+  <rect width="460" height="460" fill="url(#luzS)"/><rect width="460" height="460" fill="url(#luzD)"/>
+  ${tx.corpo}
+  ${avatar(10, -44, 4.4)}
+</svg>
+`;
+}

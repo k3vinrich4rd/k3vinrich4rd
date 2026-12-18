@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-8B5CF6?style=for-the-badge" alt="Sumário do caderno"/></a>
+<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-0B63B5?style=for-the-badge" alt="Sumário do caderno"/></a>
 
 <img src="../assets/caderno/pagina-quiz.svg" width="100%" alt="Página 4 de 5: Quiz e flashcards"/>
 

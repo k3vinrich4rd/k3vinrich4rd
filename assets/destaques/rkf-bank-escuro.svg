@@ -4,8 +4,9 @@
   <!-- Gerado por scripts/destaques.mjs (tema escuro). Não edite à mão. -->
   <defs>
     <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#161B22"/></linearGradient>
-    <linearGradient id="giro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".35" stop-color="#8B5CF6"/><stop offset=".55" stop-color="#30363D"/><stop offset=".8" stop-color="#30363D"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <linearGradient id="giro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6DB33F"/><stop offset=".35" stop-color="#2496ED"/><stop offset=".55" stop-color="#30363D"/><stop offset=".8" stop-color="#30363D"/><stop offset="1" stop-color="#6DB33F"/></linearGradient>
     <linearGradient id="varre" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".9"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+    <pattern id="dt-grade" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#22D3EE" stroke-opacity="0.06" stroke-width="1"/></pattern>
     <clipPath id="anel"><path clip-rule="evenodd" d="M16 0 H384 A16 16 0 0 1 400 16 V246 A16 16 0 0 1 384 262 H16 A16 16 0 0 1 0 246 V16 A16 16 0 0 1 16 0 Z M18.5 2.5 H381.5 A16 16 0 0 1 397.5 18.5 V243.5 A16 16 0 0 1 381.5 259.5 H18.5 A16 16 0 0 1 2.5 243.5 V18.5 A16 16 0 0 1 18.5 2.5 Z"/></clipPath>
     <clipPath id="miolo"><path d="M18.5 2.5 H381.5 A16 16 0 0 1 397.5 18.5 V243.5 A16 16 0 0 1 381.5 259.5 H18.5 A16 16 0 0 1 2.5 243.5 V18.5 A16 16 0 0 1 18.5 2.5 Z"/></clipPath>
   </defs>
@@ -15,7 +16,7 @@
     .m { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8B949E; }
     .tag { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.4px; fill: #22D3EE; }
     .cta { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #22D3EE; }
-    .pill { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: .8px; fill: #A78BFA; }
+    .pill { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: .8px; fill: #E76F00; }
     .st { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #E6EDF3; }
     .dot { animation: p 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
     .gira { animation: r 12s linear infinite; transform-box: view-box; transform-origin: 200px 131px; }
@@ -34,18 +35,24 @@
     }
   </style>
   <path d="M16 0 H384 A16 16 0 0 1 400 16 V246 A16 16 0 0 1 384 262 H16 A16 16 0 0 1 0 246 V16 A16 16 0 0 1 16 0 Z" fill="url(#fundo)"/>
+  <g clip-path="url(#miolo)"><g aria-hidden="true">
+    <rect width="400" height="262" fill="url(#dt-grade)"/>
+    <g fill="none" stroke="#6DB33F" stroke-opacity="0.06" stroke-width="1.5"><path d="M220 40 H280 L320 0 H360"/><path d="M260 100 H320 L360 140 H380"/><path d="M220 160 H280 L320 120 H380"/><path d="M260 240 H320 L360 280 H380"/></g>
+    <g fill="#6DB33F" fill-opacity="0.06"><circle cx="220" cy="40" r="3"/><circle cx="360" cy="0" r="3"/><circle cx="260" cy="100" r="3"/><circle cx="380" cy="140" r="3"/><circle cx="220" cy="160" r="3"/><circle cx="380" cy="120" r="3"/><circle cx="260" cy="240" r="3"/><circle cx="380" cy="280" r="3"/></g>
+    <g font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12" fill="#E6EDF3" fill-opacity="0.06"><text x="20" y="28">$ docker compose up -d</text><text x="71" y="125">HTTP/1.1 201 Created</text><text x="122" y="222">FROM eclipse-temurin:25</text></g>
+  </g></g>
   <g clip-path="url(#miolo)"><rect class="varre" x="0" y="2.5" width="400" height="3" fill="url(#varre)"/></g>
   <g clip-path="url(#anel)"><rect class="gira" x="-200" y="-200" width="800" height="662" fill="url(#giro)"/></g>
   <circle class="dot" cx="30" cy="30" r="5" fill="#22D3EE"/>
   <text class="tag" x="44" y="34">PORTFÓLIO</text>
-  <rect x="246" y="18" width="134" height="24" rx="12" fill="#8B5CF6" fill-opacity=".16" stroke="#A78BFA" stroke-opacity=".8"/>
+  <rect x="246" y="18" width="134" height="24" rx="12" fill="#E76F00" fill-opacity=".16" stroke="#E76F00" stroke-opacity=".8"/>
   <text class="pill" x="257" y="34">🔄 EM MIGRAÇÃO</text>
   <g class="in">
     <text class="t" x="24" y="82">RKF Bank</text>
     <text class="s" x="24" y="106">Projeto de portfólio · banco digital</text>
     <text class="m" x="24" y="128">Banco simulado: sem clientes nem dinheiro real</text>
     <text class="m" x="24" y="146">Idempotência · lock otimista · JWT · 350+ testes</text>
-    <rect x="20" y="170" width="360" height="50" rx="10" fill="#8B5CF6" fill-opacity=".10" stroke="#A78BFA" stroke-opacity=".5"/>
+    <rect x="20" y="170" width="360" height="50" rx="10" fill="#2496ED" fill-opacity=".10" stroke="#2496ED" stroke-opacity=".5"/>
     <text x="32" y="190" font-size="13" class="giro-emoji">🔄</text>
     <text class="st" x="52" y="190">Banco de dados indo para o Neon.</text>
     <text class="st" x="52" y="208">Os links de teste voltam quando terminar.</text>

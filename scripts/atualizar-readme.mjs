@@ -25,13 +25,13 @@ const barra = (a, b, n = 12) => '█'.repeat(Math.round((a / (b || 1)) * n)).pad
 function blocoStatus() {
   // MVP zerado passa a impressão de parado: enquanto nada fechou, o badge mostra as entregas recentes.
   const mvp = ck.mvp.feitos
-    ? badge('MVP', `${ck.mvp.feitos}/${ck.mvp.total}`, '8B5CF6')
-    : badge('Entregas recentes', `${ck.recentes.length} ✔`, '8B5CF6');
+    ? badge('MVP', `${ck.mvp.feitos}/${ck.mvp.total}`, '0B63B5')
+    : badge('Entregas recentes', `${ck.recentes.length} ✔`, '0B63B5');
   return [
     badge('Régua Pleno', `${regua.praticadas}/${regua.total}`, '22D3EE'),
     badge('Testes RKF Bank (portfólio)', `${rkf.testes} ✔`, '3FB950', '&logo=junit5&logoColor=white'),
     mvp,
-    badge('Foco agora', apelido(p.foco), '8B5CF6'),
+    badge('Foco agora', apelido(p.foco), '0B63B5'),
   ].join('\n');
 }
 
@@ -81,7 +81,7 @@ function blocoParaRecrutadores() {
 <p align="center">
   ${btn('LinkedIn-Kevin%20Richard', '0A66C2', 'linkedin', 'https://www.linkedin.com/in/kevinrichard-java/')}
   ${btn('E--mail-falar%20comigo', 'D14836', 'gmail', 'mailto:kevinrichardve@gmail.com')}
-  ${btn('Curr%C3%ADculo-PDF', '8B5CF6', 'adobeacrobatreader', 'assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf')}
+  ${btn('Curr%C3%ADculo-PDF', '0B63B5', 'adobeacrobatreader', 'assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf')}
 </p>`;
 }
 
@@ -243,7 +243,7 @@ const apelidos = [
 ];
 const apelido = (n) => apelidos.find(([re]) => re.test(n))?.[1] ?? n.split(' ').slice(0, 2).join(' ');
 
-// O desenho do "Rumo ao Pleno" e do banner mora em scripts/banner.mjs (paleta crepúsculo, animação e acessibilidade).
+// O desenho do "Rumo ao Pleno" e do banner mora em scripts/banner.mjs (paleta "cara de tech", animação e acessibilidade).
 function svgRumoAoPleno() {
   const nomes = regua.itens.filter((i) => i.status === 'praticada').map((i) => apelido(i.nome));
   return rumoSvg({ regua, atualizado: p.atualizado, nomes });
@@ -622,10 +622,10 @@ const arquivosSvg = {
   'historia.svg': svg.historia({ testes: rkf.testes, praticadas: regua.praticadas, total: regua.total, foco: apelido(p.foco) }),
   'numeros.svg': svg.numeros([
     [anoAtual - 2022, 'anos codando', 'desde o Catalisa, em 2022', '#22D3EE'],
-    [totalRepos, 'repositórios', 'de exercícios a projetos reais', '#A78BFA'],
+    [totalRepos, 'repositórios', 'de exercícios a projetos reais', '#2496ED'],
     [rkf.testes, 'testes no RKF Bank', 'projeto de portfólio · BUILD SUCCESS ✔', '#3FB950'],
     [`${regua.praticadas}/${regua.total}`, 'régua Pleno', 'competências praticadas', '#22D3EE'],
-    [estudos.filter((e) => e.status === 'praticado').length, 'assuntos praticados', `de ${estudos.length} no meu Obsidian`, '#A78BFA'],
+    [estudos.filter((e) => e.status === 'praticado').length, 'assuntos praticados', `de ${estudos.length} no meu Obsidian`, '#2496ED'],
     [certificacoes, 'certificações', 'Alura · Udemy · AWS · Workover', '#22D3EE'],
   ]),
   'sobre-mim.svg': svg.ide(classeKevin),
