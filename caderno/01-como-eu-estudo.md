@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-6A1B9A?style=for-the-badge" alt="Sumário do caderno"/></a>
+<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-8B5CF6?style=for-the-badge" alt="Sumário do caderno"/></a>
 
 <img src="../assets/caderno/pagina-como-eu-estudo.svg" width="100%" alt="Página 2 de 5: Como eu estudo"/>
 
-<p align="center"><sub><a href="README.md">← anterior</a> · <b>Página 2 de 5</b> · <a href="02-regua-junior-pleno.md">próxima →</a></sub></p>
+<p align="center"><a href="README.md"><b>← anterior</b></a> · <b>▰▰▱▱▱ Página 2 de 5</b> · <a href="02-regua-junior-pleno.md"><b>próxima →</b></a></p>
 
 </div>
 
@@ -36,7 +36,7 @@ flowchart TB
 **As áreas do cofre** (numeradas, na ordem em que uso): Projetos · Estudos · Trilhas · Radar de notícias · Agentes de IA · Painéis. Cada coisa tem um lugar só, e o que muda todo dia (painéis) é gerado, não digitado.
 
 <p align="center">
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.biblioteca.notas&label=notas%20de%20estudo&color=6A1B9A&style=flat-square" alt="Notas de estudo"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.biblioteca.notas&label=notas%20de%20estudo&color=8B5CF6&style=flat-square" alt="Notas de estudo"/>
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.biblioteca.comSem&label=com%20exemplo%20com%20%C3%97%20sem&color=3fb950&style=flat-square" alt="Notas com exemplo com × sem"/>
 </p>
 
@@ -84,6 +84,6 @@ Exemplo do padrão: na nota de **lock otimista**, o "sem" é duas transferência
 
 <div align="center">
 
-<p align="center"><sub><a href="README.md">← anterior</a> · <b>Página 2 de 5</b> · <a href="02-regua-junior-pleno.md">próxima: Régua Júnior → Pleno →</a></sub></p>
+<p align="center"><a href="README.md"><b>← anterior</b></a> · <b>▰▰▱▱▱ Página 2 de 5</b> · <a href="02-regua-junior-pleno.md"><b>próxima: Régua Júnior → Pleno →</b></a></p>
 
 </div>

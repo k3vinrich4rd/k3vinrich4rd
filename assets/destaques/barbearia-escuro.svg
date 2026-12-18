@@ -1,47 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="262" viewBox="0 0 400 262" role="img" aria-label="Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.">
-  <!-- Cartão estático dos projetos em destaque, com o status dentro. Tema claro e escuro usam o mesmo desenho (fundo próprio). -->
+  <title>Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração</title>
+  <desc>Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.</desc>
+  <!-- Gerado por scripts/destaques.mjs (tema escuro). Não edite à mão. -->
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0F2747"/></linearGradient>
-    <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#F59E0B" stop-opacity="0"/><stop offset=".5" stop-color="#F59E0B" stop-opacity=".9"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/></linearGradient>
-    <clipPath id="c"><rect width="400" height="262" rx="16"/></clipPath>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#161B22"/></linearGradient>
+    <linearGradient id="giro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".35" stop-color="#8B5CF6"/><stop offset=".55" stop-color="#30363D"/><stop offset=".8" stop-color="#30363D"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <linearGradient id="varre" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".9"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+    <clipPath id="anel"><path clip-rule="evenodd" d="M16 0 H384 A16 16 0 0 1 400 16 V246 A16 16 0 0 1 384 262 H16 A16 16 0 0 1 0 246 V16 A16 16 0 0 1 16 0 Z M18.5 2.5 H381.5 A16 16 0 0 1 397.5 18.5 V243.5 A16 16 0 0 1 381.5 259.5 H18.5 A16 16 0 0 1 2.5 243.5 V18.5 A16 16 0 0 1 18.5 2.5 Z"/></clipPath>
+    <clipPath id="miolo"><path d="M18.5 2.5 H381.5 A16 16 0 0 1 397.5 18.5 V243.5 A16 16 0 0 1 381.5 259.5 H18.5 A16 16 0 0 1 2.5 243.5 V18.5 A16 16 0 0 1 18.5 2.5 Z"/></clipPath>
   </defs>
   <style>
-    .t{font:700 26px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F0F6FC}
-    .s{font:500 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F0F6FC;opacity:.92}
-    .m{font:400 12.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8B949E}
-    .tag{font:700 10.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:1.4px;fill:#F59E0B}
-    .cta{font:700 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F59E0B}
-    .pill{font:700 10.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:.8px;fill:#FBBF24}
-    .st{font:400 12.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#FDE68A}
-    .dot{animation:p 1.6s ease-in-out infinite;transform-origin:30px 30px}
-    .gira{animation:r 3s linear infinite;transform-box:fill-box;transform-origin:center}
-    .sweep{animation:s 4.5s ease-in-out infinite}
-    .in{animation:f .9s ease-out both}
-    @keyframes p{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.6)}}
-    @keyframes r{to{transform:rotate(360deg)}}
-    @keyframes s{0%{transform:translateX(-420px)}60%,100%{transform:translateX(420px)}}
-    @keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-    @media (prefers-reduced-motion:reduce){.dot,.sweep,.in,.gira{animation:none}}
+    .t { font: 800 26px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #E6EDF3; }
+    .s { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #E6EDF3; }
+    .m { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8B949E; }
+    .tag { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.4px; fill: #22D3EE; }
+    .cta { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #22D3EE; }
+    .pill { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: .8px; fill: #A78BFA; }
+    .st { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #E6EDF3; }
+    .dot { animation: p 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .gira { animation: r 12s linear infinite; transform-box: view-box; transform-origin: 200px 131px; }
+    .giro-emoji { animation: r 3s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .varre { animation: s 5s ease-in-out infinite; }
+    .in { animation: f .9s ease-out both; }
+    .seta { animation: a 1.6s ease-in-out infinite; }
+    @keyframes p { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .4; transform: scale(1.5); } }
+    @keyframes r { to { transform: rotate(360deg); } }
+    @keyframes s { 0% { transform: translateX(-420px); } 60%,100% { transform: translateX(420px); } }
+    @keyframes f { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes a { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    @media (prefers-reduced-motion: reduce) {
+      .varre { display: none; }
+    }
   </style>
-  <g clip-path="url(#c)">
-    <rect width="400" height="262" fill="url(#g)"/>
-    <rect class="sweep" x="0" y="0" width="400" height="3" fill="url(#brilho)"/>
-    <rect x="0" y="259" width="400" height="3" fill="#F59E0B" opacity=".85"/>
-  </g>
-  <rect x=".5" y=".5" width="399" height="261" rx="15.5" fill="none" stroke="#30363D"/>
-  <circle class="dot" cx="30" cy="30" r="5" fill="#F59E0B"/>
+  <path d="M16 0 H384 A16 16 0 0 1 400 16 V246 A16 16 0 0 1 384 262 H16 A16 16 0 0 1 0 246 V16 A16 16 0 0 1 16 0 Z" fill="url(#fundo)"/>
+  <g clip-path="url(#miolo)"><rect class="varre" x="0" y="2.5" width="400" height="3" fill="url(#varre)"/></g>
+  <g clip-path="url(#anel)"><rect class="gira" x="-200" y="-200" width="800" height="662" fill="url(#giro)"/></g>
+  <circle class="dot" cx="30" cy="30" r="5" fill="#22D3EE"/>
   <text class="tag" x="44" y="34">BETA</text>
-  <rect x="258" y="18" width="122" height="24" rx="12" fill="#FBBF24" fill-opacity=".14" stroke="#FBBF24" stroke-opacity=".7"/>
-  <text class="pill" x="269" y="34">🔄 EM MIGRAÇÃO</text>
+  <rect x="246" y="18" width="134" height="24" rx="12" fill="#8B5CF6" fill-opacity=".16" stroke="#A78BFA" stroke-opacity=".8"/>
+  <text class="pill" x="257" y="34">🔄 EM MIGRAÇÃO</text>
   <g class="in">
     <text class="t" x="24" y="82">Barbearia Altas Horas</text>
     <text class="s" x="24" y="106">Beta · depois na web e na Play Store</text>
     <text class="m" x="24" y="128">Agenda online da barbearia do meu pai</text>
     <text class="m" x="24" y="146">Modulith · EXCLUDE no PostgreSQL · 1.000+ testes</text>
-    <rect x="20" y="170" width="360" height="50" rx="10" fill="#FBBF24" fill-opacity=".08" stroke="#FBBF24" stroke-opacity=".45"/>
-    <text x="32" y="190" font-size="13" class="gira">🔄</text>
+    <rect x="20" y="170" width="360" height="50" rx="10" fill="#8B5CF6" fill-opacity=".10" stroke="#A78BFA" stroke-opacity=".5"/>
+    <text x="32" y="190" font-size="13" class="giro-emoji">🔄</text>
     <text class="st" x="52" y="190">Banco de dados indo para o Neon.</text>
     <text class="st" x="52" y="208">Os links de teste voltam quando terminar.</text>
-    <text class="cta" x="24" y="244">Ver o código e os testes ›</text>
+    <text class="cta" x="24" y="244">Ver o código e os testes <tspan class="seta">›</tspan></text>
   </g>
 </svg>

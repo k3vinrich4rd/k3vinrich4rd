@@ -4,22 +4,24 @@
 // Tudo é gerado a partir do progresso.json, para continuar se atualizando sozinho.
 // O GitHub mostra SVG como imagem: animação CSS funciona, clique só no <a> ou <summary> em volta.
 import { xml } from './lib.mjs';
+import { ESCURO as C, SANS, MONO, crepusculo, finalizar } from './tema.mjs';
 
-const AZUL = '#1E3A8A';
-const LARANJA = '#F97316';
-const FUNDO = '#0d1117';
-const BORDA = '#30363d';
-const TEXTO = '#e6edf3';
-const APAGADO = '#8b949e';
-const VERDE = '#3fb950';
-const SANS = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif";
-const MONO = "Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace";
+// Paleta "crepúsculo tech": ciano elétrico + violeta sobre o cinza-carvão do GitHub escuro (scripts/tema.mjs).
+const VIOLETA_FILL = C.violetaFill; // #8B5CF6, preenchimentos
+const CIANO = C.ciano; // #22D3EE, acento principal
+const VIOLETA = C.violeta; // #A78BFA, texto e traços em violeta
+const FUNDO = C.fundo;
+const CARTAO = C.cartao;
+const BORDA = C.borda;
+const TEXTO = C.texto;
+const APAGADO = C.apagado;
+const VERDE = C.verde;
 
 const cabecalho = (w, h, rotulo) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${xml(rotulo)}">
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->`;
 
-const gradientes = `<linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="${AZUL}"/><stop offset="1" stop-color="${LARANJA}"/></linearGradient>`;
+const gradientes = crepusculo('marca');
 
 // ---------- 🧑🏿 avatar do Kevin ----------
 
@@ -28,23 +30,23 @@ const PELE_SOMBRA = '#45281a';
 const CABELO = '#121212';
 
 /**
- * Avatar vetorial do Kevin: homem negro, cabelo na máquina 1, bigode e barbicha, moletom azul com detalhe laranja.
+ * Avatar vetorial do Kevin: homem negro, cabelo na máquina 1, bigode e barbicha, moletom violeta com detalhe ciano.
  * Desenhado numa caixa de 100x120; `escala` e a posição (canto superior esquerdo) vêm de fora.
  * Com `acenar`, o braço direito acena; com `andar`, o corpo balança como quem caminha.
  */
 export function avatar(x, y, escala = 1, { acenar = false, andar = false } = {}) {
   const braco = acenar
     ? `<g class="aceno" style="transform-origin: 80px 92px">
-        <path d="M78 92 Q92 74 94 56" stroke="${AZUL}" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <path d="M78 92 Q92 74 94 56" stroke="${VIOLETA_FILL}" stroke-width="11" stroke-linecap="round" fill="none"/>
         <circle cx="94" cy="52" r="7" fill="${PELE}"/>
       </g>`
     : '';
   return `<g transform="translate(${x} ${y}) scale(${escala})">
     <g class="${andar ? 'anda-avatar' : ''}">
       <ellipse cx="50" cy="121" rx="30" ry="3" fill="#000" opacity=".35"/>
-      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="${AZUL}"/>
-      <path d="M50 80 L50 120" stroke="${LARANJA}" stroke-width="2.5"/>
-      <path d="M38 80 Q50 92 62 80" fill="none" stroke="#0a2c52" stroke-width="3"/>
+      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="${VIOLETA_FILL}"/>
+      <path d="M50 80 L50 120" stroke="${CIANO}" stroke-width="2.5"/>
+      <path d="M38 80 Q50 92 62 80" fill="none" stroke="#5B21B6" stroke-width="3"/>
       <rect x="42" y="62" width="16" height="18" rx="5" fill="${PELE_SOMBRA}"/>
       <circle cx="28" cy="46" r="5.5" fill="${PELE_SOMBRA}"/>
       <circle cx="72" cy="46" r="5.5" fill="${PELE_SOMBRA}"/>
@@ -79,7 +81,7 @@ export function historia({ testes, praticadas, total, foco }) {
     ['2024', '🧱', 'Base sólida', ['Spring Boot Essentials (DevDojo)', 'API REST de cadastro de estudantes', 'Menos volume, mais profundidade']],
     ['2025', '🎓', 'Formação profissional', ['Formação Spring Professional (DevSuperior)', 'Injeção de dependência e componentes', 'Projeto em dupla: LkBank']],
     ['2026', '🏦', 'Projeto de verdade', ['Java 25 + Spring Boot 4', `RKF Bank: ${testes} testes, CI, logs e lock otimista`, 'Workshops JPA e MongoDB · CRUD nota 10/10']],
-    ['Agora', '🚀', 'Rumo ao Pleno', [`${praticadas} de ${total} competências de Pleno praticadas`, 'Zup 2022–2026, serviço para o Itaú', `Próximo passo: ${foco}`]],
+    ['Agora', '🚀', 'Rumo ao Pleno', [`${praticadas} de ${total} competências de Pleno praticadas`, 'Ex-Zup Innovation (2022–2026), serviço para o Itaú', `Próximo passo: ${foco}`]],
   ];
   const n = cenas.length;
   const fatia = 4; // segundos por cena
@@ -93,23 +95,23 @@ export function historia({ testes, praticadas, total, foco }) {
     return `${ini}% { transform: translateX(${(xs[i] - xs[0]).toFixed(1)}px); } ${fim}% { transform: translateX(${(xs[i] - xs[0]).toFixed(1)}px); }`;
   }).join(' ');
   const g = cenas.map(([ano, icone, titulo, linhas], i) => `
-  <g class="cena" style="animation-delay:${i * fatia}s">
+  <g class="cena${i === n - 1 ? ' ultima' : ''}" style="animation-delay:${i * fatia}s">
     <text x="120" y="118" font-size="64">${icone}</text>
     <text x="220" y="92" class="ano">${xml(ano)}</text>
     <text x="220" y="132" class="titulo">${xml(titulo)}</text>
-    ${linhas.map((l, j) => `<text x="${222}" y="${178 + j * 30}" class="linha"><tspan fill="${LARANJA}">▸ </tspan>${xml(l)}</text>`).join('\n    ')}
+    ${linhas.map((l, j) => `<text x="${222}" y="${178 + j * 30}" class="linha"><tspan fill="${CIANO}">▸ </tspan>${xml(l)}</text>`).join('\n    ')}
   </g>`).join('');
   const marcos = cenas.map(([ano], i) => `
-    <circle cx="${xs[i]}" cy="318" r="7" fill="${FUNDO}" stroke="${LARANJA}" stroke-width="2"/>
+    <circle cx="${xs[i]}" cy="318" r="7" fill="${FUNDO}" stroke="${CIANO}" stroke-width="2"/>
     <text x="${xs[i]}" y="346" text-anchor="middle" class="marco">${xml(ano)}</text>`).join('');
-  return `${cabecalho(1200, 370, `Minha história em ${n} cenas, de 2022 até agora: ${cenas.map((c) => `${c[0]} ${c[2]}`).join('; ')}`)}
+  return finalizar(`${cabecalho(1200, 370, `Minha história em ${n} cenas, de 2022 até agora: ${cenas.map((c) => `${c[0]} ${c[2]}`).join('; ')}`)}
   <defs>${gradientes}
-    <radialGradient id="brilho" cx=".85" cy=".2" r=".6"><stop offset="0" stop-color="${LARANJA}" stop-opacity=".22"/><stop offset="1" stop-color="${LARANJA}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="brilho" cx=".85" cy=".2" r=".6"><stop offset="0" stop-color="${VIOLETA_FILL}" stop-opacity=".22"/><stop offset="1" stop-color="${VIOLETA_FILL}" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
-    .ano { font: 800 34px ${SANS}; fill: ${LARANJA}; }
+    .ano { font: 800 34px ${SANS}; fill: ${CIANO}; }
     .titulo { font: 700 30px ${SANS}; fill: ${TEXTO}; }
-    .linha { font: 400 19px ${SANS}; fill: #c9d1d9; }
+    .linha { font: 400 19px ${SANS}; fill: #C9D1D9; }
     .marco { font: 600 13px ${SANS}; fill: ${APAGADO}; }
     .cena { opacity: 0; animation: cena ${ciclo}s infinite; }
     @keyframes cena { 0% { opacity: 0; transform: translateY(14px); } 2% { opacity: 1; transform: none; } ${(pct - 2).toFixed(2)}% { opacity: 1; transform: none; } ${pct}% { opacity: 0; transform: translateY(-10px); } 100% { opacity: 0; } }
@@ -127,16 +129,16 @@ export function historia({ testes, praticadas, total, foco }) {
   <line x1="${xs[0]}" y1="318" x2="${xs[n - 1]}" y2="318" stroke="${BORDA}" stroke-width="3"/>
   <line x1="${xs[0]}" y1="318" x2="${xs[n - 1]}" y2="318" stroke="url(#marca)" stroke-width="3" class="rastro"/>
   ${marcos}
-  <g class="marcador">${avatar(xs[0] - 30, 238, 0.6, { andar: true })}<circle cx="${xs[0]}" cy="318" r="10" fill="${LARANJA}" class="pulso"/><circle cx="${xs[0]}" cy="318" r="7" fill="${LARANJA}"/></g>
+  <g class="marcador">${avatar(xs[0] - 30, 238, 0.6, { andar: true })}<circle cx="${xs[0]}" cy="318" r="10" fill="${CIANO}" class="pulso"/><circle cx="${xs[0]}" cy="318" r="7" fill="${CIANO}"/></g>
 </svg>
-`;
+`, { extra: '.cena { opacity: 0 !important; } .ultima { opacity: 1 !important; } .rastro { transform: none !important; }' });
 }
 
 // ---------- ⚡ pulso da semana ----------
 
 /** Mapa de calor das últimas semanas (as células acendem em sequência) com os números da semana ao lado. */
 export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado }) {
-  const cores = ['#161b22', '#0b2a4a', AZUL, '#c25a00', LARANJA];
+  const cores = [CARTAO, '#33275F', VIOLETA_FILL, VIOLETA, CIANO];
   const tam = 20;
   const passo = 24;
   const x0 = 40;
@@ -150,28 +152,28 @@ export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado
   const semanas = Math.ceil(dias.length / 7);
   const xs = x0 + semanas * passo + 40;
   const cards = [
-    ['🔥', sequencia, sequencia === 1 ? 'dia seguido' : 'dias seguidos', LARANJA],
-    ['⚡', semana, 'contribuições em 7 dias', '#58a6ff'],
+    ['🔥', sequencia, sequencia === 1 ? 'dia seguido' : 'dias seguidos', CIANO],
+    ['⚡', semana, 'contribuições em 7 dias', VIOLETA],
     ['📅', mes, 'contribuições em 30 dias', VERDE],
-    ['🗓️', ativos, 'dias ativos no mês', '#d2a8ff'],
+    ['🗓️', ativos, 'dias ativos no mês', CIANO],
   ];
   const largCard = (1160 - xs) / 2 - 10;
   const blocos = cards.map(([ico, valor, rot, cor], i) => {
     const x = xs + (i % 2) * (largCard + 20);
     const y = 56 + Math.floor(i / 2) * 88;
     return `<g class="sobe" style="animation-delay:${(0.4 + i * 0.12).toFixed(2)}s">
-      <rect x="${x}" y="${y}" width="${largCard}" height="72" rx="10" fill="#0b1422" stroke="${BORDA}"/>
+      <rect x="${x}" y="${y}" width="${largCard}" height="72" rx="10" fill="${CARTAO}" stroke="${BORDA}"/>
       <text x="${x + 16}" y="${y + 45}" font-size="22">${ico}</text>
       <text x="${x + 52}" y="${y + 45}" style="font: 800 28px ${MONO}" fill="${cor}">${valor}</text>
       <text x="${x + 52 + String(valor).length * 18 + 12}" y="${y + 44}" style="font: 400 14px ${SANS}" fill="${APAGADO}">${xml(rot)}</text>
     </g>`;
   }).join('\n  ');
-  return `${cabecalho(1200, 270, `Pulso da semana: ${sequencia} ${sequencia === 1 ? 'dia seguido' : 'dias seguidos'}, ${semana} contribuições em 7 dias, ${mes} em 30 dias, ${ativos} dias ativos no mês. Último commit ${ultimo}.`)}
+  return finalizar(`${cabecalho(1200, 270, `Pulso da semana: ${sequencia} ${sequencia === 1 ? 'dia seguido' : 'dias seguidos'}, ${semana} contribuições em 7 dias, ${mes} em 30 dias, ${ativos} dias ativos no mês. Último commit ${ultimo}.`)}
   <style>
     .cel { opacity: 0; animation: acende .35s ease-out forwards; }
     @keyframes acende { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }
     .cel { transform-box: fill-box; transform-origin: center; }
-    .hoje { stroke: ${LARANJA}; stroke-width: 2; animation: acende .35s ease-out forwards, piscaHoje 1.6s ease-in-out 2s infinite; }
+    .hoje { stroke: ${CIANO}; stroke-width: 2; animation: acende .35s ease-out forwards, piscaHoje 1.6s ease-in-out 2s infinite; }
     @keyframes piscaHoje { 0%,100% { stroke-opacity: 1; } 50% { stroke-opacity: .2; } }
     .sobe { opacity: 0; animation: sobeP .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes sobeP { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
@@ -185,7 +187,7 @@ export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado
   ${blocos}
   <text x="${xs}" y="246" style="font: 400 14px ${SANS}" fill="${APAGADO}">⏱️ Último commit <tspan fill="${TEXTO}" font-weight="700">${xml(ultimo)}</tspan> · atualizado em ${xml(atualizado)} (Brasília)</text>
 </svg>
-`;
+`);
 }
 
 // ---------- 🔢 números com dígitos que rolam ----------
@@ -211,7 +213,7 @@ export function numeros(itens) {
     const x = Math.round(i * col + col / 2 - largura / 2);
     return `
     <g class="card" style="animation-delay:${(i * 0.15).toFixed(2)}s">
-      <rect x="${i * col + 10}" y="18" width="${col - 20}" height="150" rx="12" fill="#0b1422" stroke="${BORDA}"/>
+      <rect x="${i * col + 10}" y="18" width="${col - 20}" height="150" rx="12" fill="${CARTAO}" stroke="${BORDA}"/>
       <rect x="${i * col + 10}" y="18" width="${col - 20}" height="3" rx="1.5" fill="${cor}"/>
       ${digitosRolando(valor, x, 92, cor, 0.4 + i * 0.15)}
       <text x="${i * col + col / 2}" y="130" text-anchor="middle" class="rot">${xml(rotulo)}</text>
@@ -219,7 +221,7 @@ export function numeros(itens) {
     </g>`;
   }).join('');
   const kf = Array.from({ length: 10 }, (_, d) => `@keyframes r${d} { 0% { transform: translateY(0); } 100% { transform: translateY(${-d * 52}px); } }`).join(' ');
-  return `${cabecalho(w, 186, `Kevin em números: ${itens.map(([v, r]) => `${v} ${r}`).join(', ')}`)}
+  return finalizar(`${cabecalho(w, 186, `Kevin em números: ${itens.map(([v, r]) => `${v} ${r}`).join(', ')}`)}
   <style>
     .num { font: 800 44px ${MONO}; }
     .rot { font: 700 15px ${SANS}; fill: ${TEXTO}; }
@@ -231,16 +233,16 @@ export function numeros(itens) {
   </style>
   ${cards}
 </svg>
-`;
+`, { extra: '.rola { transform: translateY(var(--alvo)) !important; }' });
 }
 
 // ---------- 🔘 botões ----------
 
-export function botao(texto, { icone = '', cor = LARANJA, largura = 260, destaque = false, sub = '' } = {}) {
+export function botao(texto, { icone = '', cor = CIANO, largura = 260, destaque = false, sub = '' } = {}) {
   const h = sub ? 64 : 46;
   // Botão de uma linha mede o próprio texto (~8px por caractere em 15px bold) para a seta não encostar.
   if (!sub) largura = 22 + (icone ? 24 : 0) + Math.round(texto.length * 8.2) + 34;
-  return `${cabecalho(largura, h, texto + (sub ? `: ${sub}` : ''))}
+  return finalizar(`${cabecalho(largura, h, texto + (sub ? `: ${sub}` : ''))}
   <defs>${gradientes}
     <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <clipPath id="forma"><rect x="1" y="1" width="${largura - 2}" height="${h - 2}" rx="${h / 2 - 1}"/></clipPath>
@@ -252,16 +254,16 @@ export function botao(texto, { icone = '', cor = LARANJA, largura = 260, destaqu
     @keyframes seta { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
   </style>
   <g clip-path="url(#forma)">
-    <rect width="${largura}" height="${h}" fill="${destaque ? 'url(#marca)' : FUNDO}"/>
-    <rect width="${largura}" height="${h}" fill="${cor}" opacity="${destaque ? 0 : 0.12}"/>
+    <rect width="${largura}" height="${h}" fill="${destaque ? CARTAO : FUNDO}"/>
+    <rect width="${largura}" height="${h}" fill="${destaque ? 'url(#marca)' : cor}" opacity="${destaque ? 0.14 : 0.12}"/>
     <rect class="brilho" width="${Math.round(largura / 2)}" height="${h}" fill="url(#brilho)"/>
   </g>
-  <rect x="1" y="1" width="${largura - 2}" height="${h - 2}" rx="${h / 2 - 1}" fill="none" stroke="${destaque ? LARANJA : cor}" stroke-width="1.5"/>
+  <rect x="1" y="1" width="${largura - 2}" height="${h - 2}" rx="${h / 2 - 1}" fill="none" stroke="${destaque ? 'url(#marca)' : cor}" stroke-width="1.5"/>
   <text x="22" y="${sub ? 29 : 29}" style="font: 700 15px ${SANS}" fill="${TEXTO}">${icone ? `${icone}  ` : ''}${xml(texto)}</text>
-  ${sub ? `<text x="22" y="49" style="font: 400 12px ${SANS}" fill="${destaque ? '#fff' : APAGADO}">${xml(sub)}</text>` : ''}
-  <text x="${largura - 30}" y="${sub ? 38 : 29}" style="font: 700 16px ${SANS}" fill="${destaque ? '#fff' : cor}" class="seta">›</text>
+  ${sub ? `<text x="22" y="49" style="font: 400 12px ${SANS}" fill="${destaque ? '#C9D1D9' : APAGADO}">${xml(sub)}</text>` : ''}
+  <text x="${largura - 30}" y="${sub ? 38 : 29}" style="font: 700 16px ${SANS}" fill="${cor}" class="seta">›</text>
 </svg>
-`;
+`);
 }
 
 // ---------- 💻 IDE com a classe Kevin ----------
@@ -271,14 +273,14 @@ export function ide(linhas) {
   const realce = (l) => xml(l)
     .replace(/(&quot;[^&]*?&quot;)/g, '<tspan fill="#a5d6ff">$1</tspan>')
     .replace(/\b(public|class|extends|implements|return|String|List)\b/g, '<tspan fill="#ff7b72">$1</tspan>')
-    .replace(/(@Override)/g, '<tspan fill="#d2a8ff">$1</tspan>')
-    .replace(/\b(Kevin|Developer|AprendizContinuo)\b/g, '<tspan fill="#ffa657">$1</tspan>');
+    .replace(/(@Override)/g, '<tspan fill="${VIOLETA}">$1</tspan>')
+    .replace(/\b(Kevin|Developer|AprendizContinuo)\b/g, '<tspan fill="${CIANO}">$1</tspan>');
   const corpo = linhas.map((l, i) => `<text x="64" y="${74 + i * 24}" class="cod ln" style="animation-delay:${(0.4 + i * 0.12).toFixed(2)}s" xml:space="preserve">${realce(l)}</text>
     <text x="40" y="${74 + i * 24}" text-anchor="end" class="num ln" style="animation-delay:${(0.4 + i * 0.12).toFixed(2)}s">${i + 1}</text>`).join('\n    ');
   const ult = linhas.length;
-  return `${cabecalho(1200, altura, 'Classe Java Kevin: nome, cidade, empresa, nível, foco, aprendizado e próximo passo')}
+  return finalizar(`${cabecalho(1200, altura, 'Classe Java Kevin: nome, cidade, experiência anterior, nível, foco, aprendizado e próximo passo')}
   <style>
-    .cod { font: 400 16px ${MONO}; fill: #c9d1d9; }
+    .cod { font: 400 16px ${MONO}; fill: #C9D1D9; }
     .num { font: 400 13px ${MONO}; fill: #484f58; }
     .ln { opacity: 0; animation: mostra .25s ease-out forwards; }
     @keyframes mostra { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
@@ -286,23 +288,23 @@ export function ide(linhas) {
     @keyframes pisca { 50% { opacity: 0; } }
   </style>
   <rect width="1200" height="${altura}" rx="12" fill="${FUNDO}" stroke="${BORDA}"/>
-  <rect width="1200" height="38" rx="12" fill="#161b22"/><rect y="26" width="1200" height="12" fill="#161b22"/>
-  <circle cx="22" cy="19" r="6" fill="#ff5f56"/><circle cx="42" cy="19" r="6" fill="#ffbd2e"/><circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <rect width="1200" height="38" rx="12" fill="${CARTAO}"/><rect y="26" width="1200" height="12" fill="${CARTAO}"/>
+  <circle cx="22" cy="19" r="6" fill="#F85149"/><circle cx="42" cy="19" r="6" fill="${VIOLETA}"/><circle cx="62" cy="19" r="6" fill="${VERDE}"/>
   <rect x="90" y="8" width="130" height="30" rx="6" fill="${FUNDO}"/>
   <text x="104" y="28" style="font: 600 13px ${SANS}" fill="${TEXTO}">☕ Kevin.java</text>
   <text x="1180" y="25" text-anchor="end" style="font: 400 12px ${SANS}" fill="${APAGADO}">Java 25 · UTF-8 · LF</text>
   ${corpo}
-  <rect x="64" y="${74 + (ult - 1) * 24 + 8}" width="9" height="3" fill="${LARANJA}" class="cursor"/>
+  <rect x="64" y="${74 + (ult - 1) * 24 + 8}" width="9" height="3" fill="${CIANO}" class="cursor"/>
 </svg>
-`;
+`);
 }
 
 // ---------- ➖ divisor ----------
 
 export function divisor() {
-  return `${cabecalho(1200, 14, 'divisor')}
+  return finalizar(`${cabecalho(1200, 14, 'Divisor decorativo em gradiente do ciano ao violeta')}
   <defs>${gradientes}
-    <radialGradient id="luz"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="${LARANJA}" stop-opacity=".8"/><stop offset="1" stop-color="${LARANJA}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="luz"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="${CIANO}" stop-opacity=".8"/><stop offset="1" stop-color="${CIANO}" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .luz { animation: corre 4.5s ease-in-out infinite; }
@@ -311,16 +313,16 @@ export function divisor() {
   <rect y="6" width="1200" height="2" rx="1" fill="url(#marca)" opacity=".85"/>
   <ellipse class="luz" cx="0" cy="7" rx="60" ry="6" fill="url(#luz)"/>
 </svg>
-`;
+`);
 }
 
 // ---------- 📣 chamada final ----------
 
 export function chamada() {
-  return `${cabecalho(1200, 210, 'Vamos conversar? Desenvolvedor Java backend, 4+ anos na Zup Innovation, aberto a oportunidades. Clique para falar comigo no LinkedIn.')}
+  return finalizar(`${cabecalho(1200, 210, 'Vamos conversar? Desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o Itaú), 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. Clique para falar comigo no LinkedIn.')}
   <defs>${gradientes}
-    <radialGradient id="g1" cx=".2" cy=".3" r=".7"><stop offset="0" stop-color="${AZUL}" stop-opacity=".6"/><stop offset="1" stop-color="${AZUL}" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g2" cx=".85" cy=".8" r=".6"><stop offset="0" stop-color="${LARANJA}" stop-opacity=".35"/><stop offset="1" stop-color="${LARANJA}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g1" cx=".2" cy=".3" r=".7"><stop offset="0" stop-color="${VIOLETA_FILL}" stop-opacity=".35"/><stop offset="1" stop-color="${VIOLETA_FILL}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".85" cy=".8" r=".6"><stop offset="0" stop-color="${CIANO}" stop-opacity=".22"/><stop offset="1" stop-color="${CIANO}" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .onda { animation: onda 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
@@ -333,15 +335,18 @@ ${estiloAvatar}
   <rect width="1200" height="210" rx="16" fill="url(#g1)"/><rect width="1200" height="210" rx="16" fill="url(#g2)"/>
   ${avatar(44, 46, 1.05, { acenar: true })}
   <text x="180" y="88" class="entra" style="font: 800 34px ${SANS}; animation-delay:.2s" fill="#fff">Vamos conversar?</text>
-  <text x="182" y="122" class="entra" style="font: 400 17px ${SANS}; animation-delay:.4s" fill="#c9d1d9">Desenvolvedor Java backend · 4+ anos na Zup Innovation (2022–2026, serviço para o Itaú)</text>
-  <text x="182" y="150" class="entra" style="font: 400 15px ${SANS}; animation-delay:.6s" fill="${APAGADO}">Aberto a oportunidades · Java · Spring Boot · APIs REST · JPA · Testes · CI/CD</text>
-  <g transform="translate(860 70)">
-    <rect width="290" height="64" rx="32" fill="none" stroke="${LARANJA}" stroke-width="2" class="onda"/>
-    <rect width="290" height="64" rx="32" fill="url(#marca)"/>
-    <text x="145" y="40" text-anchor="middle" style="font: 700 18px ${SANS}" fill="#fff">Falar no LinkedIn  ›</text>
+  <text x="182" y="120" class="entra" style="font: 400 16px ${SANS}; animation-delay:.4s" fill="#C9D1D9">Desenvolvedor Java backend · ex-Zup Innovation (2022–2026, serviço para o Itaú)</text>
+  <text x="182" y="146" class="entra" style="font: 400 14px ${SANS}; animation-delay:.6s" fill="#C9D1D9">4+ anos de experiência · aberto a propostas: remoto, presencial ou híbrido · início imediato</text>
+  <text x="182" y="172" class="entra" style="font: 400 13px ${SANS}; animation-delay:.8s" fill="${APAGADO}">Java · Spring Boot · APIs REST · JPA · Testes · CI/CD</text>
+  <g transform="translate(870 70)">
+    <rect width="290" height="64" rx="32" fill="none" stroke="${CIANO}" stroke-width="2" class="onda"/>
+    <rect width="290" height="64" rx="32" fill="${CARTAO}"/>
+    <rect width="290" height="64" rx="32" fill="url(#marca)" opacity=".18"/>
+    <rect x="1" y="1" width="288" height="62" rx="31" fill="none" stroke="url(#marca)" stroke-width="2"/>
+    <text x="145" y="40" text-anchor="middle" style="font: 700 18px ${SANS}" fill="${TEXTO}">Falar no LinkedIn  ›</text>
   </g>
 </svg>
-`;
+`);
 }
 
 // ---------- 🧩 competências (cards) ----------
@@ -369,7 +374,7 @@ export function competencias(itens) {
   const COLUNAS = 3, W = 376, H = 104, GAP = 16, TOPO = 78;
   const linhas = Math.ceil(itens.length / COLUNAS);
   const altura = TOPO + linhas * (H + GAP) + 6;
-  const cor = { praticada: VERDE, andamento: '#d29922', planejada: APAGADO };
+  const cor = { praticada: VERDE, andamento: VIOLETA, planejada: APAGADO };
   const selo = { praticada: '✅ praticada', andamento: '🔄 em andamento', planejada: '⏳ planejada' };
   const praticadas = itens.filter((i) => i.status === 'praticada').length;
   const cards = itens.map((item, n) => {
@@ -382,16 +387,17 @@ export function competencias(itens) {
     const c = cor[item.status] ?? APAGADO;
     const tracejado = item.status === 'planejada' ? ' stroke-dasharray="6 5"' : '';
     return `  <g class="card" style="animation-delay:${(0.15 + n * 0.09).toFixed(2)}s">
-    <rect x="${x}" y="${y}" width="${W}" height="${H}" rx="12" fill="#161b22" stroke="${c}" stroke-opacity=".55"${tracejado}/>
+    <rect x="${x}" y="${y}" width="${W}" height="${H}" rx="12" fill="${CARTAO}" stroke="${c}" stroke-opacity=".55"${tracejado}/>
     <rect x="${x}" y="${y + 14}" width="4" height="${H - 28}" rx="2" fill="${c}"${item.status === 'andamento' ? ' class="pulsa"' : ''}/>
-    ${item.status === 'praticada' ? `<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:${(1.6 + n * 0.25).toFixed(2)}s"/>` : ''}
+    ${item.status === 'praticada' ? `<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:${(1.6 + n * 0.25).toFixed(2)}s"/>
+    <g transform="translate(${x + W - 26} ${y + 24})"><circle r="11" fill="${VERDE}" fill-opacity=".14" stroke="${VERDE}" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="${VERDE}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:${(0.6 + n * 0.12).toFixed(2)}s"/></g>` : ''}
     <text x="${x + 20}" y="${y + 36}" style="font: 24px ${SANS}">${icone}</text>
     ${nome.map((l, i) => `<text x="${x + 58}" y="${y + 30 + i * 19}" style="font: 600 15px ${SANS}" fill="${TEXTO}">${xml(l)}</text>`).join('\n    ')}
     <text x="${x + 58}" y="${y + 84}" style="font: 400 12.5px ${SANS}" fill="${APAGADO}">${xml(quebrar(evidencia, 30, 1)[0])}</text>
     <text x="${x + W - 14}" y="${y + 84}" text-anchor="end" style="font: 600 12px ${SANS}" fill="${c}">${selo[item.status] ?? ''}</text>
   </g>`;
   });
-  return `${cabecalho(1200, altura, `Competências de Pleno: ${praticadas} de ${itens.length} praticadas. ${itens.map((i) => `${i.nome} (${i.status})`).join('; ')}`)}
+  return finalizar(`${cabecalho(1200, altura, `Competências de Pleno: ${praticadas} de ${itens.length} praticadas. ${itens.map((i) => `${i.nome} (${i.status})`).join('; ')}`)}
   <defs>${gradientes}
     <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
   </defs>
@@ -400,53 +406,127 @@ export function competencias(itens) {
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
     .brilho { opacity: 0; animation: brilho 6s ease-in-out infinite; }
     @keyframes brilho { 0%, 70%, 100% { opacity: 0; } 80% { opacity: 1; } }
-    .pulsa { animation: pulsa 1.4s ease-in-out infinite; }
+    .check { stroke-dasharray: 14; stroke-dashoffset: 14; animation: traca .7s ease-out forwards; }
+    @keyframes traca { to { stroke-dashoffset: 0; } }
+    .pulsa { animation: pulsa 1.8s ease-in-out infinite; }
     @keyframes pulsa { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
-    .barra { transform: scaleX(0); transform-origin: left; animation: cresce 2s cubic-bezier(.2,.8,.2,1) .2s forwards; }
+    .barra { transform: scaleX(0); transform-box: fill-box; transform-origin: left; animation: cresce 2s cubic-bezier(.2,.8,.2,1) .2s forwards; }
     @keyframes cresce { to { transform: scaleX(1); } }
   </style>
   <rect width="1200" height="${altura}" rx="16" fill="${FUNDO}" stroke="${BORDA}"/>
   <text x="18" y="38" style="font: 800 22px ${SANS}" fill="${TEXTO}">🧩 Competências de Pleno</text>
-  <text x="18" y="60" style="font: 400 13px ${SANS}" fill="${APAGADO}">cada uma com evidência em projeto público</text>
-  <rect x="860" y="30" width="320" height="12" rx="6" fill="#21262d"/>
+  <text x="18" y="60" style="font: 400 13px ${SANS}" fill="${APAGADO}">cada uma com evidência em projeto público · ✅ praticada · 🔄 em andamento · ⏳ planejada</text>
+  <rect x="860" y="30" width="320" height="12" rx="6" fill="${C.trilho}"/>
   <rect x="860" y="30" width="${Math.round((320 * praticadas) / itens.length)}" height="12" rx="6" fill="url(#marca)" class="barra"/>
-  <text x="1180" y="62" text-anchor="end" style="font: 700 14px ${SANS}" fill="${LARANJA}">${praticadas} / ${itens.length} praticadas</text>
+  <text x="1180" y="62" text-anchor="end" style="font: 700 14px ${SANS}" fill="${CIANO}">${praticadas} / ${itens.length} praticadas</text>
 ${cards.join('\n')}
 </svg>
-`;
+`);
 }
 
-// ---------- 📓 cabeçalho de capítulo (folha de caderno pautada) ----------
+// ---------- 📓 cabeçalho de capítulo e de página do caderno ----------
 
-const MANUSCRITO = "'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive";
+/**
+ * Faixa animada de capítulo (README) ou de página (caderno): "prompt" ciano com cursor piscando, título, posição
+ * ("Cap. 03 de 06" / "Página 3 de 5") com barra de progresso que enche e uma linha de gradiente (ciano → violeta)
+ * onde passa um brilho. Tema claro/escuro dentro do SVG, com texto sempre acima de 4,5:1.
+ * `segmentos` desenha a barra em pedaços (páginas do caderno); sem ele, a barra é contínua (capítulos do README).
+ */
+function faixa({ titulo, posicao, atual, total, rotuloAria, segmentos = false }) {
+  const LARG = 150;
+  const barra = segmentos
+    ? Array.from({ length: total }, (_, k) => {
+        const w = (LARG - (total - 1) * 4) / total;
+        const x = 1030 + k * (w + 4);
+        return `<rect x="${x.toFixed(1)}" y="21" width="${w.toFixed(1)}" height="8" rx="4" class="trilho"/>${k < atual ? `<rect x="${x.toFixed(1)}" y="21" width="${w.toFixed(1)}" height="8" rx="4" fill="url(#cre)" class="seg" style="animation-delay:${(0.2 + k * 0.15).toFixed(2)}s"/>` : ''}`;
+      }).join('\n  ')
+    : `<rect x="1030" y="21" width="${LARG}" height="8" rx="4" class="trilho"/><rect x="1030" y="21" width="${Math.max(6, Math.round((LARG * atual) / total))}" height="8" rx="4" fill="url(#cre)" class="enche"/>`;
+  return finalizar(`${cabecalho(1200, 56, rotuloAria)}
+  <defs>
+    <linearGradient id="cre" x1="0" x2="1"><stop class="g1" offset="0"/><stop class="g2" offset="1"/></linearGradient>
+    <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="fio"><rect x="0" y="52" width="1200" height="3"/></clipPath>
+  </defs>
+  <style>
+    .fundo { fill: ${FUNDO}; stroke: ${BORDA}; }
+    .titulo { fill: ${TEXTO}; }
+    .leve { fill: ${APAGADO}; }
+    .prompt { fill: ${CIANO}; }
+    .trilho { fill: ${C.trilho}; }
+    .g1 { stop-color: ${CIANO}; } .g2 { stop-color: ${VIOLETA_FILL}; }
+    @media (prefers-color-scheme: light) {
+      .fundo { fill: #F6F8FA; stroke: #D0D7DE; }
+      .titulo { fill: #1F2328; }
+      .leve { fill: #59636E; }
+      .prompt { fill: #0E7490; }
+      .trilho { fill: #D8DEE4; }
+      .g1 { stop-color: #0E7490; } .g2 { stop-color: #6D28D9; }
+    }
+    .cursor { animation: pisca 1.1s step-end infinite; }
+    @keyframes pisca { 50% { opacity: 0; } }
+    .entra { opacity: 0; animation: entra .7s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes entra { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+    .enche, .seg { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: enche 1.2s cubic-bezier(.2,.8,.2,1) .3s forwards; }
+    @keyframes enche { to { transform: scaleX(1); } }
+    .passa { animation: passa 4.2s ease-in-out infinite; }
+    @keyframes passa { 0% { transform: translateX(-300px); } 65%, 100% { transform: translateX(1500px); } }
+  </style>
+  <rect x=".5" y=".5" width="1199" height="55" rx="10" class="fundo"/>
+  <rect x="0" y="52" width="1200" height="3" fill="url(#cre)"/>
+  <g clip-path="url(#fio)"><rect class="passa" x="0" y="52" width="300" height="3" fill="url(#brilho)"/></g>
+  <text x="26" y="35" class="prompt" style="font: 700 22px ${MONO}">❯</text>
+  <text x="58" y="35" class="titulo entra" style="font: 800 21px ${SANS}">${xml(titulo)}<tspan class="prompt cursor" style="font-family: ${MONO}"> ▌</tspan></text>
+  <text x="1018" y="31" text-anchor="end" class="leve" style="font: 600 14px ${SANS}">${xml(posicao)}</text>
+  ${barra}
+</svg>
+`, { extra: '.passa { display: none; }' });
+}
 
-/** Faixa de capítulo: folha pautada (linhas azuis, margem vermelha), "Cap. N" manuscrito e a página do caderno. Tema claro/escuro dentro do SVG. */
+/** Faixa de capítulo do README: "Cap. 03 de 06 · Estudando agora" com a barra de progresso do perfil. */
 export function secao(indice, total, caminho, titulo) {
   const cap = String(indice + 1).padStart(2, '0');
-  const pag = `pág. ${cap}/${String(total).padStart(2, '0')}`;
-  return `${cabecalho(1200, 52, `Capítulo ${indice + 1} de ${total}: ${titulo}`)}
-  <style>
-    .papel { fill: #fffdf5; stroke: #d9d2bd; }
-    .pauta { stroke: #a9c7ea; stroke-width: 1; }
-    .margem { stroke: #e0605a; stroke-width: 1.6; }
-    .tinta { fill: #1f3a5f; }
-    .leve { fill: #7a7566; }
-    .furo { fill: #e9e4d2; stroke: #cfc8b0; }
-    @media (prefers-color-scheme: dark) {
-      .papel { fill: #1b2230; stroke: #2d3748; }
-      .pauta { stroke: #2f4a6e; }
-      .margem { stroke: #c25550; }
-      .tinta { fill: #dbe7fb; }
-      .leve { fill: #8b97ab; }
-      .furo { fill: #0d1117; stroke: #2d3748; }
-    }
-  </style>
-  <rect x=".5" y=".5" width="1199" height="51" rx="6" class="papel"/>
-  <path class="pauta" d="M0 17H1200M0 33H1200M0 49H1200" fill="none"/>
-  <line class="margem" x1="64" y1="0" x2="64" y2="52"/>
-  <circle cx="30" cy="26" r="7" class="furo"/>
-  <text x="84" y="32" class="tinta" style="font: 700 21px ${MANUSCRITO}">Cap. ${cap} · ${xml(titulo)}</text>
-  <text x="1180" y="32" text-anchor="end" class="leve" style="font: 400 15px ${MANUSCRITO}">${pag}</text>
-</svg>
-`;
+  const tot = String(total).padStart(2, '0');
+  return faixa({
+    titulo: `Cap. ${cap} · ${titulo}`,
+    posicao: `capítulo ${cap} de ${tot}`,
+    atual: indice + 1,
+    total,
+    rotuloAria: `Capítulo ${indice + 1} de ${total}: ${titulo}`,
+  });
 }
+
+/** Faixa de página do caderno: "Página 3 de 5" com cinco segmentos de progresso. */
+export function paginaCaderno(pagina, total, titulo) {
+  return faixa({
+    titulo,
+    posicao: `Página ${pagina} de ${total}`,
+    atual: pagina,
+    total,
+    segmentos: true,
+    rotuloAria: `Página ${pagina} de ${total}: ${titulo}`,
+  });
+}
+
+// ---------- 🔘 lista dos botões do perfil (fonte única: svgs e o gerador do README usam esta lista) ----------
+
+export const BOTOES = {
+  // Larguras pensadas para caber 5 botões por linha na coluna do perfil (~830px).
+  'trilhas.svg': ['Trilhas', { icone: '🎮', largura: 128 }],
+  'ao-vivo.svg': ['Ao vivo', { icone: '📡', largura: 132 }],
+  'historia.svg': ['Trajetória', { icone: '🧭', largura: 148 }],
+  'rkf-bank.svg': ['RKF Bank', { icone: '🏦', largura: 150, destaque: true }],
+  'barbearia.svg': ['Barbearia', { icone: '✂️', largura: 156, destaque: true }],
+  'projetos.svg': ['Projetos', { icone: '🗂️', largura: 138 }],
+  'pleno.svg': ['Pleno', { icone: '📈', largura: 112 }],
+  'roadmap.svg': ['Roadmap', { icone: '🎯', largura: 142 }],
+  'stack.svg': ['Stack', { icone: '🛠️', largura: 118 }],
+  'perguntas.svg': ['Perguntas', { icone: '💬', largura: 148 }],
+  'formacao.svg': ['Formação', { icone: '🎓', largura: 146 }],
+  'trilha-recrutador.svg': ['Sou recrutador(a) e tenho 1 minuto', { icone: '💼', largura: 400, destaque: true, sub: 'Quem sou, melhor projeto, stack e contato' }],
+  'trilha-dev.svg': ['Sou dev e quero ver código', { icone: '👩‍💻', largura: 400, cor: VIOLETA, sub: 'Roteiro de leitura do mais simples ao mais completo' }],
+  'trilha-iniciante.svg': ['Também estou começando na área', { icone: '🌱', largura: 400, cor: VERDE, sub: 'O caminho que funcionou para mim' }],
+  'ver-codigo.svg': ['Ver código', { icone: '📂', largura: 170, cor: VIOLETA }],
+  'ler-readme.svg': ['Ler o README', { icone: '📖', largura: 190 }],
+  'linkedin.svg': ['Chamar no LinkedIn', { icone: '📩', largura: 240, destaque: true }],
+  'email.svg': ['Enviar e-mail', { icone: '✉️', largura: 190, cor: VIOLETA }],
+};

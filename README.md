@@ -2,11 +2,13 @@
 <div align="center">
 
 <!-- 1. Abertura: banner (gerado por scripts/atualizar-readme.mjs), avatar acenando (assets/avatar-acenando.svg) e uma frase. -->
-<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/banner.svg" width="100%" alt="Kevin Richard, desenvolvedor Java backend, 4+ anos na Zup Innovation, aberto a oportunidades"/></a>
+<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/banner.svg" width="100%" alt="Banner animado: Kevin Richard, desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o Itaú), 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato"/></a>
 
-<img src="assets/avatar-acenando.svg" width="460" alt="Avatar do Kevin acenando: Oi! Eu sou o Kevin, dev Java backend"/>
+<img src="assets/avatar-acenando.svg" width="460" alt="Avatar do Kevin acenando num balão de fala: Oi! Eu sou o Kevin, dev Java backend. Osasco/SP, Júnior ou Pleno, remoto, presencial ou híbrido, início imediato"/>
 
-Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, integridade de dados e CI/CD.
+Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, integridade de dados e CI/CD. Trabalhei **4+ anos na Zup Innovation**, em squad que atendia o **Itaú**.
+
+<sub>📍 Osasco/SP · Júnior ou Pleno · **remoto, presencial ou híbrido** · **início imediato**</sub>
 
 </div>
 
@@ -41,15 +43,16 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 **🎯 Em 30 segundos** · <sub>trilha do recrutador</sub>
 
-- 💼 **4+ anos na Zup Innovation** (2022–2026), em squad que prestou serviço para o **Itaú**: code review, CI/CD e testes no dia a dia.
+- 💼 **Trabalhei 4+ anos na Zup Innovation** (2022–2026), em squad que atendia o **Itaú**: code review, CI/CD e testes no dia a dia.
 - 🛠️ **Java · Spring Boot · JPA/Hibernate · PostgreSQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions**
 - 🧪 **Provas, não promessas:** [RKF Bank](#projetos) (350+ testes) e [Barbearia Altas Horas](#projetos) (1.000+ testes), os dois em migração do banco para o Neon.
-- 📍 Osasco/SP · PcD · início imediato · vaga Júnior ou Pleno em backend Java
+- 📍 Osasco/SP · PcD · **remoto, presencial ou híbrido · início imediato** · vaga Júnior ou Pleno em backend Java
+- 📚 **Estudando agora:** Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code), [veja a trilha](#estudando)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-<a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-1E3A8A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"/></a>
+<a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-22D3EE?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-8B5CF6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"/></a>
 </p>
 
 <p align="center"><sub>Quer ver a prova? Siga para os <a href="#projetos">projetos em destaque</a> ↓</sub></p>
@@ -117,10 +120,10 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <div align="center">
 
 <!-- AUTO:status:START -->
-<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=F97316&style=flat-square"/>
-<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=3fb950&style=flat-square&logo=junit5&logoColor=white"/>
-<img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=1E3A8A&style=flat-square"/>
-<img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=6A1B9A&style=flat-square"/>
+<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=22D3EE&labelColor=161B22&style=flat-square" alt="Régua Pleno: 13/15"/>
+<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=3FB950&labelColor=161B22&style=flat-square&logo=junit5&logoColor=white" alt="Testes RKF Bank (portfólio): 360 ✔"/>
+<img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=8B5CF6&labelColor=161B22&style=flat-square" alt="MVP: 13/13"/>
+<img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=8B5CF6&labelColor=161B22&style=flat-square" alt="Foco agora: inglês"/>
 <!-- AUTO:status:END -->
 
 <img src="assets/rumo-ao-pleno.svg" width="100%" alt="Rumo ao Pleno: competências praticadas em projeto"/>
@@ -131,10 +134,10 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 **📦 Últimas entregas**
 
 - 💈 **Barbearia Altas Horas:** beta em reta final (painel e últimos ajustes), depois na web e na Play Store
-- 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 05/12/2026
+- 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 17/12/2026
 - ✅ **RKF Bank:** Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações (29/10/2026)
 - 🔨 Em aberto no RKF Bank: Revisar a branch `refactor/monolito-modular`
-- 🎯 Foco de estudo: **inglês**
+- 🎯 Foco de estudo: **inglês**, e agora também **Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code)**
 <!-- AUTO:agora:END -->
 
 <details open>
@@ -142,40 +145,55 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <br/>
 
 <!-- AUTO:cursos:START -->
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/trilha-de-estudos-claro.svg"/>
+  <img src="assets/trilha-de-estudos.svg" width="100%" alt="Trilha de estudos animada. Curso atual: Java Spring Professional, 63%, 4 de 6 capítulos concluídos. Próximas paradas por tema: Arquitetura (3), Mensageria (2), Cloud e DevOps (7), IA (2), Spring (4). O mesmo conteúdo está em texto logo abaixo."/>
+</picture>
+</div>
+
 #### ☕ [Java Spring Professional](https://devsuperior.club/courses/5) · DevSuperior
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/progresso-63%25-F97316?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-3fb950?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-58a6ff?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/progresso-63%25-22D3EE?style=for-the-badge&labelColor=161B22" alt="progresso: 63%"/>
+<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-3FB950?style=for-the-badge&labelColor=161B22" alt="capítulos concluídos: 4 de 6"/>
+<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-8B5CF6?style=for-the-badge&labelColor=161B22" alt="desafios entregues: 4 de 5"/>
 
 </div>
 
-```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}}}%%
-flowchart TB
-    C1["① Componentes e<br/>injeção de<br/>dependência<br/>✅ 14/14"] --> C2["② Modelo de domínio<br/>e ORM<br/>✅ 15/15"] --> C3["③ API REST, camadas,<br/>CRUD, exceções,<br/>validações<br/>✅ 23/23"] --> C4["④ JPA, consultas SQL<br/>e JPQL<br/>✅ 38/38"] --> C5["⑤ Login e controle<br/>de acesso<br/>📅 0/34"] --> C6["⑥ Homologação e<br/>implantação com<br/>CI/CD<br/>📅 0/18"]
-    style C1 fill:#1f6f3f,color:#fff
-    style C2 fill:#1f6f3f,color:#fff
-    style C3 fill:#1f6f3f,color:#fff
-    style C4 fill:#1f6f3f,color:#fff
-```
+<sub>① Componentes e injeção de dependência ✅ 14/14 · ② Modelo de domínio e ORM ✅ 15/15 · ③ API REST, camadas, CRUD, exceções, validações ✅ 23/23 · ④ JPA, consultas SQL e JPQL ✅ 38/38 · ⑤ Login e controle de acesso 📅 0/34 · ⑥ Homologação e implantação com CI/CD 📅 0/18</sub>
+
+<details>
+<summary><b>Ver capítulos em tabela</b> · acessível para leitor de tela</summary>
+<br/>
 
 | # | Capítulo | Aulas | Duração | Status | O que entreguei |
 |:-:|---|:-:|:-:|:-:|---|
-| 1 | Componentes e injeção de dependência | 14/14 | 1h26 | ✅ | [Cálculo de pedido](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) com `OrderService` + `ShippingService` injetados pelo Spring |
-| 2 | Modelo de domínio e ORM | 15/15 | 2h17 | ✅ | [Sistema de eventos](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) no H2 e o modelo do [DSCommerce](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) |
-| 3 | API REST, camadas, CRUD, exceções, validações | 23/23 | 3h14 | ✅ | [CRUD de clientes](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) com **10/10** no checklist de correção |
-| 4 | JPA, consultas SQL e JPQL | 38/38 | 6h52 | ✅ | [Consulta vendas](https://github.com/k3vinrich4rd/desafio-consulta-vendas): relatório paginado + sumário por vendedor com JPQL |
-| 5 | Login e controle de acesso | 0/34 | 4h53 | 📅 | DSCommerce completo com login (OAuth2 + JWT) e pedidos |
-| 6 | Homologação e implantação com CI/CD | 0/18 | 2h09 | 📅 | Perfis dev/prod, PostgreSQL no Docker e deploy com CI/CD |
+| 1 | Componentes e injeção de dependência | 14/14 | 1h26 | ✅ concluído | [Cálculo de pedido](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) com `OrderService` + `ShippingService` injetados pelo Spring |
+| 2 | Modelo de domínio e ORM | 15/15 | 2h17 | ✅ concluído | [Sistema de eventos](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) no H2 e o modelo do [DSCommerce](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) |
+| 3 | API REST, camadas, CRUD, exceções, validações | 23/23 | 3h14 | ✅ concluído | [CRUD de clientes](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) com **10/10** no checklist de correção |
+| 4 | JPA, consultas SQL e JPQL | 38/38 | 6h52 | ✅ concluído | [Consulta vendas](https://github.com/k3vinrich4rd/desafio-consulta-vendas): relatório paginado + sumário por vendedor com JPQL |
+| 5 | Login e controle de acesso | 0/34 | 4h53 | 📅 a começar | DSCommerce completo com login (OAuth2 + JWT) e pedidos |
+| 6 | Homologação e implantação com CI/CD | 0/18 | 2h09 | 📅 a começar | Perfis dev/prod, PostgreSQL no Docker e deploy com CI/CD |
+
+</details>
 
 <sub>90 de 142 aulas assistidas</sub>
 
-**📌 Na fila (matriculado, ainda não comecei):** [Java Spring Expert](https://devsuperior.club/courses/6) (206 aulas) · [Java Spring Reference](https://devsuperior.club/courses/7) (151 aulas) · [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) (11 aulas) · [Análise de Requisitos Expert](https://devsuperior.club/courses/10) (50 aulas) · [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) (17 aulas)
+**🔄 Também em andamento:** Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS (Udemy, 17%)
 
-<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-05.</sub>
+**📌 Na fila, por tema (matriculado, ainda não comecei):**
+
+- 🏛️ **Arquitetura:** [Análise de Requisitos Expert](https://devsuperior.club/courses/10) (DevSuperior, 50 aulas) · Arquitetura Hexagonal/Ports and Adapters NA PRÁTICA (Udemy) · Arquitetura de Microsserviços: Padrão Saga Orquestrado (Udemy)
+- 📨 **Mensageria:** Spring Boot + Kafka: Arquitetura Completa de Microservices (Udemy) · Apache Kafka para iniciantes (Udemy)
+- ☁️ **Cloud e DevOps:** [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) (DevSuperior, 17 aulas) · DOCKER Completo do Zero ao Avançado (Udemy) · Kubernetes: Do Básico ao Avançado (Udemy) · Criando microsserviços em Java com AWS ECS Fargate e AWS CDK (Udemy) · AWS, na prática! · Ultimate AWS Certified Cloud Practitioner CLF-C02 · Terraform - Do Básico ao Avançado
+- 🤖 **IA:** Claude Code do Zero ao avançado, MCP, Skills, hooks, Rules (Udemy) · Formação Inteligência Artificial: Do Zero ao Avançado
+- 🌱 **Spring:** [Java Spring Expert](https://devsuperior.club/courses/6) (DevSuperior, 206 aulas) · [Java Spring Reference](https://devsuperior.club/courses/7) (DevSuperior, 151 aulas) · [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) (DevSuperior, 11 aulas)
+
+**✅ Concluídos:** Kotlin e Spring do ZERO ao Avançado · Algoritmo e Lógica de Programação do Absoluto ZERO!
+
+<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-17.</sub>
 <!-- AUTO:cursos:END -->
 
 </details>
@@ -192,7 +210,7 @@ flowchart TB
 <div align="center">
 
 <!-- Ofensiva (dias seguidos) e total de contribuições. -->
-<img src="https://streak-stats.demolab.com/?user=k3vinrich4rd&theme=tokyonight&hide_border=true&background=0d1117&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=1E3A8A" alt="Ofensiva de código no GitHub" width="49%"/>
+<img src="https://streak-stats.demolab.com/?user=k3vinrich4rd&theme=dark&hide_border=true&background=0D1117&ring=22D3EE&fire=8B5CF6&currStreakNum=E6EDF3&currStreakLabel=22D3EE&sideNums=E6EDF3&sideLabels=A78BFA&dates=8B949E&stroke=30363D" alt="Ofensiva de código no GitHub" width="49%"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=k3vinrich4rd&theme=tokyonight" alt="Estatísticas do GitHub" width="49%"/>
 
 <!-- Contribuições mês a mês ao longo do ano. -->
@@ -218,7 +236,7 @@ flowchart TB
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
 | 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`930ff74`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/930ff748851c706d5f7886e641a8a125811c15da) fix(painel): reserva a altura do calendário e da página enquanto a sessã | há 2 h |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`67082e8`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/67082e80842d41aec97f9ba759df23dfa2aa4cc3) fix(painel): reserva a altura da agenda, dos filtros e dos cadastros e c | há 2 h |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`67082e8`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/67082e80842d41aec97f9ba759df23dfa2aa4cc3) fix(painel): reserva a altura da agenda, dos filtros e dos cadastros e c | há 3 h |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 7 dias |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 7 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 15 dias |
@@ -226,7 +244,7 @@ flowchart TB
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 17/12 às 22:18</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 17/12 às 22:39</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
@@ -256,7 +274,7 @@ flowchart TB
   </tr>
 </table>
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/tree/main/caderno"><img src="https://img.shields.io/badge/%F0%9F%93%93%20Abrir%20o%20caderno%20de%20estudos-6A1B9A?style=for-the-badge" alt="Abrir o caderno de estudos"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/tree/main/caderno"><img src="https://img.shields.io/badge/%F0%9F%93%93%20Abrir%20o%20caderno%20de%20estudos-8B5CF6?style=for-the-badge" alt="Abrir o caderno de estudos"/></a>
 
 <details>
 <summary><b>🧠 Pergunta da semana</b> · clique para tentar</summary>
@@ -299,15 +317,15 @@ Acertou? Veja as outras perguntas no Quiz → [caderno/03-quiz.md](caderno/03-qu
 <!-- AUTO:visitas:END -->
 
 <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=visita.yml&title=%5Bvisita%5D%20Ol%C3%A1%2C%20Kevin!"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Assinar%20o%20livro%20de%20visitas-3fb950?style=for-the-badge" alt="Assinar o livro de visitas"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Pergunte%20ao%20Kevin-1E3A8A?style=for-the-badge" alt="Pergunte ao Kevin"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Pergunte%20ao%20Kevin-8B5CF6?style=for-the-badge" alt="Pergunte ao Kevin"/></a>
 
 <br/>
 
 **🗳️ Enquete de 1 clique:** o que você quer ver primeiro depois da migração para o Neon?
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Demo%20do%20RKF%20Bank%20no%20ar"><img src="https://img.shields.io/badge/%F0%9F%8F%A6%20Demo%20do%20RKF%20Bank%20no%20ar-F97316?style=for-the-badge" alt="Votar: Demo do RKF Bank no ar"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Barbearia%20com%20agendamento%20real"><img src="https://img.shields.io/badge/%F0%9F%92%88%20Barbearia%20com%20agendamento%20real-F97316?style=for-the-badge" alt="Votar: Barbearia com agendamento real"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Post%20contando%20a%20migra%C3%A7%C3%A3o"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20Post%20contando%20a%20migra%C3%A7%C3%A3o-F97316?style=for-the-badge" alt="Votar: Post contando a migração"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Demo%20do%20RKF%20Bank%20no%20ar"><img src="https://img.shields.io/badge/%F0%9F%8F%A6%20Demo%20do%20RKF%20Bank%20no%20ar-22D3EE?style=for-the-badge" alt="Votar: Demo do RKF Bank no ar"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Barbearia%20com%20agendamento%20real"><img src="https://img.shields.io/badge/%F0%9F%92%88%20Barbearia%20com%20agendamento%20real-22D3EE?style=for-the-badge" alt="Votar: Barbearia com agendamento real"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Post%20contando%20a%20migra%C3%A7%C3%A3o"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20Post%20contando%20a%20migra%C3%A7%C3%A3o-22D3EE?style=for-the-badge" alt="Votar: Post contando a migração"/></a>
 
 </div>
 
@@ -319,6 +337,6 @@ Acertou? Veja as outras perguntas no Quiz → [caderno/03-quiz.md](caderno/03-qu
 
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/chamada.svg" width="100%" alt="Vamos conversar? Desenvolvedor Java backend, aberto a oportunidades. Falar no LinkedIn"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,50:1E3A8A,100:1a1a1a&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="Rodapé"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:8B5CF6,100:0D1117&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="Rodapé decorativo em gradiente do ciano ao violeta, com a frase: Informação e conhecimento nunca são demais"/>
 
 </div>

@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="Segundo cérebro: Como cada nota de estudo é montada. Objetivo, ficha, diagrama e teste; Exemplos com classes reais; Copie o método para você">
+  <title>Segundo cérebro</title>
+  <desc>Segundo cérebro: Como cada nota de estudo é montada. Objetivo, ficha, diagrama e teste; Exemplos com classes reais; Copie o método para você</desc>
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0F2747"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#161B22"/></linearGradient>
     <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#3FB950" stop-opacity="0"/><stop offset=".5" stop-color="#3FB950" stop-opacity=".9"/><stop offset="1" stop-color="#3FB950" stop-opacity="0"/></linearGradient>
     <clipPath id="c"><rect width="400" height="190" rx="16"/></clipPath>
   </defs>

@@ -25,6 +25,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { finalizar } from './tema.mjs';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const USUARIO = process.env.PERFIL_USUARIO || 'k3vinrich4rd';
@@ -128,21 +129,26 @@ function lerMetas() {
   }
   return m;
 }
-const corPct = (pct) => (pct === null ? '8b949e' : pct >= 100 ? '3fb950' : pct > 0 ? 'F97316' : '8b949e');
+const corPct = (pct) => (pct === null ? '8b949e' : pct >= 100 ? '3fb950' : pct > 0 ? '22D3EE' : '8b949e');
 const esc = (t) => encodeURIComponent(String(t)).replace(/-/g, '--').replace(/_/g, '__');
 const selo = (rotulo, pct, estilo = 'flat-square') =>
   `https://img.shields.io/badge/${rotulo ? `${esc(rotulo)}-` : ''}${esc(pct === null ? 'a atualizar' : `${pct}%`)}-${corPct(pct)}?style=${estilo}`;
-/** Barra de progresso em SVG (assets/metas/<id>.svg), gerada sem API, no laranja do perfil. */
+/** Barra de progresso em SVG (assets/metas/<id>.svg), gerada sem API, no gradiente ciano → violeta do perfil. */
 function svgBarra(meta) {
   const largura = 240, w = meta.pct ? Math.round((largura - 4) * meta.pct / 100) : 0;
-  const cor = meta.pct >= 100 ? '#3fb950' : '#F97316';
   const texto = meta.pct === null ? 'a atualizar' : `${meta.pct}%`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${largura}" height="18" viewBox="0 0 ${largura} 18" role="img" aria-label="${xml(meta.titulo)}: ${texto}">
-<rect x="0.5" y="0.5" width="${largura - 1}" height="17" rx="8.5" fill="#161b22" stroke="#30363d"/>
-${w > 0 ? `<rect x="2" y="2" width="${Math.max(w, 14)}" height="14" rx="7" fill="${cor}"/>` : ''}
-<text x="${largura / 2}" y="13" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="600" fill="#ffffff">${texto}</text>
+  const cheio = meta.pct >= 100;
+  return finalizar(`<svg xmlns="http://www.w3.org/2000/svg" width="${largura}" height="18" viewBox="0 0 ${largura} 18" role="img" aria-label="${xml(meta.titulo)}: ${texto}">
+<defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="${cheio ? '#3FB950' : '#22D3EE'}"/><stop offset="1" stop-color="${cheio ? '#3FB950' : '#8B5CF6'}"/></linearGradient></defs>
+<style>
+.b { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: enche 1.4s cubic-bezier(.2,.8,.2,1) .2s forwards; }
+@keyframes enche { to { transform: scaleX(1); } }
+</style>
+<rect x="0.5" y="0.5" width="${largura - 1}" height="17" rx="8.5" fill="#161B22" stroke="#30363D"/>
+${w > 0 ? `<rect class="b" x="2" y="2" width="${Math.max(w, 14)}" height="14" rx="7" fill="url(#m)"/>` : ''}
+<text x="${largura / 2}" y="13" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="700" fill="#E6EDF3" stroke="#0D1117" stroke-width="3" paint-order="stroke" stroke-linejoin="round">${texto}</text>
 </svg>
-`;
+`);
 }
 const barra = (pct) => (pct === null ? '░'.repeat(10) : '█'.repeat(Math.round(pct / 10)) + '░'.repeat(10 - Math.round(pct / 10)));
 const iconeCap = (c) => (c.total && c.feitas >= c.total ? '✅' : c.feitas > 0 ? '🔄' : '⬜');
@@ -173,7 +179,7 @@ ${meta.cursos.length
     : '<p align="center"><sub>📅 curso a definir</sub></p>'}
 
 </td>`;
-  return `<p align="center"><img src="https://img.shields.io/badge/${esc('Java + AWS + IA')}-${esc('em conjunto')}-F97316?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
+  return `<p align="center"><img src="https://img.shields.io/badge/${esc('Java + AWS + IA')}-${esc('em conjunto')}-22D3EE?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
 
 <table>
 <tr>

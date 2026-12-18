@@ -8,6 +8,7 @@ import { RAIZ, ler, escrever, substituirBloco, xml } from './lib.mjs';
 import * as svg from './svgs.mjs';
 import { aplicar as aplicarVisuais } from './visuais.mjs';
 import { blocoCursos } from './cursos.mjs';
+import { svgBanner as bannerSvg, svgRumoAoPleno as rumoSvg } from './banner.mjs';
 
 const USUARIO = 'k3vinrich4rd';
 const usarApi = process.argv.includes('--api');
@@ -16,7 +17,7 @@ const { regua, rkf, historico = [] } = p;
 const ck = rkf.checklist;
 const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
 const badge = (rotulo, valor, cor, extra = '') =>
-  `<img src="https://img.shields.io/static/v1?label=${encodeURIComponent(rotulo)}&message=${encodeURIComponent(valor)}&color=${cor}&style=flat-square${extra}"/>`;
+  `<img src="https://img.shields.io/static/v1?label=${encodeURIComponent(rotulo)}&message=${encodeURIComponent(valor)}&color=${cor}&labelColor=161B22&style=flat-square${extra}" alt="${rotulo}: ${valor}"/>`;
 const barra = (a, b, n = 12) => '█'.repeat(Math.round((a / (b || 1)) * n)).padEnd(n, '░');
 
 // ---------- blocos que dependem só do progresso.json ----------
@@ -24,13 +25,13 @@ const barra = (a, b, n = 12) => '█'.repeat(Math.round((a / (b || 1)) * n)).pad
 function blocoStatus() {
   // MVP zerado passa a impressão de parado: enquanto nada fechou, o badge mostra as entregas recentes.
   const mvp = ck.mvp.feitos
-    ? badge('MVP', `${ck.mvp.feitos}/${ck.mvp.total}`, '1E3A8A')
-    : badge('Entregas recentes', `${ck.recentes.length} ✔`, '1E3A8A');
+    ? badge('MVP', `${ck.mvp.feitos}/${ck.mvp.total}`, '8B5CF6')
+    : badge('Entregas recentes', `${ck.recentes.length} ✔`, '8B5CF6');
   return [
-    badge('Régua Pleno', `${regua.praticadas}/${regua.total}`, 'F97316'),
-    badge('Testes RKF Bank (portfólio)', `${rkf.testes} ✔`, '3fb950', '&logo=junit5&logoColor=white'),
+    badge('Régua Pleno', `${regua.praticadas}/${regua.total}`, '22D3EE'),
+    badge('Testes RKF Bank (portfólio)', `${rkf.testes} ✔`, '3FB950', '&logo=junit5&logoColor=white'),
     mvp,
-    badge('Foco agora', apelido(p.foco), '6A1B9A'),
+    badge('Foco agora', apelido(p.foco), '8B5CF6'),
   ].join('\n');
 }
 
@@ -47,7 +48,7 @@ function blocoAgora() {
     curso && `- 🎓 **${curso.nome}:** ${curso.progresso}% (${curso.aulas.feitas} de ${curso.aulas.total} aulas), lido na plataforma em ${dataBr(cursos.atualizado)}`,
     fechado && `- ✅ **RKF Bank:** ${fechado.replace(/ — (\d{4}-\d{2}-\d{2})$/, (_, d) => ` (${dataBr(d)})`)}`,
     ...abertos.slice(0, 2).map((t) => `- 🔨 Em aberto no RKF Bank: ${t}`),
-    `- 🎯 Foco de estudo: **${apelido(p.foco)}**`,
+    `- 🎯 Foco de estudo: **${apelido(p.foco)}**, e agora também **Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code)**`,
   ].filter(Boolean);
   return `**📦 Últimas entregas**\n\n${linhas.join('\n')}`;
 }
@@ -64,14 +65,14 @@ function blocoParaRecrutadores() {
 
 ### 🎯 Para recrutadores (30 segundos)
 
-- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que prestou serviço para o **Itaú**.
-- ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java, **remoto ou Grande SP**.
+- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), trabalhei **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que atendia o **Itaú**.
+- ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java: **remoto, presencial ou híbrido**.
 - 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
 - 📧 **E-mail:** [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
   - **[RKF Bank](${R}/rkf_bank)** (projeto de portfólio, 🔄 em migração do banco para o Neon): idempotência (\`Idempotency-Key\`), lock otimista (\`@Version\`) e **350+ testes** automatizados.
   - **[Barbearia Altas Horas](${R}/barbearia-altas-horas)** (beta, 🔄 em migração do banco para o Neon; depois na web e na Play Store): Spring Modulith, constraint \`EXCLUDE\` no PostgreSQL contra horário duplicado e **1.000+ testes**.
-  - **4+ anos em produção** num squad do Itaú (2022–2026), com code review, CI/CD e testes no dia a dia.
+  - **4+ anos em produção** (2022–2026), num squad que atendia o Itaú, com code review, CI/CD e testes no dia a dia.
   - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
 
 </td></tr>
@@ -80,14 +81,14 @@ function blocoParaRecrutadores() {
 <p align="center">
   ${btn('LinkedIn-Kevin%20Richard', '0A66C2', 'linkedin', 'https://www.linkedin.com/in/kevinrichard-java/')}
   ${btn('E--mail-falar%20comigo', 'D14836', 'gmail', 'mailto:kevinrichardve@gmail.com')}
-  ${btn('Curr%C3%ADculo-PDF', '1E3A8A', 'adobeacrobatreader', 'assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf')}
+  ${btn('Curr%C3%ADculo-PDF', '8B5CF6', 'adobeacrobatreader', 'assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf')}
 </p>`;
 }
 
 function blocoRecrutador() {
   return `| Pergunta | Resposta rápida |
 |---|---|
-| Quem é? | Dev **Java backend**, **4+ anos na Zup Innovation** (serviço para o **Itaú**, 2022–2026), em transição para **Pleno** e **aberto a novas oportunidades** (**${regua.praticadas}/${regua.total}** competências já praticadas) |
+| Quem é? | Dev **Java backend**, ex-**Zup Innovation** (2022–2026, 4+ anos, serviço para o **Itaú**), em transição para **Pleno** e **aberto a propostas** (remoto, presencial ou híbrido · início imediato) (**${regua.praticadas}/${regua.total}** competências já praticadas) |
 | Em produção? | **[RKF Bank](https://github.com/${USUARIO}/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **${rkf.testes} testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
 | Construindo agora? | **[Barbearia Altas Horas](https://github.com/${USUARIO}/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · 🔄 **beta em reta final (painel e últimos ajustes), depois na web e na Play Store (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
@@ -242,155 +243,14 @@ const apelidos = [
 ];
 const apelido = (n) => apelidos.find(([re]) => re.test(n))?.[1] ?? n.split(' ').slice(0, 2).join(' ');
 
+// O desenho do "Rumo ao Pleno" e do banner mora em scripts/banner.mjs (paleta crepúsculo, animação e acessibilidade).
 function svgRumoAoPleno() {
-  const largura = Math.round((742 * regua.praticadas) / regua.total);
-  // Em duas linhas: numa só, os nomes passavam por cima do "2 em andamento" do lado direito.
-  const lista = regua.itens.filter((i) => i.status === 'praticada').map((i) => apelido(i.nome));
-  const meio = Math.ceil(lista.length / 2);
-  const nomes = [lista.slice(0, meio).join(' · '), lista.slice(meio).join(' · ')];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-label="Rumo ao Pleno: ${regua.praticadas} de ${regua.total} competências praticadas em projeto">
-  <!-- Gerado por scripts/atualizar-readme.mjs a partir de progresso.json. Não edite à mão. -->
-  <defs>
-    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#F97316"/></linearGradient>
-  </defs>
-  <style>
-    .t { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #e6edf3; }
-    .dim { fill: #8b949e; }
-    .fill { transform: scaleX(0); transform-origin: left; animation: grow 2.4s cubic-bezier(.2,.8,.2,1) .3s forwards; }
-    @keyframes grow { to { transform: scaleX(1); } }
-    .rocket { animation: fly 2.4s cubic-bezier(.2,.8,.2,1) .3s forwards, bob 1.4s ease-in-out 2.7s infinite; }
-    @keyframes fly { to { transform: translateX(${largura + 18}px); } }
-    @keyframes bob { 0%,100% { transform: translate(${largura + 18}px, 0); } 50% { transform: translate(${largura + 18}px, -5px); } }
-    .pop { opacity: 0; animation: pop .4s ease-out forwards; }
-    @keyframes pop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-    .pulse { animation: pulse 1.6s ease-in-out infinite; }
-    @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
-  </style>
-  <rect width="820" height="230" rx="12" fill="#0d1117" stroke="#30363d"/>
-  <text x="30" y="44" class="t" font-size="20" font-weight="700">🚀 Rumo ao Pleno</text>
-  <text x="30" y="68" class="t dim" font-size="13">competências de Pleno já praticadas em projeto público · atualizado em ${xml(p.atualizado)}</text>
-  <rect x="30" y="100" width="742" height="24" rx="12" fill="#21262d"/>
-  <rect x="30" y="100" width="${largura}" height="24" rx="12" fill="url(#g)" class="fill"/>
-  <g class="rocket"><text x="10" y="120" font-size="22">🚀</text></g>
-  <circle cx="772" cy="112" r="16" fill="none" stroke="#6DB33F" stroke-width="2" class="pulse"/>
-  <text x="772" y="118" text-anchor="middle" font-size="16">🏁</text>
-  <text x="30" y="152" class="t dim" font-size="12">Junior</text>
-  <text x="772" y="152" text-anchor="end" class="t dim" font-size="12">Pleno</text>
-  <g class="pop" style="animation-delay:2.6s">
-    <text x="30" y="196" class="t" font-size="30" font-weight="800" fill="#F97316">${regua.praticadas} / ${regua.total}</text>
-    <text x="150" y="186" class="t" font-size="13">✅ praticadas</text>
-    <text x="150" y="204" class="t dim" font-size="11.5">${xml(nomes[0])}</text>
-    <text x="150" y="219" class="t dim" font-size="11.5">${xml(nomes[1])}</text>
-  </g>
-  <g class="pop" style="animation-delay:3.1s">
-    <text x="790" y="196" text-anchor="end" class="t" font-size="13">🔄 ${regua.andamento} em andamento</text>
-    <text x="790" y="215" text-anchor="end" class="t" font-size="13">⏳ ${regua.planejadas} planejada${regua.planejadas === 1 ? '' : 's'}</text>
-  </g>
-</svg>
-`;
+  const nomes = regua.itens.filter((i) => i.status === 'praticada').map((i) => apelido(i.nome));
+  return rumoSvg({ regua, atualizado: p.atualizado, nomes });
 }
 
 function svgBanner() {
-  const pctPleno = pct(regua.praticadas, regua.total);
-  const trilha = p.trilha.slice(0, 3).map(apelido).join(' → ');
-  const tokens = ['@Transactional', '@Version', 'git push origin develop', 'HTTP 201 Created', 'SELECT * FROM tb_conta', '@DataJpaTest', 'X-Request-Id', 'mvn verify', 'docker compose up', '@RestController', 'BigDecimal saldo', 'Spring Boot 4'];
-  const flutuantes = tokens.map((t, i) => {
-    const x = 30 + ((i * 97) % 640);
-    const y = 60 + ((i * 53) % 300);
-    return `<text x="${x}" y="${y}" class="tok" style="animation-delay:-${(i * 1.7).toFixed(1)}s">${xml(t)}</text>`;
-  }).join('\n    ');
-  const linhas = [
-    ['nível', 'Junior → Pleno', ''],
-    ['empresa', 'Zup Innovation · 2022–2026', ''],
-    ['stack', 'Java 25 · Spring Boot 4', ''],
-    ['projeto', 'RKF Bank · projeto de portfólio', ''],
-    ['testes', `${rkf.testes} ✔ BUILD SUCCESS`, 'ok'],
-    ['foco', trilha, 'or'],
-  ];
-  const termo = linhas.map(([k, v, c], i) =>
-    `<text x="24" y="${92 + i * 25}" class="mono ln" style="animation-delay:${(1.2 + i * 0.35).toFixed(2)}s"><tspan class="key">${xml(k)}</tspan><tspan x="110" class="${c || 'val'}">${xml(v)}</tspan></text>`).join('\n      ');
-  const yBarra = 92 + linhas.length * 25;
-  const atraso = (1.2 + linhas.length * 0.35).toFixed(2);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Kevin Richard, desenvolvedor Java backend. Régua Pleno ${regua.praticadas} de ${regua.total}, ${rkf.testes} testes no RKF Bank · projeto de portfólio.">
-  <!-- Gerado por scripts/atualizar-readme.mjs a partir de progresso.json. Não edite à mão. -->
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#0b1b33"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
-    <radialGradient id="glowL" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="#1E3A8A" stop-opacity=".55"/><stop offset="1" stop-color="#1E3A8A" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowR" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="#F97316" stop-opacity=".35"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
-    <linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#F97316"/><stop offset="1" stop-color="#FDBA74"/></linearGradient>
-    <linearGradient id="prog" x1="0" x2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#F97316"/></linearGradient>
-    <pattern id="grade" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1f6feb" stroke-opacity=".08"/></pattern>
-  </defs>
-  <style>
-    .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
-    .mono { font-family: Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace; font-size: 15px; }
-    .tok { font-family: Consolas, Menlo, monospace; font-size: 13px; fill: #58a6ff; opacity: 0; animation: subir 14s linear infinite; }
-    @keyframes subir { 0% { opacity: 0; transform: translateY(30px); } 15% { opacity: .16; } 85% { opacity: .16; } 100% { opacity: 0; transform: translateY(-60px); } }
-    .entra { opacity: 0; animation: entra .8s cubic-bezier(.2,.8,.2,1) forwards; }
-    @keyframes entra { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
-    .ln { opacity: 0; animation: mostra .01s forwards; }
-    @keyframes mostra { to { opacity: 1; } }
-    .key { fill: #8b949e; } .val { fill: #e6edf3; } .ok { fill: #3fb950; font-weight: bold; } .or { fill: #F97316; font-weight: bold; }
-    .cursor { animation: pisca 1s step-end infinite; }
-    @keyframes pisca { 50% { opacity: 0; } }
-    .digita { clip-path: inset(0 100% 0 0); animation: digita 1s steps(14) .3s forwards; }
-    @keyframes digita { to { clip-path: inset(0 0 0 0); } }
-    .enche { transform: scaleX(0); transform-origin: left; animation: enche 1.6s cubic-bezier(.2,.8,.2,1) ${atraso}s forwards; }
-    @keyframes enche { to { transform: scaleX(1); } }
-    .pulso { animation: pulso 1.8s ease-in-out infinite; transform-origin: 54px 64px; }
-    @keyframes pulso { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
-    .scan { animation: scan 6s linear infinite; }
-    @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(440px); } }
-  </style>
-
-  <rect width="1200" height="400" fill="url(#bg)"/>
-  <rect width="1200" height="400" fill="url(#grade)"/>
-  <rect width="1200" height="400" fill="url(#glowL)"/>
-  <rect width="1200" height="400" fill="url(#glowR)"/>
-  <rect class="scan" width="1200" height="40" fill="#F97316" opacity=".035"/>
-  <g>
-    ${flutuantes}
-  </g>
-
-  <g class="sans">
-    <text x="40" y="150" font-size="64" font-weight="800" fill="#ffffff" class="entra" style="animation-delay:.3s">Kevin Richard</text>
-    <text x="42" y="196" font-size="28" font-weight="700" fill="url(#marca)" class="entra" style="animation-delay:.5s">Java Backend Developer</text>
-    <text x="42" y="230" font-size="17" fill="#c9d1d9" class="entra" style="animation-delay:.7s">Spring Boot · JPA/Hibernate · Testes · CI/CD · Cloud</text>
-    <text x="42" y="258" font-size="15" fill="#8b949e" class="entra" style="animation-delay:.9s">4+ anos na Zup (Itaú, 2022–2026) · aberto a oportunidades · Osasco, SP</text>
-
-    <g class="entra" style="animation-delay:1.1s">
-      <rect x="40" y="296" width="170" height="58" rx="10" fill="#0d1117" stroke="#30363d"/>
-      <text x="56" y="322" font-size="22" font-weight="800" fill="#F97316">${regua.praticadas}/${regua.total}</text>
-      <text x="56" y="342" font-size="12" fill="#8b949e">competências de Pleno</text>
-      <rect x="222" y="296" width="170" height="58" rx="10" fill="#0d1117" stroke="#30363d"/>
-      <text x="238" y="322" font-size="22" font-weight="800" fill="#3fb950">${rkf.testes}</text>
-      <text x="238" y="342" font-size="12" fill="#8b949e">testes no RKF (portfólio)</text>
-      <rect x="404" y="296" width="170" height="58" rx="10" fill="#0d1117" stroke="#30363d"/>
-      <text x="420" y="322" font-size="22" font-weight="800" fill="#58a6ff">${ck.mvp.feitos ? `${ck.mvp.feitos}/${ck.mvp.total}` : ck.recentes.length}</text>
-      <text x="420" y="342" font-size="12" fill="#8b949e">${ck.mvp.feitos ? 'entregas do MVP' : 'entregas recentes'}</text>
-    </g>
-  </g>
-
-  <g transform="translate(680 40)">
-    <rect width="480" height="320" rx="12" fill="#0d1117" fill-opacity=".92" stroke="#30363d"/>
-    <rect width="480" height="34" rx="12" fill="#161b22"/>
-    <rect y="22" width="480" height="12" fill="#161b22"/>
-    <circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
-    <text x="240" y="22" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">kevin@dev: ~ — bash</text>
-    <text x="24" y="64" class="mono"><tspan fill="#F97316" font-weight="bold">➜ </tspan><tspan fill="#58a6ff">~ </tspan><tspan class="digita" fill="#e6edf3">kevin --status</tspan></text>
-    <g>
-      ${termo}
-    </g>
-    <g class="ln" style="animation-delay:${atraso}s">
-      <text x="24" y="${yBarra + 4}" class="mono key">pleno</text>
-      <rect x="110" y="${yBarra - 9}" width="290" height="14" rx="7" fill="#21262d"/>
-      <rect x="110" y="${yBarra - 9}" width="${Math.round((290 * pctPleno) / 100)}" height="14" rx="7" fill="url(#prog)" class="enche"/>
-      <text x="410" y="${yBarra + 4}" class="mono or">${pctPleno}%</text>
-    </g>
-    <text x="24" y="${yBarra + 36}" class="mono ln" style="animation-delay:${(Number(atraso) + 0.6).toFixed(2)}s"><tspan fill="#F97316" font-weight="bold">➜ </tspan><tspan fill="#58a6ff">~ </tspan><tspan class="cursor" fill="#e6edf3">▌</tspan></text>
-  </g>
-</svg>
-`;
+  return bannerSvg({ regua, rkf, ck, trilha: p.trilha.slice(0, 3).map(apelido).join(' → ') });
 }
 
 function atualizarTerminal(svg) {
@@ -761,39 +621,19 @@ const classeKevin = /## 🚀 Sobre mim[\s\S]*?```java\n([\s\S]*?)\n```/.exec(rea
 const arquivosSvg = {
   'historia.svg': svg.historia({ testes: rkf.testes, praticadas: regua.praticadas, total: regua.total, foco: apelido(p.foco) }),
   'numeros.svg': svg.numeros([
-    [anoAtual - 2022, 'anos codando', 'desde o Catalisa, em 2022', '#58a6ff'],
-    [totalRepos, 'repositórios', 'de exercícios a projetos reais', '#F97316'],
-    [rkf.testes, 'testes no RKF Bank', 'projeto de portfólio · BUILD SUCCESS ✔', '#3fb950'],
-    [`${regua.praticadas}/${regua.total}`, 'régua Pleno', 'competências praticadas', '#F97316'],
-    [estudos.filter((e) => e.status === 'praticado').length, 'assuntos praticados', `de ${estudos.length} no meu Obsidian`, '#d2a8ff'],
-    [certificacoes, 'certificações', 'Alura · Udemy · AWS · Workover', '#58a6ff'],
+    [anoAtual - 2022, 'anos codando', 'desde o Catalisa, em 2022', '#22D3EE'],
+    [totalRepos, 'repositórios', 'de exercícios a projetos reais', '#A78BFA'],
+    [rkf.testes, 'testes no RKF Bank', 'projeto de portfólio · BUILD SUCCESS ✔', '#3FB950'],
+    [`${regua.praticadas}/${regua.total}`, 'régua Pleno', 'competências praticadas', '#22D3EE'],
+    [estudos.filter((e) => e.status === 'praticado').length, 'assuntos praticados', `de ${estudos.length} no meu Obsidian`, '#A78BFA'],
+    [certificacoes, 'certificações', 'Alura · Udemy · AWS · Workover', '#22D3EE'],
   ]),
   'sobre-mim.svg': svg.ide(classeKevin),
   'divisor.svg': svg.divisor(),
   'chamada.svg': svg.chamada(),
   ...(svgPulso && { 'pulso.svg': svgPulso }),
 };
-const botoes = {
-  // Larguras pensadas para caber 5 botões por linha na coluna do perfil (~830px).
-  'trilhas.svg': ['Trilhas', { icone: '🎮', largura: 128 }],
-  'ao-vivo.svg': ['Ao vivo', { icone: '📡', largura: 132 }],
-  'historia.svg': ['Trajetória', { icone: '🧭', largura: 148 }],
-  'rkf-bank.svg': ['RKF Bank', { icone: '🏦', largura: 150, destaque: true }],
-  'barbearia.svg': ['Barbearia', { icone: '✂️', largura: 156, destaque: true }],
-  'projetos.svg': ['Projetos', { icone: '🗂️', largura: 138 }],
-  'pleno.svg': ['Pleno', { icone: '📈', largura: 112 }],
-  'roadmap.svg': ['Roadmap', { icone: '🎯', largura: 142 }],
-  'stack.svg': ['Stack', { icone: '🛠️', largura: 118 }],
-  'perguntas.svg': ['Perguntas', { icone: '💬', largura: 148 }],
-  'formacao.svg': ['Formação', { icone: '🎓', largura: 146 }],
-  'trilha-recrutador.svg': ['Sou recrutador(a) e tenho 1 minuto', { icone: '💼', largura: 400, destaque: true, sub: 'Quem sou, melhor projeto, stack e contato' }],
-  'trilha-dev.svg': ['Sou dev e quero ver código', { icone: '👩‍💻', largura: 400, cor: '#58a6ff', sub: 'Roteiro de leitura do mais simples ao mais completo' }],
-  'trilha-iniciante.svg': ['Também estou começando na área', { icone: '🌱', largura: 400, cor: '#3fb950', sub: 'O caminho que funcionou para mim' }],
-  'ver-codigo.svg': ['Ver código', { icone: '📂', largura: 170, cor: '#58a6ff' }],
-  'ler-readme.svg': ['Ler o README', { icone: '📖', largura: 190 }],
-  'linkedin.svg': ['Chamar no LinkedIn', { icone: '📩', largura: 240, destaque: true }],
-  'email.svg': ['Enviar e-mail', { icone: '✉️', largura: 190, cor: '#ff7b72' }],
-};
+const botoes = svg.BOTOES; // lista única em scripts/svgs.mjs
 
 const mudancas = [
   escrever(arquivoReadme, readme) && 'README.md',

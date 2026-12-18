@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-6A1B9A?style=for-the-badge" alt="Sumário do caderno"/></a>
+<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-8B5CF6?style=for-the-badge" alt="Sumário do caderno"/></a>
 
 <img src="../assets/caderno/pagina-quiz.svg" width="100%" alt="Página 4 de 5: Quiz e flashcards"/>
 
-<p align="center"><sub><a href="02-regua-junior-pleno.md">← anterior</a> · <b>Página 4 de 5</b> · <a href="04-caderno-completo.md">próxima →</a></sub></p>
+<p align="center"><a href="02-regua-junior-pleno.md"><b>← anterior</b></a> · <b>▰▰▰▰▱ Página 4 de 5</b> · <a href="04-caderno-completo.md"><b>próxima →</b></a></p>
 
 </div>
 
@@ -206,6 +206,6 @@ Um relatório paginado de vendas e um sumário por vendedor, os dois com JPQL. C
 
 🙋 **Faltou uma pergunta?** [Pergunte ao Kevin](https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20) ou veja as respostas de entrevista no [caderno completo](04-caderno-completo.md#-pergunte-ao-kevin).
 
-<p align="center"><sub><a href="02-regua-junior-pleno.md">← anterior</a> · <b>Página 4 de 5</b> · <a href="04-caderno-completo.md">próxima: O caderno completo →</a></sub></p>
+<p align="center"><a href="02-regua-junior-pleno.md"><b>← anterior</b></a> · <b>▰▰▰▰▱ Página 4 de 5</b> · <a href="04-caderno-completo.md"><b>próxima: O caderno completo →</b></a></p>
 
 </div>

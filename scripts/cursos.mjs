@@ -1,37 +1,197 @@
 // Como executar: não roda sozinho; é importado por scripts/atualizar-readme.mjs (node scripts/atualizar-readme.mjs).
 // Rodado por: Action "Atualizar README", via atualizar-readme.mjs.
-// Bloco AUTO:cursos do README: um painel por curso começado (selos, caminho dos capítulos e tabela) e a fila dos
-// cursos matriculados que ainda não comecei. Os dados vêm de cursos.json, mantido pela tarefa agendada
-// "progresso-dos-cursos" do Claude (lê a plataforma no Chrome), então nenhum curso novo precisa de código novo.
+// Bloco AUTO:cursos do README: a "Trilha de estudos" (SVG animado, assets/trilha-de-estudos.svg e a versão clara), um
+// painel por curso começado (selos e tabela de capítulos recolhida) e a fila dos cursos matriculados agrupada por tema.
+// Os dados vêm de cursos.json, mantido pela tarefa agendada "progresso-dos-cursos" do Claude (lê a plataforma no Chrome),
+// então nenhum curso novo precisa de código novo: basta o campo "tema" em naFila (Arquitetura, Mensageria, Cloud e DevOps, IA, Spring).
+import path from 'node:path';
+import { RAIZ, escrever, xml } from './lib.mjs';
+import { ESCURO, CLARO, SANS, finalizar } from './tema.mjs';
+
 const NUMEROS = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳';
+
+// Ordem e ícone dos temas da fila. Tema novo em cursos.json entra no fim, com 📚.
+const TEMAS = [
+  ['Arquitetura', '🏛️'], ['Mensageria', '📨'], ['Cloud e DevOps', '☁️'], ['IA', '🤖'], ['Spring', '🌱'],
+];
+const iconeTema = (t) => TEMAS.find(([n]) => n === t)?.[1] ?? '📚';
 
 // shields.io: hífen e sublinhado se escrevem dobrados; o resto vai codificado.
 const selo = (rotulo, valor, cor) =>
-  `<img src="https://img.shields.io/badge/${[rotulo, valor].map((t) => encodeURIComponent(t.replace(/-/g, '--').replace(/_/g, '__'))).join('-')}-${cor}?style=for-the-badge"/>`;
+  `<img src="https://img.shields.io/badge/${[rotulo, valor].map((t) => encodeURIComponent(t.replace(/-/g, '--').replace(/_/g, '__'))).join('-')}-${cor}?style=for-the-badge&labelColor=161B22" alt="${xml(`${rotulo}: ${valor}`)}"/>`;
 
 const status = (c) => (c.feitas >= c.total ? '✅' : c.feitas > 0 ? '🔄' : '📅');
-// Quebra o nome em linhas de ~18 caracteres para as caixas do diagrama não ficarem largas demais.
-const quebrado = (nome) =>
-  nome.split(' ').reduce((linhas, palavra) => {
-    const ultima = linhas.at(-1);
-    if (ultima && `${ultima} ${palavra}`.length <= 18) linhas[linhas.length - 1] = `${ultima} ${palavra}`;
-    else linhas.push(palavra);
-    return linhas;
-  }, []).join('<br/>');
+const estado = (c) => (c.feitas >= c.total ? 'concluído' : c.feitas > 0 ? 'em andamento' : 'a começar');
+
+// Quebra o texto em até `max` linhas de no máximo `largura` caracteres (o SVG não quebra linha sozinho).
+function quebrar(texto, largura, max) {
+  const linhas = [''];
+  for (const palavra of String(texto).split(' ')) {
+    const atual = linhas[linhas.length - 1];
+    if ((atual + ' ' + palavra).trim().length <= largura) linhas[linhas.length - 1] = (atual + ' ' + palavra).trim();
+    else if (linhas.length < max) linhas.push(palavra);
+    else { linhas[linhas.length - 1] = `${atual.slice(0, largura - 1)}…`; break; }
+  }
+  return linhas;
+}
+
+/** Cursos da fila agrupados por tema, na ordem de TEMAS. Inclui o curso em andamento sem capítulos (ex.: Spring Boot Expert). */
+function porTema(dados) {
+  const grupos = new Map(TEMAS.map(([n]) => [n, []]));
+  const add = (tema, item) => {
+    const t = tema || 'Outros';
+    if (!grupos.has(t)) grupos.set(t, []);
+    grupos.get(t).push(item);
+  };
+  for (const c of dados?.cursos ?? []) if (!(c.capitulos ?? []).length) add(c.tema, { nome: c.nome, estado: 'andamento', pct: c.progresso, plataforma: c.plataforma, url: c.url });
+  for (const c of dados?.naFila ?? []) add(c.tema, { nome: c.nome, estado: 'fila', plataforma: c.plataforma, url: c.url, aulas: c.aulas });
+  return [...grupos].filter(([, itens]) => itens.length);
+}
+
+// ---------- 🗺️ trilha de estudos (SVG animado) ----------
+
+/**
+ * Mapa em serpentina: a primeira linha é o curso atual, capítulo a capítulo (o caminho se desenha até onde parei);
+ * a segunda linha são as próximas paradas, uma estação por tema. `T` = ESCURO ou CLARO (tema.mjs).
+ */
+export function svgTrilha(dados, T = ESCURO) {
+  const W = 1200;
+  const curso = (dados?.cursos ?? []).find((c) => (c.capitulos ?? []).length && c.progresso > 0) ?? (dados?.cursos ?? []).find((c) => (c.capitulos ?? []).length);
+  const caps = curso?.capitulos ?? [];
+  const temas = porTema(dados);
+  const concluidos = dados?.concluidos ?? [];
+
+  // --- linha 1: capítulos do curso atual ---
+  const Y1 = 118;
+  const margem = 110;
+  const xs = caps.map((_, i) => (caps.length === 1 ? W / 2 : margem + (i * (W - 2 * margem)) / (caps.length - 1)));
+  const atual = Math.max(0, caps.findIndex((c) => c.feitas < c.total)); // primeiro capítulo ainda não concluído
+  const emAndamento = caps[atual] && caps[atual].feitas < caps[atual].total;
+  const xAtual = xs[atual] ?? margem;
+  const estacoes = caps.map((c, i) => {
+    const x = xs[i];
+    const feito = c.feitas >= c.total;
+    const agora = i === atual && emAndamento;
+    const cor = feito ? T.verde : agora ? T.violeta : T.apagado;
+    const nome = quebrar(c.nome, 24, 3);
+    const miolo = feito
+      ? `<path d="M-6 0.5 L-2 5 L7 -5" fill="none" stroke="${T.fundo}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`
+      : `<text y="5" text-anchor="middle" style="font: 700 14px ${SANS}" fill="${agora ? T.fundo : T.texto}">${i + 1}</text>`;
+    return `  <g class="pop" style="animation-delay:${(0.3 + i * 0.25).toFixed(2)}s">
+    ${agora ? `<circle class="onda" cx="${x}" cy="${Y1}" r="16" fill="none" stroke="${T.violeta}" stroke-width="2"/>` : ''}
+    <circle cx="${x}" cy="${Y1}" r="16" fill="${feito || agora ? cor : T.cartao}" stroke="${cor}" stroke-width="2.5"${!feito && !agora ? ' stroke-dasharray="4 3"' : ''}/>
+    <g transform="translate(${x} ${Y1})">${miolo}</g>
+    ${nome.map((l, k) => `<text x="${x}" y="${Y1 + 42 + k * 15}" text-anchor="middle" style="font: 600 12.5px ${SANS}" fill="${T.texto}">${xml(l)}</text>`).join('\n    ')}
+    <text x="${x}" y="${Y1 + 42 + nome.length * 15 + 4}" text-anchor="middle" style="font: 500 12px ${SANS}" fill="${agora ? T.violeta : T.apagado}">${status(c)} ${c.feitas}/${c.total} aulas${agora ? ' · agora' : ''}</text>
+  </g>`;
+  }).join('\n');
+  const alturaLabels = 42 + 3 * 15 + 24; // espaço máximo dos rótulos dos capítulos
+
+  // --- linha 2: próximas paradas por tema ---
+  const Ymid = Y1 + alturaLabels + 18;
+  const Y2 = Ymid + 52;
+  const k = Math.max(temas.length, 1);
+  const GAP = 12;
+  const largCard = (W - 32 - (k - 1) * GAP) / k;
+  const xt = temas.map((_, i) => 16 + i * (largCard + GAP) + largCard / 2);
+  const linhasDoTema = (itens) => itens.map((it) => ({ it, linhas: quebrar(it.nome, Math.max(18, Math.floor(largCard / 7.1)), 2) }));
+  const alturas = temas.map(([, itens]) => 50 + linhasDoTema(itens).reduce((s, { linhas }) => s + linhas.length * 14 + 6, 0) + 8);
+  const altCard = Math.max(...alturas, 90);
+  const cards = temas.map(([tema, itens], i) => {
+    const x = 16 + i * (largCard + GAP);
+    let y = Y2 + 40;
+    const corpo = linhasDoTema(itens).map(({ it, linhas }) => {
+      const glifo = it.estado === 'andamento' ? '🔄' : '▫️';
+      const sufixo = it.estado === 'andamento' ? ` · ${it.pct}%` : '';
+      const txt = linhas.map((l, j) => `<text x="${x + (j ? 32 : 14)}" y="${y + 46 + j * 14}" style="font: 400 11.5px ${SANS}" fill="${T.texto}">${j ? '' : `${glifo} `}${xml(l)}${j === linhas.length - 1 ? xml(sufixo) : ''}</text>`).join('\n      ');
+      y += linhas.length * 14 + 6;
+      return txt;
+    }).join('\n      ');
+    return `  <g class="sobe" style="animation-delay:${(2.2 + i * 0.2).toFixed(2)}s">
+    <rect x="${x}" y="${Y2 + 40}" width="${largCard}" height="${altCard}" rx="12" fill="${T.cartao}" stroke="${T.borda}"/>
+    <text x="${x + 14}" y="${Y2 + 66}" style="font: 800 14px ${SANS}" fill="${T.texto}">${xml(tema)}</text>
+    <text x="${x + largCard - 14}" y="${Y2 + 66}" text-anchor="end" style="font: 700 12px ${SANS}" fill="${T.ciano}">${itens.length} ${itens.length === 1 ? 'curso' : 'cursos'}</text>
+      ${corpo}
+  </g>`;
+  }).join('\n');
+  const estacoesTema = temas.map(([tema], i) => `  <g class="pop" style="animation-delay:${(2 + i * 0.2).toFixed(2)}s">
+    <circle cx="${xt[i]}" cy="${Y2}" r="17" fill="${T.cartao}" stroke="${T.ciano}" stroke-width="2.5"/>
+    <text x="${xt[i]}" y="${Y2 + 6}" text-anchor="middle" style="font: 17px ${SANS}">${iconeTema(tema)}</text>
+  </g>`).join('\n');
+
+  const yFim = Y2 + 40 + altCard + 14;
+  const H = concluidos.length ? yFim + 40 : yFim + 6;
+  const faixaConcluidos = concluidos.length
+    ? `  <g class="sobe" style="animation-delay:3.4s">
+    <rect x="16" y="${yFim}" width="${W - 32}" height="30" rx="15" fill="${T.cartao}" stroke="${T.verde}" stroke-opacity=".6"/>
+    <text x="34" y="${yFim + 20}" style="font: 700 12.5px ${SANS}" fill="${T.verde}">✅ Concluídos</text>
+    <text x="140" y="${yFim + 20}" style="font: 400 12.5px ${SANS}" fill="${T.texto}">${xml(concluidos.map((c) => c.nome).join(' · '))}</text>
+  </g>`
+    : '';
+
+  // --- caminhos ---
+  const x0 = xs[0] ?? margem;
+  const xUlt = xs.at(-1) ?? W - margem;
+  const xt0 = xt[0] ?? 128;
+  const conector = `M ${xUlt} ${Y1} H ${W - 34} Q ${W - 14} ${Y1} ${W - 14} ${Y1 + 20} V ${Ymid - 20} Q ${W - 14} ${Ymid} ${W - 34} ${Ymid} H ${xt0 + 20} Q ${xt0} ${Ymid} ${xt0} ${Ymid + 20} V ${Y2}`;
+  const linhaTemas = temas.length > 1 ? `M ${xt0} ${Y2} H ${xt.at(-1)}` : '';
+  const caminhos = `${caps.length ? `<path d="M ${x0} ${Y1} H ${xUlt}" fill="none" stroke="${T.borda}" stroke-width="6" stroke-linecap="round"/>
+  <path class="desenha" d="M ${x0} ${Y1} H ${Math.max(xAtual, x0 + 1)}" pathLength="100" fill="none" stroke="url(#cre)" stroke-width="6" stroke-linecap="round"/>
+  <path d="${conector}" fill="none" stroke="${T.borda}" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round" class="aparece"/>` : ''}
+  ${linhaTemas ? `<path d="${linhaTemas}" fill="none" stroke="${T.borda}" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round" class="aparece"/>` : ''}`;
+
+  // --- texto de acessibilidade (o mesmo conteúdo, em palavras) ---
+  const resumoCaps = caps.length
+    ? `${curso.nome} (${curso.plataforma}), ${curso.progresso}%: ${caps.map((c, i) => `capítulo ${i + 1}, ${c.nome}, ${estado(c)} (${c.feitas} de ${c.total} aulas)`).join('; ')}.`
+    : 'Nenhum curso com capítulos em andamento.';
+  const resumoTemas = temas.map(([t, itens]) => `${t}: ${itens.map((i) => i.nome + (i.estado === 'andamento' ? ` (${i.pct}%)` : '')).join(', ')}`).join('. ');
+  const resumoOk = concluidos.length ? ` Concluídos: ${concluidos.map((c) => c.nome).join(', ')}.` : '';
+  const rotulo = `Trilha de estudos. ${resumoCaps} Próximas paradas por tema. ${resumoTemas}.${resumoOk}`;
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${xml(rotulo)}">
+  <!-- Gerado por scripts/cursos.mjs a partir de cursos.json. Não edite à mão. -->
+  <defs>
+    <linearGradient id="cre" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${W}" y2="0"><stop offset="0" stop-color="${T.ciano}"/><stop offset="1" stop-color="${T.violetaFill}"/></linearGradient>
+  </defs>
+  <style>
+    .desenha { stroke-dasharray: 100; stroke-dashoffset: 100; animation: desenha 2.6s cubic-bezier(.4,0,.2,1) .3s forwards; }
+    @keyframes desenha { to { stroke-dashoffset: 0; } }
+    .aparece { opacity: 0; animation: aparece 1s ease-out 2s forwards; }
+    @keyframes aparece { to { opacity: 1; } }
+    .pop { opacity: 0; animation: pop .5s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes pop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .sobe { opacity: 0; animation: pop .6s cubic-bezier(.2,.8,.2,1) forwards; }
+    .onda { transform-box: fill-box; transform-origin: center; animation: onda 2.2s ease-out infinite; }
+    @keyframes onda { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(1.9); opacity: 0; } }
+  </style>
+  <rect width="${W}" height="${H}" rx="16" fill="${T.fundo}" stroke="${T.borda}"/>
+  <text x="24" y="34" style="font: 800 18px ${SANS}" fill="${T.texto}">🗺️ Trilha de estudos</text>
+  <text x="${W - 24}" y="34" text-anchor="end" style="font: 400 12.5px ${SANS}" fill="${T.apagado}">${caps.length ? `${xml(curso.nome)} · ${curso.progresso}% · ` : ''}✅ concluído · 🔄 agora · 📅 a começar</text>
+  ${caminhos}
+${estacoes}
+  <text x="${xt0 + 28}" y="${Ymid - 8}" style="font: 700 11.5px ${SANS}; letter-spacing: 1.2px" fill="${T.ciano}">PRÓXIMAS PARADAS, POR TEMA</text>
+${estacoesTema}
+${cards}
+${faixaConcluidos}
+</svg>
+`;
+  return finalizar(svg);
+}
+
+// ---------- painel do curso e fila ----------
 
 function painel(curso) {
   const caps = curso.capitulos ?? [];
   const concluidos = caps.filter((c) => c.feitas >= c.total).length;
   const selos = [
-    selo('progresso', `${curso.progresso}%`, 'F97316'),
-    caps.length && selo('capítulos concluídos', `${concluidos} de ${caps.length}`, '3fb950'),
-    curso.desafios?.total && selo('desafios entregues', `${curso.desafios.feitos} de ${curso.desafios.total}`, '58a6ff'),
+    selo('progresso', `${curso.progresso}%`, '22D3EE'),
+    caps.length && selo('capítulos concluídos', `${concluidos} de ${caps.length}`, '3FB950'),
+    curso.desafios?.total && selo('desafios entregues', `${curso.desafios.feitos} de ${curso.desafios.total}`, '8B5CF6'),
   ].filter(Boolean);
-  const nos = caps.map((c, i) => `C${i + 1}["${NUMEROS[i] ?? i + 1} ${quebrado(c.nome.replace(/"/g, "'"))}<br/>${status(c)} ${c.feitas}/${c.total}"]`);
-  const estilos = caps
-    .map((c, i) => (c.feitas >= c.total ? `    style C${i + 1} fill:#1f6f3f,color:#fff` : c.feitas > 0 ? `    style C${i + 1} fill:#9a6700,color:#fff` : null))
-    .filter(Boolean);
-  const tabela = caps.map((c, i) => `| ${i + 1} | ${c.nome} | ${c.feitas}/${c.total} | ${c.duracao ?? ''} | ${status(c)} | ${c.entrega ?? ''} |`);
+  const tabela = caps.map((c, i) => `| ${i + 1} | ${c.nome} | ${c.feitas}/${c.total} | ${c.duracao ?? ''} | ${status(c)} ${estado(c)} | ${c.entrega ?? ''} |`);
+  const textoCaps = caps.length
+    ? `<sub>${caps.map((c, i) => `${NUMEROS[i] ?? i + 1} ${c.nome} ${status(c)} ${c.feitas}/${c.total}`).join(' · ')}</sub>\n`
+    : '';
   return `#### ${curso.progresso >= 100 ? '✅' : '☕'} [${curso.nome}](${curso.url}) · ${curso.plataforma}
 
 <div align="center">
@@ -40,25 +200,55 @@ ${selos.join('\n')}
 
 </div>
 ${caps.length ? `
-\`\`\`mermaid
-%%{init: {"flowchart": {"htmlLabels": false}}}%%
-flowchart TB
-    ${nos.join(' --> ')}
-${estilos.join('\n')}
-\`\`\`
+${textoCaps}
+<details>
+<summary><b>Ver capítulos em tabela</b> · acessível para leitor de tela</summary>
+<br/>
 
 | # | Capítulo | Aulas | Duração | Status | O que entreguei |
 |:-:|---|:-:|:-:|:-:|---|
 ${tabela.join('\n')}
-` : ''}
-<sub>${curso.aulas.feitas} de ${curso.aulas.total} aulas assistidas</sub>`;
+
+</details>
+` : ''}${curso.aulas ? `
+<sub>${curso.aulas.feitas} de ${curso.aulas.total} aulas assistidas</sub>` : ''}`;
 }
 
+const itemFila = (c) => {
+  const nome = c.url ? `[${c.nome}](${c.url})` : c.nome;
+  const detalhe = [c.plataforma, c.aulas ? `${c.aulas} aulas` : null].filter(Boolean).join(', ');
+  return `${nome}${detalhe ? ` (${detalhe})` : ''}`;
+};
+
 export function blocoCursos(dados) {
+  // A trilha animada e a versão clara: o README escolhe pelo tema do visitante (<picture>).
+  escrever(path.join(RAIZ, 'assets', 'trilha-de-estudos.svg'), svgTrilha(dados, ESCURO));
+  escrever(path.join(RAIZ, 'assets', 'trilha-de-estudos-claro.svg'), svgTrilha(dados, CLARO));
   const cursos = (dados?.cursos ?? []).filter((c) => c.progresso > 0);
-  const partes = cursos.length ? cursos.map(painel) : ['<sub>Nenhum curso em andamento agora.</sub>'];
+  const comCapitulos = cursos.filter((c) => (c.capitulos ?? []).length);
+  const atual = comCapitulos[0];
+  const temas = porTema(dados);
+  const altTrilha = `Trilha de estudos animada. ${atual ? `Curso atual: ${atual.nome}, ${atual.progresso}%, ${atual.capitulos.filter((c) => c.feitas >= c.total).length} de ${atual.capitulos.length} capítulos concluídos. ` : ''}Próximas paradas por tema: ${temas.map(([t, itens]) => `${t} (${itens.length})`).join(', ')}. O mesmo conteúdo está em texto logo abaixo.`;
+  const imagem = `<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/trilha-de-estudos-claro.svg"/>
+  <img src="assets/trilha-de-estudos.svg" width="100%" alt="${xml(altTrilha)}"/>
+</picture>
+</div>`;
+  const partes = [imagem, ...(comCapitulos.length ? comCapitulos.map(painel) : ['<sub>Nenhum curso com capítulos em andamento agora.</sub>'])];
+  // Cursos em andamento sem capítulos cadastrados (ex.: Spring Boot Expert, 17%) entram em uma linha só.
+  const soProgresso = cursos.filter((c) => !(c.capitulos ?? []).length);
+  if (soProgresso.length) partes.push(`**🔄 Também em andamento:** ${soProgresso.map((c) => `${c.url ? `[${c.nome}](${c.url})` : c.nome} (${c.plataforma}, ${c.progresso}%)`).join(' · ')}`);
   const fila = dados?.naFila ?? [];
-  if (fila.length) partes.push(`**📌 Na fila (matriculado, ainda não comecei):** ${fila.map((c) => `[${c.nome}](${c.url}) (${c.aulas} aulas)`).join(' · ')}`);
+  if (fila.length) {
+    const grupos = new Map();
+    for (const c of fila) grupos.set(c.tema || 'Outros', [...(grupos.get(c.tema || 'Outros') ?? []), c]);
+    const ordem = [...TEMAS.map(([n]) => n), ...[...grupos.keys()].filter((n) => !TEMAS.some(([t]) => t === n))];
+    const linhas = ordem.filter((t) => grupos.has(t)).map((t) => `- ${iconeTema(t)} **${t}:** ${grupos.get(t).map(itemFila).join(' · ')}`);
+    partes.push(`**📌 Na fila, por tema (matriculado, ainda não comecei):**\n\n${linhas.join('\n')}`);
+  }
+  const ok = dados?.concluidos ?? [];
+  if (ok.length) partes.push(`**✅ Concluídos:** ${ok.map((c) => c.nome).join(' · ')}`);
   partes.push(`<sub>🤖 Progresso lido da plataforma do curso pela minha automação em ${dados?.atualizado ?? '—'}.</sub>`);
   return partes.join('\n\n');
 }
