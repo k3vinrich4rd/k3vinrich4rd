@@ -184,8 +184,8 @@ function painel(curso) {
   const caps = curso.capitulos ?? [];
   const concluidos = caps.filter((c) => c.feitas >= c.total).length;
   const selos = [
-    selo('progresso', `${curso.progresso}%`, '22D3EE'),
-    caps.length && selo('capítulos concluídos', `${concluidos} de ${caps.length}`, '3FB950'),
+    selo('progresso', `${curso.progresso}%`, '0E7490'),
+    caps.length && selo('capítulos concluídos', `${concluidos} de ${caps.length}`, '1A7F37'),
     curso.desafios?.total && selo('desafios entregues', `${curso.desafios.feitos} de ${curso.desafios.total}`, '0B63B5'),
   ].filter(Boolean);
   const tabela = caps.map((c, i) => `| ${i + 1} | ${c.nome} | ${c.feitas}/${c.total} | ${c.duracao ?? ''} | ${status(c)} ${estado(c)} | ${c.entrega ?? ''} |`);

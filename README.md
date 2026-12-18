@@ -156,8 +156,8 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/progresso-63%25-22D3EE?style=for-the-badge&labelColor=161B22" alt="progresso: 63%"/>
-<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-3FB950?style=for-the-badge&labelColor=161B22" alt="capítulos concluídos: 4 de 6"/>
+<img src="https://img.shields.io/badge/progresso-63%25-0E7490?style=for-the-badge&labelColor=161B22" alt="progresso: 63%"/>
+<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-1A7F37?style=for-the-badge&labelColor=161B22" alt="capítulos concluídos: 4 de 6"/>
 <img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-0B63B5?style=for-the-badge&labelColor=161B22" alt="desafios entregues: 4 de 5"/>
 
 </div>

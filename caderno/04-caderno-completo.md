@@ -838,7 +838,7 @@ sequenceDiagram
 <img src="https://img.shields.io/badge/PostgreSQL-EXCLUDE%20gist-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Testcontainers-Postgres%20real-2496ED?style=flat-square&logo=testcontainers&logoColor=white"/>
 <img src="https://img.shields.io/badge/Next.js-frontend%20com%20IA-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/erros-RFC%209457-8b949e?style=flat-square"/>
+<img src="https://img.shields.io/badge/erros-RFC%209457-59636E?style=flat-square"/>
 <br/>
 <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/k3vinrich4rd/barbearia-altas-horas/backend-ci.yml?branch=main&style=flat-square&label=CI%20Barbearia&logo=githubactions&logoColor=white"/></a>
 <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/commits/develop"><img src="https://img.shields.io/github/last-commit/k3vinrich4rd/barbearia-altas-horas/develop?style=flat-square&label=%C3%BAltimo%20commit&color=0B63B5"/></a>
@@ -3480,23 +3480,23 @@ flowchart LR
 <p align="center"><img src="https://img.shields.io/badge/63%25-0E7490?style=for-the-badge" alt="63%"/><br/><img src="../assets/metas/java.svg" width="100%" alt="Barra de progresso de Java"/></p>
 
 <img src="https://img.shields.io/badge/63%25-0E7490?style=flat-square" alt="63%"/> <a href="https://devsuperior.club/courses/5/lessons?lessonId=248">Java Spring Professional</a> · DevSuperior<br/><sub>atualizado em 05/12/2026</sub><br/><sub>📚 4/5 capítulos fechados</sub><br/><sub>✅ Componentes e injeção de dependência <code>14/14</code></sub><br/><sub>✅ Modelo de domínio e ORM <code>15/15</code></sub><br/><sub>✅ API REST, camadas, CRUD, exceções, validações <code>23/23</code></sub><br/><sub>✅ JPA, consultas SQL e JPQL <code>38/38</code></sub><br/><sub>⬜ Login e controle de acesso <code>0/34</code></sub><br/><sub>⬜ Homologação e implantação com CI/CD (opcional) <code>0/18</code></sub><br/><br/>
-<img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=flat-square" alt="a atualizar"/> Java Spring Expert · DevSuperior
+<img src="https://img.shields.io/badge/a%20atualizar-59636E?style=flat-square" alt="a atualizar"/> Java Spring Expert · DevSuperior
 
 </td>
 <td valign="top" width="33%">
 
 <h3 align="center">☁️ AWS</h3>
-<p align="center"><img src="https://img.shields.io/badge/0%25-8b949e?style=for-the-badge" alt="0%"/><br/><img src="../assets/metas/aws.svg" width="100%" alt="Barra de progresso de AWS"/></p>
+<p align="center"><img src="https://img.shields.io/badge/0%25-59636E?style=for-the-badge" alt="0%"/><br/><img src="../assets/metas/aws.svg" width="100%" alt="Barra de progresso de AWS"/></p>
 
-<img src="https://img.shields.io/badge/0%25-8b949e?style=flat-square" alt="0%"/> <a href="https://www.udemy.com/course/aws-na-pratica/learn/lecture/23121466?start=75#overview">AWS na Prática</a> · Udemy<br/><sub>atualizado em 04/11/2026</sub>
+<img src="https://img.shields.io/badge/0%25-59636E?style=flat-square" alt="0%"/> <a href="https://www.udemy.com/course/aws-na-pratica/learn/lecture/23121466?start=75#overview">AWS na Prática</a> · Udemy<br/><sub>atualizado em 04/11/2026</sub>
 
 </td>
 <td valign="top" width="33%">
 
 <h3 align="center">🤖 IA</h3>
-<p align="center"><img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=for-the-badge" alt="a atualizar"/><br/><img src="../assets/metas/ia.svg" width="100%" alt="Barra de progresso de IA"/></p>
+<p align="center"><img src="https://img.shields.io/badge/a%20atualizar-59636E?style=for-the-badge" alt="a atualizar"/><br/><img src="../assets/metas/ia.svg" width="100%" alt="Barra de progresso de IA"/></p>
 
-<img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=flat-square" alt="a atualizar"/> <a href="https://www.udemy.com/course/inteligencia-artificial-para-iniciantes/">Formação Inteligência Artificial: Do Zero ao Avançado (2026)</a> · Udemy
+<img src="https://img.shields.io/badge/a%20atualizar-59636E?style=flat-square" alt="a atualizar"/> <a href="https://www.udemy.com/course/inteligencia-artificial-para-iniciantes/">Formação Inteligência Artificial: Do Zero ao Avançado (2026)</a> · Udemy
 
 </td>
 </tr>
