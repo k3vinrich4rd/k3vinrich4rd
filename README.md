@@ -235,16 +235,16 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 🔧 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`2e6c0c2`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/2e6c0c2694987dd7de898745ccc9c43ffb4ef771) chore(agentes): lições e checklists herdados do time do Grok | há 22 min |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`930ff74`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/930ff748851c706d5f7886e641a8a125811c15da) fix(painel): reserva a altura do calendário e da página enquanto a sessã | há 2 h |
-| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 7 dias |
-| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 7 dias |
+| 🔧 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`2e6c0c2`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/2e6c0c2694987dd7de898745ccc9c43ffb4ef771) chore(agentes): lições e checklists herdados do time do Grok | há 5 h |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`930ff74`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/930ff748851c706d5f7886e641a8a125811c15da) fix(painel): reserva a altura do calendário e da página enquanto a sessã | há 7 h |
+| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 8 dias |
+| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 8 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 15 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 17/12 às 22:41</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 18/12 às 03:28</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
