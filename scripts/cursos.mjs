@@ -115,7 +115,7 @@ export function svgTrilha(dados, T = ESCURO) {
   </g>`;
   }).join('\n');
   const estacoesTema = temas.map(([tema], i) => `  <g class="pop" style="animation-delay:${(2 + i * 0.2).toFixed(2)}s">
-    <circle cx="${xt[i]}" cy="${Y2}" r="17" fill="${T.cartao}" stroke="${T.ciano}" stroke-width="2.5"/>
+    <circle cx="${xt[i]}" cy="${Y2}" r="17" fill="${T.fundo === '#FFFFFF' ? '#161B22' : T.cartao}" stroke="${T.ciano}" stroke-width="2.5"/>
     <text x="${xt[i]}" y="${Y2 + 6}" text-anchor="middle" style="font: 17px ${SANS}">${iconeTema(tema)}</text>
   </g>`).join('\n');
 

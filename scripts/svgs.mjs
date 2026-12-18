@@ -3,7 +3,7 @@
 // SVGs animados do README (história, números, botões, IDE, divisor e chamada final).
 // Tudo é gerado a partir do progresso.json, para continuar se atualizando sozinho.
 // O GitHub mostra SVG como imagem: animação CSS funciona, clique só no <a> ou <summary> em volta.
-import { xml } from './lib.mjs';
+import { xml, semDemo } from './lib.mjs';
 import { ESCURO as C, SANS, MONO, assinatura, texturaTech, finalizar } from './tema.mjs';
 
 // Paleta "cara de tech": verde Spring + azul Docker (Java laranja só em detalhes) sobre o cinza-carvão do GitHub escuro (scripts/tema.mjs).
@@ -406,7 +406,7 @@ export function competencias(itens) {
     const x = 16 + (n % COLUNAS) * (W + GAP);
     const y = TOPO + Math.floor(n / COLUNAS) * (H + GAP);
     const icone = ICONES_COMPETENCIA.find(([re]) => re.test(item.nome))?.[1] ?? '⭐';
-    const evidencia = (item.evidencia || (item.status === 'planejada' ? 'próximo ciclo' : 'em andamento'))
+    const evidencia = (semDemo(item.evidencia) || (item.status === 'planejada' ? 'próximo ciclo' : 'em andamento'))
       .replace(/`/g, '').split(' · ')[0].replace(/\s*\(.*$/, '');
     const nome = quebrar(item.nome, 34, 2);
     const c = cor[item.status] ?? APAGADO;

@@ -11,7 +11,7 @@
 
 <div align="center">
 
-<a href="https://github.com/k3vinrich4rd"><img src="https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20Voltar%20ao%20perfil-k3vinrich4rd-22D3EE?style=for-the-badge&logo=github" alt="Voltar ao perfil"/></a>
+<a href="https://github.com/k3vinrich4rd"><img src="https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20Voltar%20ao%20perfil-k3vinrich4rd-0E7490?style=for-the-badge&logo=github" alt="Voltar ao perfil"/></a>
 
 # 📓 Caderno de estudos do Kevin
 
@@ -41,7 +41,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 - 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
 - 📧 **E-mail:** [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
-  - **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (`Idempotency-Key`), lock otimista (`@Version`) e **350+ testes** automatizados.
+  - **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** (banco em migração): idempotência (`Idempotency-Key`), lock otimista (`@Version`) e **360 testes** automatizados.
   - **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** (beta, 🔄 em migração do banco para o Neon): Spring Modulith, constraint `EXCLUDE` no PostgreSQL contra horário duplicado e **1.000+ testes**.
   - **4+ anos em produção** (2022–2026), num squad que atendia o Itaú, com code review, CI/CD e testes no dia a dia.
   - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
@@ -64,7 +64,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 </p>
 
 <p align="center">
-  <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?title=Convite%20para%20entrevista&body=Ol%C3%A1%2C%20Kevin%21%20Sou%20%5Bseu%20nome%5D%2C%20da%20%5Bempresa%5D.%20Gostaria%20de%20conversar%20sobre%20a%20vaga%20%5Bt%C3%ADtulo%20e%20link%5D.%0A%0AModelo%3A%20%5Bremoto%20%2F%20h%C3%ADbrido%20%2F%20presencial%5D%0AMelhor%20dia%20e%20hor%C3%A1rio%3A%20%5B%20%20%20%5D%0AContato%20preferido%3A%20%5BLinkedIn%20%2F%20e-mail%5D%0A%0A%28Esta%20issue%20%C3%A9%20p%C3%BAblica%3A%20n%C3%A3o%20coloque%20telefone%20nem%20dados%20pessoais%20aqui%3B%20combinamos%20o%20contato%20por%20LinkedIn%20ou%20e-mail.%29"><img src="https://img.shields.io/badge/%F0%9F%93%A8%20Convidar%20para%20entrevista-abre%20uma%20issue%20pronta-22D3EE?style=for-the-badge" alt="Convidar para entrevista: abre uma issue já preenchida"/></a><br/>
+  <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?title=Convite%20para%20entrevista&body=Ol%C3%A1%2C%20Kevin%21%20Sou%20%5Bseu%20nome%5D%2C%20da%20%5Bempresa%5D.%20Gostaria%20de%20conversar%20sobre%20a%20vaga%20%5Bt%C3%ADtulo%20e%20link%5D.%0A%0AModelo%3A%20%5Bremoto%20%2F%20h%C3%ADbrido%20%2F%20presencial%5D%0AMelhor%20dia%20e%20hor%C3%A1rio%3A%20%5B%20%20%20%5D%0AContato%20preferido%3A%20%5BLinkedIn%20%2F%20e-mail%5D%0A%0A%28Esta%20issue%20%C3%A9%20p%C3%BAblica%3A%20n%C3%A3o%20coloque%20telefone%20nem%20dados%20pessoais%20aqui%3B%20combinamos%20o%20contato%20por%20LinkedIn%20ou%20e-mail.%29"><img src="https://img.shields.io/badge/%F0%9F%93%A8%20Convidar%20para%20entrevista-abre%20uma%20issue%20pronta-0E7490?style=for-the-badge" alt="Convidar para entrevista: abre uma issue já preenchida"/></a><br/>
   <sub>A issue é pública: para dados pessoais, prefira o LinkedIn ou o e-mail acima.</sub>
 </p>
 
@@ -83,7 +83,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 | <a href="#-atuação-profissional">Cap. 01 · 💼 Atuação profissional</a> | <a href="#-formação-e-certificações">Cap. 10 · 🎓 Formação e certificações</a> |
 | <a href="#️-tecnologias">Cap. 02 · 🛠️ Tecnologias</a> | <a href="#-segundo-cérebro-como-eu-me-organizo">Cap. 11 · 🧠 Segundo cérebro: como eu me organizo</a> |
 | <a href="#-vaga--evidência">Cap. 03 · 🧩 Vaga → evidência</a> | <a href="#-estudos-e-pdi">Cap. 12 · 📚 Estudos e PDI</a> |
-| <a href="#-rkf-bank--em-produção">Cap. 04 · 🏦 RKF Bank · projeto de portfólio — em produção</a> | <a href="#-trajetória">Cap. 13 · 🧭 Trajetória</a> |
+| <a href="#-rkf-bank--projeto-de-portfólio">Cap. 04 · 🏦 RKF Bank — projeto de portfólio</a> | <a href="#-trajetória">Cap. 13 · 🧭 Trajetória</a> |
 | <a href="#️-barbearia-altas-horas--beta-no-ar">Cap. 05 · ✂️ Barbearia Altas Horas — beta no ar</a> | <a href="#-escolha-a-sua-trilha">Cap. 14 · 🎮 Escolha a sua trilha</a> |
 | <a href="#️-projetos-em-destaque">Cap. 06 · 🗂️ Projetos em destaque</a> | <a href="#-ao-vivo">Cap. 15 · 📡 Ao vivo</a> |
 | <a href="#-junior--pleno--onde-estou">Cap. 07 · 📈 Junior → Pleno — onde estou</a> | <a href="#️-últimos-commits-e-metas">Cap. 16 · ⏱️ Últimos commits e metas</a> |
@@ -96,7 +96,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/Gmail-kevinrichardve%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/Gmail-kevinrichardve%40gmail.com-0E7490?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-Java-0B63B5?style=for-the-badge"/></a>
 <a href="https://www.itau.com.br/" target="_blank"><img src="https://img.shields.io/badge/Servi%C3%A7o-Ita%C3%BA%20Unibanco-30363D?style=for-the-badge"/></a>
 <a href="https://www.linkedin.com/school/anhanguera-educacional-sa/" target="_blank"><img src="https://img.shields.io/badge/Forma%C3%A7%C3%A3o-Anhanguera-0B63B5?style=for-the-badge"/></a>
@@ -107,7 +107,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
     <td width="33%" align="center" valign="top">
       <a href="#-rkf-bank--em-produção"><picture>
         <source media="(prefers-color-scheme: light)" srcset="../assets/bento/rkf-bank-claro.svg"/>
-        <img src="../assets/bento/rkf-bank-escuro.svg" width="100%" alt="RKF Bank · projeto de portfólio, banco digital em produção: ver o projeto"/>
+        <img src="../assets/bento/rkf-bank-escuro.svg" width="100%" alt="RKF Bank · projeto de portfólio, banco digital com o banco em migração: ver o código"/>
       </picture></a>
     </td>
     <td width="33%" align="center" valign="top">
@@ -128,7 +128,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 <!-- Vitrine · GitHub: resumo de 30 segundos (bloco manual, fora dos marcadores AUTO) -->
 <p align="center">
   <b>Dev Java backend</b> · Spring Boot · Spring Data JPA/Hibernate · Spring Security · ex-Zup Innovation (2022–2026, 4+ anos, serviço para o Itaú) · aberto a propostas: remoto, presencial ou híbrido · início imediato<br/>
-  🏦 <b>Em produção:</b> <a href="https://rkfbank.vercel.app">RKF Bank</a> · projeto de portfólio: Java 25 + Spring Boot 4.1 · JWT · <code>Idempotency-Key</code> · lock otimista (<code>@Version</code>) · Flyway · CI com CodeQL<br/>
+  🏦 <b>Em migração do banco:</b> <a href="https://github.com/k3vinrich4rd/rkf_bank">RKF Bank</a> · projeto de portfólio: Java 25 + Spring Boot 4.1 · JWT · <code>Idempotency-Key</code> · lock otimista (<code>@Version</code>) · Flyway · CI com CodeQL<br/>
   <a href="https://github.com/k3vinrich4rd/rkf_bank"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.rkf.testes&label=testes%20no%20RKF%20Bank&color=22C55E&style=flat-square&logo=junit5&logoColor=white" alt="Testes no RKF Bank"/></a>
   <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml/badge.svg?branch=develop" alt="CI do RKF Bank"/></a><br/>
   <a href="https://github.com/k3vinrich4rd/rkf_bank">📂 código</a> ·
@@ -248,9 +248,9 @@ mindmap
 | Categoria | Tecnologias |
 |---|---|
 | Linguagens | [![](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/backend/src/main/java/com/br/rkfbank) [![](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://github.com/k3vinrich4rd/BookMarket) |
-| Frameworks | [![](https://img.shields.io/badge/Spring%20Boot-3FB950?style=flat-square&logo=springboot&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank) [![](https://img.shields.io/badge/Spring%20Data%20JPA-3FB950?style=flat-square&logo=spring&logoColor=white)](https://github.com/k3vinrich4rd/workshop-springboot4-jpa) [![](https://img.shields.io/badge/Spring%20Security-3FB950?style=flat-square&logo=springsecurity&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/ConfiguracaoSeguranca.java) [![](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/ConsultasSqlIntegracaoTest.java) |
+| Frameworks | [![](https://img.shields.io/badge/Spring%20Boot-1A7F37?style=flat-square&logo=springboot&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank) [![](https://img.shields.io/badge/Spring%20Data%20JPA-1A7F37?style=flat-square&logo=spring&logoColor=white)](https://github.com/k3vinrich4rd/workshop-springboot4-jpa) [![](https://img.shields.io/badge/Spring%20Security-1A7F37?style=flat-square&logo=springsecurity&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/ConfiguracaoSeguranca.java) [![](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/ConsultasSqlIntegracaoTest.java) |
 | Bancos | [![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/backend/src/main/resources/db/migration) [![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/backend/src/main/resources/db/migration) [![](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb) [![](https://img.shields.io/badge/H2-003545?style=flat-square)](https://github.com/k3vinrich4rd/workshop-springboot4-jpa) |
-| Testes | [![](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/services/IdempotenciaServiceTest.java) [![](https://img.shields.io/badge/Mockito-78A641?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockito) [![](https://img.shields.io/badge/MockMvc-3FB950?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockMvc) [![](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/PostgresTestcontainers.java) [![](https://img.shields.io/badge/JaCoCo-C21325?style=flat-square)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
+| Testes | [![](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/services/IdempotenciaServiceTest.java) [![](https://img.shields.io/badge/Mockito-78A641?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockito) [![](https://img.shields.io/badge/MockMvc-1A7F37?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockMvc) [![](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/PostgresTestcontainers.java) [![](https://img.shields.io/badge/JaCoCo-C21325?style=flat-square)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
 | DevOps | [![](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/Dockerfile) [![](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/.github/workflows) [![](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/pom.xml) [![](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](#-cursos-em-andamento) |
 | Observabilidade | [![](https://img.shields.io/badge/Log4j2-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/FiltroLogRequisicao.java) · Datadog e Splunk no trabalho (uso prático: dashboards e consulta de logs) |
 | Ferramentas | [![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/pulls?q=is%3Apr+is%3Amerged) [![](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/.run) [![](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank) [![](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
@@ -285,24 +285,24 @@ mindmap
 
 ## 🏦 RKF Bank — projeto de portfólio
 
-<sub>Projeto de portfólio · em produção desde 03/11/2026</sub>
+<sub>Projeto de portfólio · MVP concluído em 29/10/2026 · banco em migração, os links de teste voltam depois</sub>
 
-<a href="https://rkfbank.vercel.app"><img src="../assets/rkf-bank-banner.png" width="100%" alt="RKF Bank · projeto de portfólio: banco digital full stack em produção. Confiança, tecnologia, liberdade."/></a>
+<a href="https://github.com/k3vinrich4rd/rkf_bank"><img src="../assets/rkf-bank-banner.png" width="100%" alt="RKF Bank · projeto de portfólio: banco digital full stack, com o banco em migração. Confiança, tecnologia, liberdade. Ver o código."/></a>
 
 <div align="center">
 
 <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/k3vinrich4rd/rkf_bank/backend-ci.yml?branch=develop&style=flat-square&label=CI%20RKF%20Bank&logo=githubactions&logoColor=white"/></a>
 <a href="https://github.com/k3vinrich4rd/rkf_bank/commits/develop"><img src="https://img.shields.io/github/last-commit/k3vinrich4rd/rkf_bank/develop?style=flat-square&label=%C3%BAltimo%20commit&color=0B63B5"/></a>
-<a href="https://github.com/k3vinrich4rd/rkf_bank/pulse"><img src="https://img.shields.io/github/commit-activity/m/k3vinrich4rd/rkf_bank?style=flat-square&label=commits%2Fm%C3%AAs&color=22D3EE"/></a>
-<a href="https://github.com/k3vinrich4rd/rkf_bank/pulls?q=is%3Apr+is%3Amerged"><img src="https://img.shields.io/github/issues-search/k3vinrich4rd/rkf_bank?query=is%3Apr+is%3Amerged&label=PRs%20mesclados&color=3FB950&style=flat-square"/></a>
+<a href="https://github.com/k3vinrich4rd/rkf_bank/pulse"><img src="https://img.shields.io/github/commit-activity/m/k3vinrich4rd/rkf_bank?style=flat-square&label=commits%2Fm%C3%AAs&color=0E7490"/></a>
+<a href="https://github.com/k3vinrich4rd/rkf_bank/pulls?q=is%3Apr+is%3Amerged"><img src="https://img.shields.io/github/issues-search/k3vinrich4rd/rkf_bank?query=is%3Apr+is%3Amerged&label=PRs%20mesclados&color=1A7F37&style=flat-square"/></a>
 
 
 <img src="https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-4.1-3FB950?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-4.1-1A7F37?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-8.4-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Log4j2-X--Request--Id-D22128?style=flat-square&logo=apache&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Security-OAuth2%20%2B%20JWT-3FB950?style=flat-square&logo=springsecurity&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Security-OAuth2%20%2B%20JWT-1A7F37?style=flat-square&logo=springsecurity&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flyway-V1%E2%86%92V15%20%2B%20seed-CC0200?style=flat-square&logo=flyway&logoColor=white"/>
 <img src="https://img.shields.io/badge/JUnit%205-Mockito-25A162?style=flat-square&logo=junit5&logoColor=white"/>
 <img src="https://img.shields.io/badge/JaCoCo-cobertura-C21325?style=flat-square"/>
@@ -320,7 +320,7 @@ mindmap
   <img src="../assets/terminal.svg" width="100%" alt="Terminal rodando os testes do RKF Bank, BUILD SUCCESS"/>
 </div>
 
-<p align="center"><b>🌐 <a href="https://rkfbank.vercel.app">abrir o banco no ar</a></b> · <a href="https://github.com/k3vinrich4rd/rkf_bank">📂 código</a> · <a href="https://github.com/k3vinrich4rd/rkf_bank#readme">📖 README do projeto</a> · <a href="https://github.com/k3vinrich4rd/rkf_bank/blob/develop/VISITANTES.md">⚡ guia de visitantes</a></p>
+<p align="center"><b><a href="https://github.com/k3vinrich4rd/rkf_bank">📂 código</a></b> · 🔄 banco em migração, links de teste voltam depois · <a href="https://github.com/k3vinrich4rd/rkf_bank#readme">📖 README do projeto</a></p>
 <p align="center"><sub>⏳ O primeiro acesso pode levar até 1 minuto (servidor gratuito acordando); depois responde normal.</sub></p>
 
 ### 📣 Briefing para o mercado
@@ -347,7 +347,7 @@ mindmap
 | 👔 Recrutador | entrega de ponta a ponta com time, prazo e documentação | [README do projeto](https://github.com/k3vinrich4rd/rkf_bank) |
 | 🧑‍💻 Tech lead | Spring Security como **OAuth2 Resource Server**, `@Version`, `@Transactional`, Flyway com `ddl-auto=validate`, testes em todas as camadas | [guia técnico](https://github.com/k3vinrich4rd/rkf_bank/blob/develop/backend/README_IMPLEMENTACAO.md) |
 | 🧪 QA | roteiro do zero (IntelliJ, Swagger, Insomnia e `curl`) e a coleção com **83** requisições do cliente, cada uma com a resposta esperada | [guia de testes manuais](https://github.com/k3vinrich4rd/rkf_bank/blob/develop/backend/README_TESTES_E2E.md) |
-| 🏛️ Arquiteto | diagnóstico da arquitetura na **main em produção** (monólito em camadas + BFF, 15 design patterns) e a revisão de riscos aplicada no mesmo dia | [diagnóstico](https://github.com/k3vinrich4rd/rkf_bank#-arquitetura) · [revisão de 20/10](https://github.com/k3vinrich4rd/rkf_bank/blob/develop/backend/README_IMPLEMENTACAO.md#8-revisão-de-arquitetura-20102026) |
+| 🏛️ Arquiteto | diagnóstico da arquitetura na **main** (monólito em camadas + BFF, 15 design patterns) e a revisão de riscos aplicada no mesmo dia | [diagnóstico](https://github.com/k3vinrich4rd/rkf_bank#-arquitetura) · [revisão de 20/10](https://github.com/k3vinrich4rd/rkf_bank/blob/develop/backend/README_IMPLEMENTACAO.md#8-revisão-de-arquitetura-20102026) |
 
 <div align="center">
 
@@ -435,7 +435,7 @@ no perfil visitante a chave nem existe fora da memória da API: é sorteada a ca
 </details>
 
 <details>
-<summary><b>🏛️ Arquitetura · Spring Boot 4 · 350+ testes</b> · a nossa história, a equipe, os diagramas e o fluxo de PR (clique para abrir)</summary>
+<summary><b>🏛️ Arquitetura · Spring Boot 4 · 360 testes</b> · a nossa história, a equipe, os diagramas e o fluxo de PR (clique para abrir)</summary>
 <br/>
 
 ### 📖 A nossa história
@@ -454,7 +454,7 @@ timeline
     25 out : primeira release develop → main : Testcontainers, Swagger, refresh token e LGPD
     27 out : domínio rico na Conta com TDD : threads virtuais e entidades com equals/hashCode
     29 out : fim do N+1 nas listas do ADMIN : segunda release develop → main (PR #76, aprovada pelo Renan) : MVP concluído (release PR #85): portfólio para rodar na sua máquina
-    03 nov : em produção na Vercel, no Render e no Aiven, de graça : Swagger só leitura e smoke 41/41 no ar
+    03 nov : publicado na Vercel, no Render e no Aiven, de graça (hoje em migração do banco)
 ```
 
 <details>
@@ -503,7 +503,7 @@ existem no ambiente dela; visitantes têm um perfil próprio, com contas fictíc
 <summary><b>🚀 Capítulo 5 — Produção (03/11)</b></summary>
 <br/>
 
-**Testcontainers** (MySQL real nos testes), `GET /contas/{id}`, **LGPD mínimo**, **Swagger**, **TDD** no domínio da `Conta` e o fim do **N+1** nas listas do ADMIN estão na `main` desde 29/10 (PR #76): **MVP concluído**. Desde **03/11** o RKF Bank está **em produção** ([site](https://rkfbank.vercel.app) · [API e Swagger](https://rkfbank-api-zncu.onrender.com/swagger-ui.html)), e quem preferir ainda roda na própria máquina em 1 comando (perfil `visitante`). O produto está **completo** nessa entrega: sem novas funcionalidades previstas no momento.
+**Testcontainers** (MySQL real nos testes), `GET /contas/{id}`, **LGPD mínimo**, **Swagger**, **TDD** no domínio da `Conta` e o fim do **N+1** nas listas do ADMIN estão na `main` desde 29/10 (PR #76): **MVP concluído**. Desde **03/11** o RKF Bank foi publicado em nuvem e hoje está com o **banco em migração** (links de teste voltam depois), e quem preferir ainda roda na própria máquina em 1 comando (perfil `visitante`). O produto está **completo** nessa entrega: sem novas funcionalidades previstas no momento.
 
 </details>
 
@@ -606,7 +606,7 @@ flowchart LR
 <summary><b>🏛️ Arquitetura na produção</b></summary>
 <br/>
 
-**Na `main` em produção (desde o PR #76 de 29/10):** monólito em camadas (controller → service → repository), com um BFF em Next.js na frente
+**Na `main` (desde o PR #76 de 29/10):** monólito em camadas (controller → service → repository), com um BFF em Next.js na frente
 e 15 design patterns já no código ([diagnóstico](https://github.com/k3vinrich4rd/rkf_bank#-arquitetura)). Microsserviço foi descartado de propósito: três pessoas
 e um banco não pagam o custo de rede e consistência eventual. O produto fecha nessa arquitetura.
 
@@ -834,7 +834,7 @@ sequenceDiagram
 <img src="https://img.shields.io/badge/m%C3%A9todo-Spec--Driven_Development-0A0A0A?style=flat-square&labelColor=2B2B2B"/>
 <br/>
 <img src="https://img.shields.io/badge/Java-25_LTS-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-4.2-3FB950?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-4.2-1A7F37?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-EXCLUDE%20gist-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Testcontainers-Postgres%20real-2496ED?style=flat-square&logo=testcontainers&logoColor=white"/>
 <img src="https://img.shields.io/badge/Next.js-frontend%20com%20IA-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
@@ -842,10 +842,10 @@ sequenceDiagram
 <br/>
 <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/k3vinrich4rd/barbearia-altas-horas/backend-ci.yml?branch=main&style=flat-square&label=CI%20Barbearia&logo=githubactions&logoColor=white"/></a>
 <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/commits/develop"><img src="https://img.shields.io/github/last-commit/k3vinrich4rd/barbearia-altas-horas/develop?style=flat-square&label=%C3%BAltimo%20commit&color=0B63B5"/></a>
-<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/pulse"><img src="https://img.shields.io/github/commit-activity/m/k3vinrich4rd/barbearia-altas-horas?style=flat-square&label=commits%2Fm%C3%AAs&color=22D3EE"/></a>
-<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/pulls?q=is%3Apr+is%3Amerged"><img src="https://img.shields.io/github/issues-search/k3vinrich4rd/barbearia-altas-horas?query=is%3Apr+is%3Amerged&label=PRs%20mesclados&color=3FB950&style=flat-square"/></a>
+<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/pulse"><img src="https://img.shields.io/github/commit-activity/m/k3vinrich4rd/barbearia-altas-horas?style=flat-square&label=commits%2Fm%C3%AAs&color=0E7490"/></a>
+<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/pulls?q=is%3Apr+is%3Amerged"><img src="https://img.shields.io/github/issues-search/k3vinrich4rd/barbearia-altas-horas?query=is%3Apr+is%3Amerged&label=PRs%20mesclados&color=1A7F37&style=flat-square"/></a>
 <br/>
-<img src="https://img.shields.io/badge/Spring%20Modulith-m%C3%B3dulos%20verificados-3FB950?style=flat-square&logo=spring&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Modulith-m%C3%B3dulos%20verificados-1A7F37?style=flat-square&logo=spring&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-18-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flyway-migra%C3%A7%C3%B5es-CC0200?style=flat-square&logo=flyway&logoColor=white"/>
 <img src="https://img.shields.io/badge/JUnit%205-Mockito-25A162?style=flat-square&logo=junit5&logoColor=white"/>
@@ -1722,7 +1722,7 @@ endsolid repositorios_por_ano
 
 <p>
   <img src="https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-4.1-3FB950?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-4.1-1A7F37?style=flat-square&logo=springboot&logoColor=white"/>
   <img src="https://img.shields.io/badge/JPA%2FHibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/H2-003545?style=flat-square"/>
@@ -1747,7 +1747,7 @@ endsolid repositorios_por_ano
 
 <p>
   <img src="https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-4.1-3FB950?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-4.1-1A7F37?style=flat-square&logo=springboot&logoColor=white"/>
   <img src="https://img.shields.io/badge/Spring%20Data%20MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 </p>
 
@@ -1844,11 +1844,11 @@ endsolid repositorios_por_ano
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart TB
-    A["✅ 1 · RKF Bank<br/>MVP em 29/10 e<br/>em produção em 03/11"]:::feito --> B["🎓 2 · Finalizando o<br/>Java Spring Professional<br/>(DevSuperior)"]:::agora
+    A["✅ 1 · RKF Bank<br/>MVP em 29/10<br/>banco em migração"]:::feito --> B["🎓 2 · Finalizando o<br/>Java Spring Professional<br/>(DevSuperior)"]:::agora
     B --> C["☕ 3 · Java Spring Expert<br/>API REST + testes<br/>(DevSuperior)"]:::proximo
     C --> D["☁️ 4 · AWS<br/>na prática<br/>(Udemy)"]:::proximo
     D --> E["🤖 5 · IA para backend<br/>(trilha do meu Obsidian)"]:::proximo
-    classDef agora fill:#9e6a03,stroke:#2496ed,color:#fff
+    classDef agora fill:#0B63B5,stroke:#2496ed,color:#fff
     classDef feito fill:#1f6f3f,stroke:#3fb950,color:#fff
     classDef proximo fill:#30363d,stroke:#8b949e,color:#fff
 ```
@@ -1864,12 +1864,12 @@ flowchart TB
 <br/>
 
 <details>
-<summary><b>✅ 1 · RKF Bank: MVP concluído e em produção</b> — 29/10 e 03/11/2026</summary>
+<summary><b>✅ 1 · RKF Bank: MVP concluído, banco em migração</b> — 29/10 e 03/11/2026</summary>
 <br/>
 
-Banco digital que construí com o Renan e o Fellipe, **MVP concluído**: **360 testes** na API e **31** no site (todos verdes também num MySQL 8.4 real), coleção do Insomnia com **121/121** requisições passando contra a API real (equipe) e o contrato da API na versão **3.2**. Tudo isso está na `main` desde 29/10 (PR #76, revisado e mergeado pelo Renan). **✅ Em produção desde 03/11/2026**, de graça: [site na Vercel](https://rkfbank.vercel.app), [API no Render](https://rkfbank-api-zncu.onrender.com/actuator/health) ([Swagger só leitura](https://rkfbank-api-zncu.onrender.com/swagger-ui.html)) e MySQL no Aiven, com o smoke de **41/41** verificações passando no ar. Quem preferir roda na própria máquina ([1 comando, sem Docker](https://github.com/k3vinrich4rd/rkf_bank/blob/main/VISITANTES.md)).
+Banco digital que construí com o Renan e o Fellipe, **MVP concluído**: **360 testes** na API e **31** no site (todos verdes também num MySQL 8.4 real), coleção do Insomnia com **121/121** requisições passando contra a API real (equipe) e o contrato da API na versão **3.2**. Tudo isso está na `main` desde 29/10 (PR #76, revisado e mergeado pelo Renan). **🔄 Publicado em nuvem em 03/11/2026** (Vercel, Render e Aiven, de graça), hoje com o **banco em migração**: os links de teste voltam depois. Quem preferir roda na própria máquina ([1 comando, sem Docker](https://github.com/k3vinrich4rd/rkf_bank/blob/main/VISITANTES.md)).
 
-**Últimos incrementos até a produção:** domínio rico na `Conta` com **TDD**, `equals`/`hashCode` nas entidades JPA, respostas imutáveis, **threads virtuais** (mantendo o Java 25), `GET /clientes/{clienteId}/contas` só para o ADMIN e o fim do **N+1** nas listas do ADMIN (`LAZY` + `@EntityGraph`, medido por teste) — tudo com teste (27 a 29/10). O README do projeto ganhou o diagnóstico de arquitetura, as **11 skills de IA** do time e as **95 anotações** explicadas. Em **03/11/2026** o RKF Bank entrou **em produção** (Vercel + Render + Aiven) e o produto ficou **completo** nessa entrega.
+**Últimos incrementos até o MVP:** domínio rico na `Conta` com **TDD**, `equals`/`hashCode` nas entidades JPA, respostas imutáveis, **threads virtuais** (mantendo o Java 25), `GET /clientes/{clienteId}/contas` só para o ADMIN e o fim do **N+1** nas listas do ADMIN (`LAZY` + `@EntityGraph`, medido por teste) — tudo com teste (27 a 29/10). O README do projeto ganhou o diagnóstico de arquitetura, as **11 skills de IA** do time e as **95 anotações** explicadas. Em **03/11/2026** o RKF Bank entrou **em produção** (Vercel + Render + Aiven) e o produto ficou **completo** nessa entrega.
 
 [🏦 Ver o projeto](https://github.com/k3vinrich4rd/rkf_bank) · [🔬 Laboratório de arquitetura](https://github.com/k3vinrich4rd/rkf_bank#-laboratório-de-arquitetura)
 
@@ -1879,7 +1879,7 @@ Banco digital que construí com o Renan e o Fellipe, **MVP concluído**: **360 t
 <summary><b>🎓 2 · Finalizando o Java Spring Professional (DevSuperior)</b> — 🔄 agora</summary>
 <br/>
 
-📈 **Andamento:** <a href="https://devsuperior.club/courses/5"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fcursos.json&query=%24.cursos%5B0%5D.progresso&label=Java%20Spring%20Professional&suffix=%25&color=22D3EE&style=flat-square" alt="Progresso do Java Spring Professional (cursos.json)"/></a> · 75 de 142 aulas · ✅ 3 de 5 desafios entregues · ⏭️ próximo: desafio *Consulta vendas* (relatório paginado + resumo por vendedor), no capítulo de JPA, SQL e JPQL
+📈 **Andamento:** <a href="https://devsuperior.club/courses/5"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fcursos.json&query=%24.cursos%5B0%5D.progresso&label=Java%20Spring%20Professional&suffix=%25&color=0E7490&style=flat-square" alt="Progresso do Java Spring Professional (cursos.json)"/></a> · 75 de 142 aulas · ✅ 3 de 5 desafios entregues · ⏭️ próximo: desafio *Consulta vendas* (relatório paginado + resumo por vendedor), no capítulo de JPA, SQL e JPQL
 
 [**Java Spring Professional**](https://devsuperior.club/courses/5), *"seja um profissional no desenvolvimento de API Rest com Java e Spring"*: arquitetura em camadas, DTOs, validação, tratamento de erros (`404`/`422`), Spring Security e testes. Cada aula vira nota no meu Obsidian, com exemplo **com × sem** usando o RKF Bank — por isso vários assuntos já aparecem como **praticados** no painel abaixo.
 
@@ -2010,7 +2010,7 @@ quadrantChart
 | Migrações versionadas | ✅ | RKF Bank (V1, V2, V3; PR #23) · reorganizado em V1–V8 com callbacks de seed (PR #35) · hoje V1–V15, revisadas pelo `/revisar-migracao` |
 | Autenticação e autorização | ✅ | RKF Bank (JWT, BCrypt, perfis, regra de dono; PR #24) · gestão de usuários, revogação imediata, troca de senha e limite de login (PR #35) |
 | Testes de integração com banco real | ✅ | RKF Bank (7 testes no MySQL 8.4 real com `@ServiceConnection`: migrações, fluxo bancário e concorrência; rodam no CI; PR #60, na main em 25/10/2026) |
-| Deploy em nuvem | ✅ | RKF Bank em produção: site na Vercel, API no Render e MySQL no Aiven, R$ 0 (03/11/2026) |
+| Deploy em nuvem | ✅ | RKF Bank: banco em migração (publicado em nuvem em 03/11/2026; links de teste voltam depois) |
 | Inglês técnico | 🔄 | em andamento |
 | Mensageria e microsserviços | ⏳ | Outbox do comprovante pronto na branch `refactor/monolito-modular` (em revisão); falta o broker |
 
@@ -2780,11 +2780,11 @@ Exemplo do padrão: na nota de **lock otimista**, o "sem" é duas transferência
 
 | Pilar | Status | Foco |
 |---|---|---|
-| ☕ Java + Spring | ![](https://img.shields.io/badge/Em%20andamento-3FB950?style=flat-square) | Spring Boot, JPA, MongoDB, testes |
+| ☕ Java + Spring | ![](https://img.shields.io/badge/Em%20andamento-1A7F37?style=flat-square) | Spring Boot, JPA, MongoDB, testes |
 | ☁️ AWS | ![](https://img.shields.io/badge/Em%20estudo-FF9900?style=flat-square) | EC2, S3, Lambda, IAM, Cloud Practitioner |
 | 🤖 Agent IA | ![](https://img.shields.io/badge/Iniciando-1B4F7A?style=flat-square) | LLMs, agentes, integração Java + IA |
 | 🧠 Spec-Driven Dev | ![](https://img.shields.io/badge/Iniciando-0D47A1?style=flat-square) | API First, OpenAPI, contratos |
-| 📈 Skill em IA | ![](https://img.shields.io/badge/Iniciando-22D3EE?style=flat-square) | Copilot, produtividade técnica com IA |
+| 📈 Skill em IA | ![](https://img.shields.io/badge/Iniciando-0E7490?style=flat-square) | Copilot, produtividade técnica com IA |
 
 </div>
 
@@ -2798,16 +2798,16 @@ Exemplo do padrão: na nota de **lock otimista**, o "sem" é duas transferência
 
 <sub>RKF Bank · projeto de portfólio</sub>
 
-> O RKF Bank, projeto de portfólio, está **completo e em produção** desde **03/11/2026**. Não há fila de novas funcionalidades no momento. Abaixo, o que já existe de fato — fatos do próprio README e do repositório.
+> O RKF Bank, projeto de portfólio, está **completo (MVP de 29/10/2026)** e com o **banco em migração**. Não há fila de novas funcionalidades no momento. Abaixo, o que já existe de fato — fatos do próprio README e do repositório.
 
 | Entrega | O que é | Onde conferir |
 |---|---|---|
-| 🏦 Conta, depósito, saque, transferência e extrato | regras de banco: saldo nunca negativo, transferência atômica, lock otimista (`@Version`) | [site](https://rkfbank.vercel.app) · [código](https://github.com/k3vinrich4rd/rkf_bank) |
+| 🏦 Conta, depósito, saque, transferência e extrato | regras de banco: saldo nunca negativo, transferência atômica, lock otimista (`@Version`) | [código](https://github.com/k3vinrich4rd/rkf_bank) |
 | 🔐 Login JWT + regra de dono | Spring Security como OAuth2 Resource Server, BCrypt, `401`/`403` | [guia técnico](https://github.com/k3vinrich4rd/rkf_bank/blob/develop/backend/README_IMPLEMENTACAO.md) |
 | 🗃️ Flyway V1→V15 + seed | schema versionado; Hibernate só valida | [migrações no projeto](https://github.com/k3vinrich4rd/rkf_bank) |
 | 🧪 **360** testes + Testcontainers | 7 testes no MySQL 8.4 real no CI | badge de testes · CI do backend |
-| 📘 Swagger / OpenAPI | springdoc com botão *Authorize* | [Swagger só leitura](https://rkfbank-api-zncu.onrender.com/swagger-ui.html) |
-| ☁️ Produção no ar | site na Vercel, API no Render, MySQL no Aiven (R$ 0) | [rkfbank.vercel.app](https://rkfbank.vercel.app) |
+| 📘 Swagger / OpenAPI | springdoc com botão *Authorize* | [código](https://github.com/k3vinrich4rd/rkf_bank) (Swagger volta com a migração) |
+| ☁️ Nuvem (banco em migração) | publicado em 03/11/2026 na Vercel, no Render e no Aiven (R$ 0); os links de teste voltam depois da migração | [código](https://github.com/k3vinrich4rd/rkf_bank) |
 | ✅ Já saíram de enquetes antigas | **Testcontainers** e **Swagger / OpenAPI** (entregues e na `main`) | PR #76 · produção 03/11 |
 
 <sub>Produto fechado nessa entrega. Estudos rumo ao Pleno (inglês, mensageria como competência, Spring Professional) ficam no PDI abaixo — sem virar feature nova do RKF.</sub>
@@ -2853,7 +2853,7 @@ gantt
 - ✅ Trilhas curtas de teste: visitante em 13 passos, ADMIN em 25 e cliente em 36 (`BACKEND_E2E.md` reescrito), geradas de execução real (83/83; 119/119 no H2 e no MySQL) — 2026-10-26
 - ✅ Dependências do front (TypeScript 6, cn, radix-ui, CI) na develop (PR #69); só o PR #70 develop → main aberto — 2026-10-26
 
-**📜 Histórico do MVP do RKF Bank · projeto de portfólio (concluído · em produção desde 03/11/2026)** `████████████` 13/13
+**📜 Histórico do MVP do RKF Bank · projeto de portfólio (concluído · banco em migração)** `████████████` 13/13
 
 <b>Backend</b> `████████` 3/3
 
@@ -2966,7 +2966,7 @@ gantt
 
 <p>
   <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=flat-square&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IA%20Aplicada-22D3EE?style=flat-square"/>
+  <img src="https://img.shields.io/badge/IA%20Aplicada-0E7490?style=flat-square"/>
 </p>
 
 - Meu objetivo é transformar IA em **alavanca real de produtividade**, não só em geração de código.
@@ -2986,9 +2986,9 @@ gantt
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/progresso-63%25-22D3EE?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-3fb950?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-22d3ee?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/progresso-63%25-0E7490?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-1A7F37?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-0E7490?style=for-the-badge"/>
 
 </div>
 
@@ -3284,7 +3284,7 @@ public void sacar(BigDecimal valor) {
 | Pergunta | Resposta rápida |
 |---|---|
 | Quem é? | Dev **Java backend**, ex-**Zup Innovation** (2022–2026, 4+ anos, serviço para o **Itaú**), em transição para **Pleno** e **aberto a propostas** (remoto, presencial ou híbrido · início imediato) (**13/15** competências já praticadas) |
-| Em produção? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
+| Projeto de portfólio? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · 🔄 **em migração do banco**: os links de teste voltam depois, o código está no GitHub |
 | Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · 🔄 **beta em reta final (release #166 de 01/12/2026; banco em migração para o Neon)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
 | O que está estudando? | inglês → mensageria |
@@ -3369,7 +3369,7 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <div align="center">
 
 <!-- AUTO:status:START -->
-<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=22D3EE&style=flat-square"/>
+<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=0E7490&style=flat-square"/>
 <img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=3fb950&style=flat-square&logo=junit5&logoColor=white"/>
 <img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=0B63B5&style=flat-square"/>
 <img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=0B63B5&style=flat-square"/>
@@ -3470,16 +3470,16 @@ flowchart LR
 ### 🎯 Metas em andamento: Java + AWS + IA em conjunto
 
 <!-- METAS:START -->
-<p align="center"><img src="https://img.shields.io/badge/Java%20%2B%20AWS%20%2B%20IA-em%20conjunto-22D3EE?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
+<p align="center"><img src="https://img.shields.io/badge/Java%20%2B%20AWS%20%2B%20IA-em%20conjunto-0E7490?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
 
 <table>
 <tr>
 <td valign="top" width="33%">
 
 <h3 align="center">☕ Java</h3>
-<p align="center"><img src="https://img.shields.io/badge/63%25-22D3EE?style=for-the-badge" alt="63%"/><br/><img src="../assets/metas/java.svg" width="100%" alt="Barra de progresso de Java"/></p>
+<p align="center"><img src="https://img.shields.io/badge/63%25-0E7490?style=for-the-badge" alt="63%"/><br/><img src="../assets/metas/java.svg" width="100%" alt="Barra de progresso de Java"/></p>
 
-<img src="https://img.shields.io/badge/63%25-22D3EE?style=flat-square" alt="63%"/> <a href="https://devsuperior.club/courses/5/lessons?lessonId=248">Java Spring Professional</a> · DevSuperior<br/><sub>atualizado em 05/12/2026</sub><br/><sub>📚 4/5 capítulos fechados</sub><br/><sub>✅ Componentes e injeção de dependência <code>14/14</code></sub><br/><sub>✅ Modelo de domínio e ORM <code>15/15</code></sub><br/><sub>✅ API REST, camadas, CRUD, exceções, validações <code>23/23</code></sub><br/><sub>✅ JPA, consultas SQL e JPQL <code>38/38</code></sub><br/><sub>⬜ Login e controle de acesso <code>0/34</code></sub><br/><sub>⬜ Homologação e implantação com CI/CD (opcional) <code>0/18</code></sub><br/><br/>
+<img src="https://img.shields.io/badge/63%25-0E7490?style=flat-square" alt="63%"/> <a href="https://devsuperior.club/courses/5/lessons?lessonId=248">Java Spring Professional</a> · DevSuperior<br/><sub>atualizado em 05/12/2026</sub><br/><sub>📚 4/5 capítulos fechados</sub><br/><sub>✅ Componentes e injeção de dependência <code>14/14</code></sub><br/><sub>✅ Modelo de domínio e ORM <code>15/15</code></sub><br/><sub>✅ API REST, camadas, CRUD, exceções, validações <code>23/23</code></sub><br/><sub>✅ JPA, consultas SQL e JPQL <code>38/38</code></sub><br/><sub>⬜ Login e controle de acesso <code>0/34</code></sub><br/><sub>⬜ Homologação e implantação com CI/CD (opcional) <code>0/18</code></sub><br/><br/>
 <img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=flat-square" alt="a atualizar"/> Java Spring Expert · DevSuperior
 
 </td>
@@ -3556,7 +3556,7 @@ flowchart LR
 
 <br/>
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=visita.yml&title=%5Bvisita%5D%20Ol%C3%A1%2C%20Kevin!"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Assinar%20o%20livro%20de%20visitas-3fb950?style=for-the-badge" alt="Assinar o livro de visitas"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=visita.yml&title=%5Bvisita%5D%20Ol%C3%A1%2C%20Kevin!"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Assinar%20o%20livro%20de%20visitas-1A7F37?style=for-the-badge" alt="Assinar o livro de visitas"/></a>
 
 </div>
 
@@ -3568,7 +3568,7 @@ flowchart LR
 
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="../assets/chamada.svg" width="100%" alt="Vamos conversar? Desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o Itaú), aberto a propostas remotas, presenciais ou híbridas, com início imediato. Falar no LinkedIn"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,50:2496ED,100:1a1a1a&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B7A1E,100:0B63B5&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="footer"/>
 
 <sub>🛠️ <a href="../COMO-FUNCIONA.md">Como este repositório funciona</a> · <a href="../scripts/README.md">como executar os scripts</a></sub>
 

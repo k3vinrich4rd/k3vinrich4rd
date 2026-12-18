@@ -79,23 +79,23 @@
   </g>
   <text x="156" y="239" style="font: 700 11.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.2px" fill="#0E7490">PRÓXIMAS PARADAS, POR TEMA</text>
   <g class="pop" style="animation-delay:2.00s">
-    <circle cx="128" cy="299" r="17" fill="#F6F8FA" stroke="#0E7490" stroke-width="2.5"/>
+    <circle cx="128" cy="299" r="17" fill="#161B22" stroke="#0E7490" stroke-width="2.5"/>
     <text x="128" y="305" text-anchor="middle" style="font: 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🏛️</text>
   </g>
   <g class="pop" style="animation-delay:2.20s">
-    <circle cx="364" cy="299" r="17" fill="#F6F8FA" stroke="#0E7490" stroke-width="2.5"/>
+    <circle cx="364" cy="299" r="17" fill="#161B22" stroke="#0E7490" stroke-width="2.5"/>
     <text x="364" y="305" text-anchor="middle" style="font: 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">📨</text>
   </g>
   <g class="pop" style="animation-delay:2.40s">
-    <circle cx="600" cy="299" r="17" fill="#F6F8FA" stroke="#0E7490" stroke-width="2.5"/>
+    <circle cx="600" cy="299" r="17" fill="#161B22" stroke="#0E7490" stroke-width="2.5"/>
     <text x="600" y="305" text-anchor="middle" style="font: 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">☁️</text>
   </g>
   <g class="pop" style="animation-delay:2.60s">
-    <circle cx="836" cy="299" r="17" fill="#F6F8FA" stroke="#0E7490" stroke-width="2.5"/>
+    <circle cx="836" cy="299" r="17" fill="#161B22" stroke="#0E7490" stroke-width="2.5"/>
     <text x="836" y="305" text-anchor="middle" style="font: 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🤖</text>
   </g>
   <g class="pop" style="animation-delay:2.80s">
-    <circle cx="1072" cy="299" r="17" fill="#F6F8FA" stroke="#0E7490" stroke-width="2.5"/>
+    <circle cx="1072" cy="299" r="17" fill="#161B22" stroke="#0E7490" stroke-width="2.5"/>
     <text x="1072" y="305" text-anchor="middle" style="font: 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🌱</text>
   </g>
   <g class="sobe" style="animation-delay:2.20s">

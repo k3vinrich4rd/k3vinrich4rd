@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd#top"><img src="https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20Voltar%20ao%20perfil-k3vinrich4rd-22D3EE?style=for-the-badge&logo=github" alt="Voltar ao perfil"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd#top"><img src="https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20Voltar%20ao%20perfil-k3vinrich4rd-0E7490?style=for-the-badge&logo=github" alt="Voltar ao perfil"/></a>
 
 <img src="../assets/caderno/pagina-capa.svg" width="100%" alt="Página 1 de 5: Caderno de estudos do Kevin"/>
 
@@ -45,8 +45,8 @@
 ### 📊 Em números <sub>(atualizam sozinhos)</sub>
 
 <p align="center">
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.regua.praticadas&label=compet%C3%AAncias%20de%20Pleno%20praticadas&color=22D3EE&style=flat-square" alt="Competências de Pleno praticadas"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.rkf.testes&label=testes%20no%20RKF%20Bank&color=3fb950&style=flat-square" alt="Testes no RKF Bank"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.regua.praticadas&label=compet%C3%AAncias%20de%20Pleno%20praticadas&color=0E7490&style=flat-square" alt="Competências de Pleno praticadas"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.rkf.testes&label=testes%20no%20RKF%20Bank&color=1A7F37&style=flat-square" alt="Testes no RKF Bank"/>
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.biblioteca.notas&label=notas%20de%20estudo&color=0B63B5&style=flat-square" alt="Notas de estudo"/>
 </p>
 

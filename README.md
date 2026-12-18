@@ -45,13 +45,13 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 - 💼 **Trabalhei 4+ anos na Zup Innovation** (2022–2026), em squad que atendia o **Itaú**: code review, CI/CD e testes no dia a dia.
 - 🛠️ **Java · Spring Boot · JPA/Hibernate · PostgreSQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions**
-- 🧪 **Provas, não promessas:** [RKF Bank](#projetos) (350+ testes) e [Barbearia Altas Horas](#projetos) (1.000+ testes), os dois em migração do banco para o Neon.
+- 🧪 **Provas, não promessas:** [RKF Bank](#projetos) (360 testes) e [Barbearia Altas Horas](#projetos) (1.000+ testes), os dois em migração do banco para o Neon.
 - 📍 Osasco/SP · PcD · **remoto, presencial ou híbrido · início imediato** · vaga Júnior ou Pleno em backend Java
 - 📚 **Estudando agora:** Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code), [veja a trilha](#estudando)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-22D3EE?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 <a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-0B63B5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"/></a>
 </p>
 
@@ -120,8 +120,8 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <div align="center">
 
 <!-- AUTO:status:START -->
-<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=22D3EE&labelColor=161B22&style=flat-square" alt="Régua Pleno: 13/15"/>
-<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=3FB950&labelColor=161B22&style=flat-square&logo=junit5&logoColor=white" alt="Testes RKF Bank (portfólio): 360 ✔"/>
+<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=0E7490&labelColor=161B22&style=flat-square" alt="Régua Pleno: 13/15"/>
+<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=1A7F37&labelColor=161B22&style=flat-square&logo=junit5&logoColor=white" alt="Testes RKF Bank (portfólio): 360 ✔"/>
 <img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=0B63B5&labelColor=161B22&style=flat-square" alt="MVP: 13/13"/>
 <img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=0B63B5&labelColor=161B22&style=flat-square" alt="Foco agora: inglês"/>
 <!-- AUTO:status:END -->
@@ -235,8 +235,8 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`0ca0234`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/0ca0234f7c892a648c4ac1cd0bd85db30e7f02b8) fix(e2e): A86 e A96 criam reserva no último horário de dias mais à frent | há 3 h |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`3e73c38`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/3e73c38a145bd46115460853f44b28ae1b7b6e23) fix(e2e): A96 confere as horas somadas no novo rodapé da reserva manual | há 3 h |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`0ca0234`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/0ca0234f7c892a648c4ac1cd0bd85db30e7f02b8) fix(e2e): A86 e A96 criam reserva no último horário de dias mais à frent | há 4 h |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`3e73c38`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/3e73c38a145bd46115460853f44b28ae1b7b6e23) fix(e2e): A96 confere as horas somadas no novo rodapé da reserva manual | há 5 h |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 8 dias |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`2452382`](https://github.com/k3vinrich4rd/rkf_bank/commit/2452382ad3c322c438cb955287c12ea1f4c446f4) build(deps): bump shadcn from 4.22.1 to 4.23.0 in /frontend | há 8 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 15 dias |
@@ -244,7 +244,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 18/12 às 09:25</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 18/12 às 10:52</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
@@ -316,16 +316,16 @@ Acertou? Veja as outras perguntas no Quiz → [caderno/03-quiz.md](caderno/03-qu
 <sub>1 pessoa já passou por aqui · clique num avatar para ler o recado</sub>
 <!-- AUTO:visitas:END -->
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=visita.yml&title=%5Bvisita%5D%20Ol%C3%A1%2C%20Kevin!"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Assinar%20o%20livro%20de%20visitas-3fb950?style=for-the-badge" alt="Assinar o livro de visitas"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=visita.yml&title=%5Bvisita%5D%20Ol%C3%A1%2C%20Kevin!"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Assinar%20o%20livro%20de%20visitas-1A7F37?style=for-the-badge" alt="Assinar o livro de visitas"/></a>
 <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Pergunte%20ao%20Kevin-0B63B5?style=for-the-badge" alt="Pergunte ao Kevin"/></a>
 
 <br/>
 
 **🗳️ Enquete de 1 clique:** o que você quer ver primeiro depois da migração para o Neon?
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Demo%20do%20RKF%20Bank%20no%20ar"><img src="https://img.shields.io/badge/%F0%9F%8F%A6%20Demo%20do%20RKF%20Bank%20no%20ar-22D3EE?style=for-the-badge" alt="Votar: Demo do RKF Bank no ar"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Barbearia%20com%20agendamento%20real"><img src="https://img.shields.io/badge/%F0%9F%92%88%20Barbearia%20com%20agendamento%20real-22D3EE?style=for-the-badge" alt="Votar: Barbearia com agendamento real"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Post%20contando%20a%20migra%C3%A7%C3%A3o"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20Post%20contando%20a%20migra%C3%A7%C3%A3o-22D3EE?style=for-the-badge" alt="Votar: Post contando a migração"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Demo%20do%20RKF%20Bank%20no%20ar"><img src="https://img.shields.io/badge/%F0%9F%8F%A6%20Demo%20do%20RKF%20Bank%20no%20ar-0E7490?style=for-the-badge" alt="Votar: Demo do RKF Bank no ar"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Barbearia%20com%20agendamento%20real"><img src="https://img.shields.io/badge/%F0%9F%92%88%20Barbearia%20com%20agendamento%20real-0E7490?style=for-the-badge" alt="Votar: Barbearia com agendamento real"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Post%20contando%20a%20migra%C3%A7%C3%A3o"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20Post%20contando%20a%20migra%C3%A7%C3%A3o-0E7490?style=for-the-badge" alt="Votar: Post contando a migração"/></a>
 
 </div>
 
@@ -337,6 +337,6 @@ Acertou? Veja as outras perguntas no Quiz → [caderno/03-quiz.md](caderno/03-qu
 
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/chamada.svg" width="100%" alt="Vamos conversar? Desenvolvedor Java backend, aberto a oportunidades. Falar no LinkedIn"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,50:2496ED,100:0D1117&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="Rodapé decorativo em gradiente do verde ao azul, com a frase: Informação e conhecimento nunca são demais"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B7A1E,100:0B63B5&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="Rodapé decorativo em gradiente do verde ao azul, com a frase: Informação e conhecimento nunca são demais"/>
 
 </div>

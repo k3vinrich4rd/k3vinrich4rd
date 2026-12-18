@@ -51,7 +51,7 @@
     <text class="t" x="24" y="82">RKF Bank</text>
     <text class="s" x="24" y="106">Projeto de portfólio · banco digital</text>
     <text class="m" x="24" y="128">Banco simulado: sem clientes nem dinheiro real</text>
-    <text class="m" x="24" y="146">Idempotência · lock otimista · JWT · 350+ testes</text>
+    <text class="m" x="24" y="146">Idempotência · lock otimista · JWT · 360 testes</text>
     <rect x="20" y="170" width="360" height="50" rx="10" fill="#0B63B5" fill-opacity=".07" stroke="#0B63B5" stroke-opacity=".5"/>
     <text x="32" y="190" font-size="13" class="giro-emoji">🔄</text>
     <text class="st" x="52" y="190">Banco de dados indo para o Neon.</text>

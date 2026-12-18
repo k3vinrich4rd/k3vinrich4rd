@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="Capítulo 4 de 18: 🏦 RKF Bank — em produção">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="Capítulo 4 de 18: 🏦 RKF Bank — projeto de portfólio">
   <title>Capítulo 4 de 18</title>
-  <desc>Capítulo 4 de 18: 🏦 RKF Bank — em produção</desc>
+  <desc>Capítulo 4 de 18: 🏦 RKF Bank — projeto de portfólio</desc>
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
   <defs>
     <linearGradient id="cre" x1="0" x2="1"><stop class="g1" offset="0"/><stop class="g2" offset="1"/></linearGradient>
@@ -41,7 +41,7 @@
   <rect x="0" y="52" width="1200" height="3" fill="url(#cre)"/>
   <g clip-path="url(#fio)"><rect class="passa" x="0" y="52" width="300" height="3" fill="url(#brilho)"/></g>
   <text x="26" y="35" class="prompt" style="font: 700 22px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace">❯</text>
-  <text x="58" y="35" class="titulo entra" style="font: 800 21px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Cap. 04 · 🏦 RKF Bank — em produção<tspan class="prompt cursor" style="font-family: Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace"> ▌</tspan></text>
+  <text x="58" y="35" class="titulo entra" style="font: 800 21px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Cap. 04 · 🏦 RKF Bank — projeto de portfólio<tspan class="prompt cursor" style="font-family: Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace"> ▌</tspan></text>
   <text x="1018" y="31" text-anchor="end" class="leve" style="font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">capítulo 04 de 18</text>
   <rect x="1030" y="21" width="150" height="8" rx="4" class="trilho"/><rect x="1030" y="21" width="33" height="8" rx="4" fill="url(#cre)" class="enche"/>
 </svg>
