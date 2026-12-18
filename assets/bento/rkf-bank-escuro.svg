@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="RKF Bank · projeto de portfólio: Banco digital full stack · eu cuido do backend">
+  <title>RKF Bank · projeto de portfólio</title>
+  <desc>RKF Bank · projeto de portfólio: Banco digital full stack · eu cuido do backend</desc>
   <!-- Proposta do Vitrine · GitHub (bento do topo). Sem números, para nunca ficar desatualizado. -->
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0F2747"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#161B22"/></linearGradient>
     <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".9"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
     <clipPath id="c"><rect width="400" height="190" rx="16"/></clipPath>
   </defs>

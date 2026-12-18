@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-6A1B9A?style=for-the-badge" alt="Sumário do caderno"/></a>
+<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-8B5CF6?style=for-the-badge" alt="Sumário do caderno"/></a>
 
 <img src="../assets/caderno/pagina-regua.svg" width="100%" alt="Página 3 de 5: Régua Júnior para Pleno"/>
 
-<p align="center"><sub><a href="01-como-eu-estudo.md">← anterior</a> · <b>Página 3 de 5</b> · <a href="03-quiz.md">próxima →</a></sub></p>
+<p align="center"><a href="01-como-eu-estudo.md"><b>← anterior</b></a> · <b>▰▰▰▱▱ Página 3 de 5</b> · <a href="03-quiz.md"><b>próxima →</b></a></p>
 
 </div>
 
@@ -14,7 +14,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.regua.praticadas&label=praticadas&color=3fb950&style=for-the-badge" alt="Competências praticadas"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.regua.total&label=no%20total&color=F97316&style=for-the-badge" alt="Total de competências"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.regua.total&label=no%20total&color=22D3EE&style=for-the-badge" alt="Total de competências"/>
 </p>
 
 <div align="center">
@@ -58,6 +58,6 @@
 
 <div align="center">
 
-<p align="center"><sub><a href="01-como-eu-estudo.md">← anterior</a> · <b>Página 3 de 5</b> · <a href="03-quiz.md">próxima: Quiz e flashcards →</a></sub></p>
+<p align="center"><a href="01-como-eu-estudo.md"><b>← anterior</b></a> · <b>▰▰▰▱▱ Página 3 de 5</b> · <a href="03-quiz.md"><b>próxima: Quiz e flashcards →</b></a></p>
 
 </div>

@@ -1,17 +1,17 @@
 <a id="top"></a>
 <div align="center">
 
-<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-6A1B9A?style=for-the-badge" alt="Sumário do caderno"/></a>
+<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%93%91%20Sum%C3%A1rio-do%20caderno-8B5CF6?style=for-the-badge" alt="Sumário do caderno"/></a>
 
 <img src="../assets/caderno/pagina-completo.svg" width="100%" alt="Página 5 de 5: O caderno completo"/>
 
-<p align="center"><sub><a href="03-quiz.md">← anterior</a> · <b>Página 5 de 5</b> · <a href="README.md">voltar ao sumário</a></sub></p>
+<p align="center"><a href="03-quiz.md"><b>← anterior</b></a> · <b>▰▰▰▰▰ Página 5 de 5</b> · <a href="README.md"><b>voltar ao sumário</b></a></p>
 
 </div>
 
 <div align="center">
 
-<a href="https://github.com/k3vinrich4rd"><img src="https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20Voltar%20ao%20perfil-k3vinrich4rd-F97316?style=for-the-badge&logo=github" alt="Voltar ao perfil"/></a>
+<a href="https://github.com/k3vinrich4rd"><img src="https://img.shields.io/badge/%E2%AC%85%EF%B8%8F%20Voltar%20ao%20perfil-k3vinrich4rd-22D3EE?style=for-the-badge&logo=github" alt="Voltar ao perfil"/></a>
 
 # 📓 Caderno de estudos do Kevin
 
@@ -26,7 +26,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 <div align="center">
 
 <!-- O banner é gerado por scripts/atualizar-readme.mjs com os números do progresso.json (régua, testes, MVP). -->
-<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="../assets/banner.svg" width="100%" alt="Kevin Richard, desenvolvedor Java backend, 4+ anos na Zup Innovation, aberto a oportunidades"/></a>
+<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="../assets/banner.svg" width="100%" alt="Banner animado: Kevin Richard, desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o Itaú), 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato"/></a>
 
 <!-- AUTO:paraRecrutadores:START -->
 <p align="center"><sub><b>Desenvolvedor Java Backend Júnior/Pleno</b> · Spring Boot · APIs REST · Microsserviços (em estudo) · PcD · Osasco/SP</sub></p>
@@ -36,14 +36,14 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 
 ### 🎯 Para recrutadores (30 segundos)
 
-- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que prestou serviço para o **Itaú**.
-- ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java, **remoto ou Grande SP**.
+- 👤 **Kevin Richard**, 24 anos, Osasco/SP, **PcD**. Desenvolvedor **Java backend**, tecnólogo em ADS (Anhanguera, 2024), trabalhei **4+ anos na Zup Innovation** (Catalisa em 2022, Desenvolvedor Júnior de 2023 a 2026), em squad que atendia o **Itaú**.
+- ⚡ **Disponível para início imediato.** Busco vaga **Júnior ou Pleno** em backend Java: **remoto, presencial ou híbrido**.
 - 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
 - 📧 **E-mail:** [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
   - **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** ([no ar](https://rkfbank.vercel.app)): idempotência (`Idempotency-Key`), lock otimista (`@Version`) e **350+ testes** automatizados.
   - **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** (beta, 🔄 em migração do banco para o Neon): Spring Modulith, constraint `EXCLUDE` no PostgreSQL contra horário duplicado e **1.000+ testes**.
-  - **4+ anos em produção** num squad do Itaú (2022–2026), com code review, CI/CD e testes no dia a dia.
+  - **4+ anos em produção** (2022–2026), num squad que atendia o Itaú, com code review, CI/CD e testes no dia a dia.
   - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
 
 </td></tr>
@@ -52,7 +52,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 <p align="center">
   <a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn-Kevin Richard"/></a>
   <a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail-falar comigo"/></a>
-  <a href="../assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-1E3A8A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo-PDF"/></a>
+  <a href="../assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-8B5CF6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo-PDF"/></a>
 </p>
 <!-- AUTO:paraRecrutadores:END -->
 
@@ -64,7 +64,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 </p>
 
 <p align="center">
-  <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?title=Convite%20para%20entrevista&body=Ol%C3%A1%2C%20Kevin%21%20Sou%20%5Bseu%20nome%5D%2C%20da%20%5Bempresa%5D.%20Gostaria%20de%20conversar%20sobre%20a%20vaga%20%5Bt%C3%ADtulo%20e%20link%5D.%0A%0AModelo%3A%20%5Bremoto%20%2F%20h%C3%ADbrido%20%2F%20presencial%5D%0AMelhor%20dia%20e%20hor%C3%A1rio%3A%20%5B%20%20%20%5D%0AContato%20preferido%3A%20%5BLinkedIn%20%2F%20e-mail%5D%0A%0A%28Esta%20issue%20%C3%A9%20p%C3%BAblica%3A%20n%C3%A3o%20coloque%20telefone%20nem%20dados%20pessoais%20aqui%3B%20combinamos%20o%20contato%20por%20LinkedIn%20ou%20e-mail.%29"><img src="https://img.shields.io/badge/%F0%9F%93%A8%20Convidar%20para%20entrevista-abre%20uma%20issue%20pronta-F97316?style=for-the-badge" alt="Convidar para entrevista: abre uma issue já preenchida"/></a><br/>
+  <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?title=Convite%20para%20entrevista&body=Ol%C3%A1%2C%20Kevin%21%20Sou%20%5Bseu%20nome%5D%2C%20da%20%5Bempresa%5D.%20Gostaria%20de%20conversar%20sobre%20a%20vaga%20%5Bt%C3%ADtulo%20e%20link%5D.%0A%0AModelo%3A%20%5Bremoto%20%2F%20h%C3%ADbrido%20%2F%20presencial%5D%0AMelhor%20dia%20e%20hor%C3%A1rio%3A%20%5B%20%20%20%5D%0AContato%20preferido%3A%20%5BLinkedIn%20%2F%20e-mail%5D%0A%0A%28Esta%20issue%20%C3%A9%20p%C3%BAblica%3A%20n%C3%A3o%20coloque%20telefone%20nem%20dados%20pessoais%20aqui%3B%20combinamos%20o%20contato%20por%20LinkedIn%20ou%20e-mail.%29"><img src="https://img.shields.io/badge/%F0%9F%93%A8%20Convidar%20para%20entrevista-abre%20uma%20issue%20pronta-22D3EE?style=for-the-badge" alt="Convidar para entrevista: abre uma issue já preenchida"/></a><br/>
   <sub>A issue é pública: para dados pessoais, prefira o LinkedIn ou o e-mail acima.</sub>
 </p>
 
@@ -96,10 +96,10 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/Gmail-kevinrichardve%40gmail.com-F97316?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-Java-1E3A8A?style=for-the-badge"/></a>
+<a href="mailto:kevinrichardve@gmail.com"><img src="https://img.shields.io/badge/Gmail-kevinrichardve%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-Java-8B5CF6?style=for-the-badge"/></a>
 <a href="https://www.itau.com.br/" target="_blank"><img src="https://img.shields.io/badge/Servi%C3%A7o-Ita%C3%BA%20Unibanco-30363D?style=for-the-badge"/></a>
-<a href="https://www.linkedin.com/school/anhanguera-educacional-sa/" target="_blank"><img src="https://img.shields.io/badge/Forma%C3%A7%C3%A3o-Anhanguera-6A1B9A?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/school/anhanguera-educacional-sa/" target="_blank"><img src="https://img.shields.io/badge/Forma%C3%A7%C3%A3o-Anhanguera-8B5CF6?style=for-the-badge"/></a>
 
 <!-- Vitrine · GitHub: "comece por aqui" em 10 segundos. Cada card leva a uma seção; tema claro/escuro com <picture>. -->
 <table>
@@ -127,7 +127,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 
 <!-- Vitrine · GitHub: resumo de 30 segundos (bloco manual, fora dos marcadores AUTO) -->
 <p align="center">
-  <b>Dev Java backend</b> · Spring Boot · Spring Data JPA/Hibernate · Spring Security · +4 anos na Zup Innovation (2022–2026, serviço para o Itaú) · aberto a oportunidades<br/>
+  <b>Dev Java backend</b> · Spring Boot · Spring Data JPA/Hibernate · Spring Security · ex-Zup Innovation (2022–2026, 4+ anos, serviço para o Itaú) · aberto a propostas: remoto, presencial ou híbrido · início imediato<br/>
   🏦 <b>Em produção:</b> <a href="https://rkfbank.vercel.app">RKF Bank</a> · projeto de portfólio: Java 25 + Spring Boot 4.1 · JWT · <code>Idempotency-Key</code> · lock otimista (<code>@Version</code>) · Flyway · CI com CodeQL<br/>
   <a href="https://github.com/k3vinrich4rd/rkf_bank"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.rkf.testes&label=testes%20no%20RKF%20Bank&color=22C55E&style=flat-square&logo=junit5&logoColor=white" alt="Testes no RKF Bank"/></a>
   <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml/badge.svg?branch=develop" alt="CI do RKF Bank"/></a><br/>
@@ -170,7 +170,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 
 ## 💼 Atuação profissional
 
-Atuei como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** (mai/2023 a dez/2026), empresa do grupo **Itaú**, prestando serviço diretamente para o maior banco privado do Brasil. Antes, de jun/2022 a dez/2023, fui Developer Assistant Backend no Programa Catalisa. Hoje estou **aberto a oportunidades** como Desenvolvedor Java (Junior/Pleno).
+Atuei por mais de 4 anos como **Desenvolvedor de Software Junior** na **[Zup Innovation](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** (mai/2023 a dez/2026), empresa do grupo **Itaú**, em squad que atendia o maior banco privado do Brasil. Antes, de jun/2022 a dez/2023, fui Developer Assistant Backend no Programa Catalisa. Estou **aberto a propostas** como Desenvolvedor Java (Junior/Pleno): remoto, presencial ou híbrido, com início imediato.
 
 <div align="center">
   <img src="../assets/atuacao.svg" width="100%" alt="Atuação profissional em cards: técnico, colaboração, entregas, evolução e inglês"/>
@@ -248,9 +248,9 @@ mindmap
 | Categoria | Tecnologias |
 |---|---|
 | Linguagens | [![](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/backend/src/main/java/com/br/rkfbank) [![](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://github.com/k3vinrich4rd/BookMarket) |
-| Frameworks | [![](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank) [![](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)](https://github.com/k3vinrich4rd/workshop-springboot4-jpa) [![](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/ConfiguracaoSeguranca.java) [![](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/ConsultasSqlIntegracaoTest.java) |
+| Frameworks | [![](https://img.shields.io/badge/Spring%20Boot-3FB950?style=flat-square&logo=springboot&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank) [![](https://img.shields.io/badge/Spring%20Data%20JPA-3FB950?style=flat-square&logo=spring&logoColor=white)](https://github.com/k3vinrich4rd/workshop-springboot4-jpa) [![](https://img.shields.io/badge/Spring%20Security-3FB950?style=flat-square&logo=springsecurity&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/ConfiguracaoSeguranca.java) [![](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/ConsultasSqlIntegracaoTest.java) |
 | Bancos | [![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/backend/src/main/resources/db/migration) [![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/tree/main/backend/src/main/resources/db/migration) [![](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb) [![](https://img.shields.io/badge/H2-003545?style=flat-square)](https://github.com/k3vinrich4rd/workshop-springboot4-jpa) |
-| Testes | [![](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/services/IdempotenciaServiceTest.java) [![](https://img.shields.io/badge/Mockito-78A641?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockito) [![](https://img.shields.io/badge/MockMvc-6DB33F?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockMvc) [![](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/PostgresTestcontainers.java) [![](https://img.shields.io/badge/JaCoCo-C21325?style=flat-square)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
+| Testes | [![](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/test/java/com/br/rkfbank/services/IdempotenciaServiceTest.java) [![](https://img.shields.io/badge/Mockito-78A641?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockito) [![](https://img.shields.io/badge/MockMvc-3FB950?style=flat-square)](https://github.com/k3vinrich4rd/TrabalhandoComMockMvc) [![](https://img.shields.io/badge/Testcontainers-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/backend/src/test/java/io/github/k3vinrich4rd/altashoras/PostgresTestcontainers.java) [![](https://img.shields.io/badge/JaCoCo-C21325?style=flat-square)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
 | DevOps | [![](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/Dockerfile) [![](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/.github/workflows) [![](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/pom.xml) [![](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](#-cursos-em-andamento) |
 | Observabilidade | [![](https://img.shields.io/badge/Log4j2-D22128?style=flat-square&logo=apache&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/backend/src/main/java/com/br/rkfbank/config/FiltroLogRequisicao.java) · Datadog e Splunk no trabalho (uso prático: dashboards e consulta de logs) |
 | Ferramentas | [![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/pulls?q=is%3Apr+is%3Amerged) [![](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank/tree/main/.run) [![](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)](https://github.com/k3vinrich4rd/rkf_bank) [![](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/k3vinrich4rd/rkf_bank/blob/main/.github/workflows/backend-ci.yml) |
@@ -292,17 +292,17 @@ mindmap
 <div align="center">
 
 <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/k3vinrich4rd/rkf_bank/backend-ci.yml?branch=develop&style=flat-square&label=CI%20RKF%20Bank&logo=githubactions&logoColor=white"/></a>
-<a href="https://github.com/k3vinrich4rd/rkf_bank/commits/develop"><img src="https://img.shields.io/github/last-commit/k3vinrich4rd/rkf_bank/develop?style=flat-square&label=%C3%BAltimo%20commit&color=1E3A8A"/></a>
-<a href="https://github.com/k3vinrich4rd/rkf_bank/pulse"><img src="https://img.shields.io/github/commit-activity/m/k3vinrich4rd/rkf_bank?style=flat-square&label=commits%2Fm%C3%AAs&color=F97316"/></a>
-<a href="https://github.com/k3vinrich4rd/rkf_bank/pulls?q=is%3Apr+is%3Amerged"><img src="https://img.shields.io/github/issues-search/k3vinrich4rd/rkf_bank?query=is%3Apr+is%3Amerged&label=PRs%20mesclados&color=6DB33F&style=flat-square"/></a>
+<a href="https://github.com/k3vinrich4rd/rkf_bank/commits/develop"><img src="https://img.shields.io/github/last-commit/k3vinrich4rd/rkf_bank/develop?style=flat-square&label=%C3%BAltimo%20commit&color=8B5CF6"/></a>
+<a href="https://github.com/k3vinrich4rd/rkf_bank/pulse"><img src="https://img.shields.io/github/commit-activity/m/k3vinrich4rd/rkf_bank?style=flat-square&label=commits%2Fm%C3%AAs&color=22D3EE"/></a>
+<a href="https://github.com/k3vinrich4rd/rkf_bank/pulls?q=is%3Apr+is%3Amerged"><img src="https://img.shields.io/github/issues-search/k3vinrich4rd/rkf_bank?query=is%3Apr+is%3Amerged&label=PRs%20mesclados&color=3FB950&style=flat-square"/></a>
 
 
 <img src="https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-4.1-3FB950?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-8.4-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Log4j2-X--Request--Id-D22128?style=flat-square&logo=apache&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Security-OAuth2%20%2B%20JWT-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Security-OAuth2%20%2B%20JWT-3FB950?style=flat-square&logo=springsecurity&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flyway-V1%E2%86%92V15%20%2B%20seed-CC0200?style=flat-square&logo=flyway&logoColor=white"/>
 <img src="https://img.shields.io/badge/JUnit%205-Mockito-25A162?style=flat-square&logo=junit5&logoColor=white"/>
 <img src="https://img.shields.io/badge/JaCoCo-cobertura-C21325?style=flat-square"/>
@@ -834,18 +834,18 @@ sequenceDiagram
 <img src="https://img.shields.io/badge/m%C3%A9todo-Spec--Driven_Development-0A0A0A?style=flat-square&labelColor=2B2B2B"/>
 <br/>
 <img src="https://img.shields.io/badge/Java-25_LTS-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-4.2-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-4.2-3FB950?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-EXCLUDE%20gist-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Testcontainers-Postgres%20real-2496ED?style=flat-square&logo=testcontainers&logoColor=white"/>
 <img src="https://img.shields.io/badge/Next.js-frontend%20com%20IA-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/erros-RFC%209457-8b949e?style=flat-square"/>
 <br/>
 <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/k3vinrich4rd/barbearia-altas-horas/backend-ci.yml?branch=main&style=flat-square&label=CI%20Barbearia&logo=githubactions&logoColor=white"/></a>
-<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/commits/develop"><img src="https://img.shields.io/github/last-commit/k3vinrich4rd/barbearia-altas-horas/develop?style=flat-square&label=%C3%BAltimo%20commit&color=1E3A8A"/></a>
-<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/pulse"><img src="https://img.shields.io/github/commit-activity/m/k3vinrich4rd/barbearia-altas-horas?style=flat-square&label=commits%2Fm%C3%AAs&color=F97316"/></a>
-<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/pulls?q=is%3Apr+is%3Amerged"><img src="https://img.shields.io/github/issues-search/k3vinrich4rd/barbearia-altas-horas?query=is%3Apr+is%3Amerged&label=PRs%20mesclados&color=6DB33F&style=flat-square"/></a>
+<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/commits/develop"><img src="https://img.shields.io/github/last-commit/k3vinrich4rd/barbearia-altas-horas/develop?style=flat-square&label=%C3%BAltimo%20commit&color=8B5CF6"/></a>
+<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/pulse"><img src="https://img.shields.io/github/commit-activity/m/k3vinrich4rd/barbearia-altas-horas?style=flat-square&label=commits%2Fm%C3%AAs&color=22D3EE"/></a>
+<a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/pulls?q=is%3Apr+is%3Amerged"><img src="https://img.shields.io/github/issues-search/k3vinrich4rd/barbearia-altas-horas?query=is%3Apr+is%3Amerged&label=PRs%20mesclados&color=3FB950&style=flat-square"/></a>
 <br/>
-<img src="https://img.shields.io/badge/Spring%20Modulith-m%C3%B3dulos%20verificados-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Modulith-m%C3%B3dulos%20verificados-3FB950?style=flat-square&logo=spring&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-18-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Flyway-migra%C3%A7%C3%B5es-CC0200?style=flat-square&logo=flyway&logoColor=white"/>
 <img src="https://img.shields.io/badge/JUnit%205-Mockito-25A162?style=flat-square&logo=junit5&logoColor=white"/>
@@ -1722,7 +1722,7 @@ endsolid repositorios_por_ano
 
 <p>
   <img src="https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-4.1-3FB950?style=flat-square&logo=springboot&logoColor=white"/>
   <img src="https://img.shields.io/badge/JPA%2FHibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/H2-003545?style=flat-square"/>
@@ -1747,7 +1747,7 @@ endsolid repositorios_por_ano
 
 <p>
   <img src="https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-4.1-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-4.1-3FB950?style=flat-square&logo=springboot&logoColor=white"/>
   <img src="https://img.shields.io/badge/Spring%20Data%20MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 </p>
 
@@ -1830,12 +1830,12 @@ endsolid repositorios_por_ano
 <!-- Vitrine · GitHub: evolução contínua (só LÊ diario/ e cursos.json; não altera scripts nem o bloco de cursos) -->
 <p align="center">
   <a href="../diario/"><img src="https://img.shields.io/github/last-commit/k3vinrich4rd/k3vinrich4rd/main?path=diario&label=di%C3%A1rio%20de%20estudos%20atualizado&style=for-the-badge&color=1f6f3f" alt="Diário de estudos atualizado"/></a>
-  <a href="../diario/"><img src="https://img.shields.io/github/directory-file-count/k3vinrich4rd/k3vinrich4rd/diario?type=file&extension=md&label=dias%20registrados&style=for-the-badge&color=1E3A8A" alt="Dias registrados no diário"/></a>
+  <a href="../diario/"><img src="https://img.shields.io/github/directory-file-count/k3vinrich4rd/k3vinrich4rd/diario?type=file&extension=md&label=dias%20registrados&style=for-the-badge&color=8B5CF6" alt="Dias registrados no diário"/></a>
   <a href="https://devsuperior.club/courses/5"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fcursos.json&query=%24.cursos%5B0%5D.progresso&label=Java%20Spring%20Professional&suffix=%25" alt="Progresso do curso em andamento (cursos.json)"/></a>
 </p>
 <p align="center"><sub>Evolução profissional com método: registro meus estudos em público no <a href="../diario/">diario/</a> (desde 30/10/2026) e, quando cabe, viram código testado no <a href="https://github.com/k3vinrich4rd/rkf_bank">RKF Bank</a>. As porcentagens dos cursos vêm do <code>cursos.json</code>.</sub></p>
 
-> Por mais de 4 anos atuei como **Java backend na Zup**, prestando serviço para o **Itaú**, e sigo **estudando com constância** com um objetivo claro: **chegar a Pleno**. O que separa um Junior de um Pleno não é só saber mais tecnologia: é **entregar com autonomia, qualidade e visão do todo**. Abaixo, o que estou fazendo **agora**, na ordem, e a minha régua com evidências.
+> Por mais de 4 anos atuei como **Java backend na Zup**, em squad que atendia o **Itaú**, e sigo **estudando com constância** com um objetivo claro: **chegar a Pleno**. O que separa um Junior de um Pleno não é só saber mais tecnologia: é **entregar com autonomia, qualidade e visão do todo**. Abaixo, o que estou fazendo **agora**, na ordem, e a minha régua com evidências.
 
 ### 🎯 Agora, em ordem
 
@@ -1848,7 +1848,7 @@ flowchart TB
     B --> C["☕ 3 · Java Spring Expert<br/>API REST + testes<br/>(DevSuperior)"]:::proximo
     C --> D["☁️ 4 · AWS<br/>na prática<br/>(Udemy)"]:::proximo
     D --> E["🤖 5 · IA para backend<br/>(trilha do meu Obsidian)"]:::proximo
-    classDef agora fill:#9e6a03,stroke:#d29922,color:#fff
+    classDef agora fill:#9e6a03,stroke:#a78bfa,color:#fff
     classDef feito fill:#1f6f3f,stroke:#3fb950,color:#fff
     classDef proximo fill:#30363d,stroke:#8b949e,color:#fff
 ```
@@ -1879,7 +1879,7 @@ Banco digital que construí com o Renan e o Fellipe, **MVP concluído**: **360 t
 <summary><b>🎓 2 · Finalizando o Java Spring Professional (DevSuperior)</b> — 🔄 agora</summary>
 <br/>
 
-📈 **Andamento:** <a href="https://devsuperior.club/courses/5"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fcursos.json&query=%24.cursos%5B0%5D.progresso&label=Java%20Spring%20Professional&suffix=%25&color=F97316&style=flat-square" alt="Progresso do Java Spring Professional (cursos.json)"/></a> · 75 de 142 aulas · ✅ 3 de 5 desafios entregues · ⏭️ próximo: desafio *Consulta vendas* (relatório paginado + resumo por vendedor), no capítulo de JPA, SQL e JPQL
+📈 **Andamento:** <a href="https://devsuperior.club/courses/5"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fcursos.json&query=%24.cursos%5B0%5D.progresso&label=Java%20Spring%20Professional&suffix=%25&color=22D3EE&style=flat-square" alt="Progresso do Java Spring Professional (cursos.json)"/></a> · 75 de 142 aulas · ✅ 3 de 5 desafios entregues · ⏭️ próximo: desafio *Consulta vendas* (relatório paginado + resumo por vendedor), no capítulo de JPA, SQL e JPQL
 
 [**Java Spring Professional**](https://devsuperior.club/courses/5), *"seja um profissional no desenvolvimento de API Rest com Java e Spring"*: arquitetura em camadas, DTOs, validação, tratamento de erros (`404`/`422`), Spring Security e testes. Cada aula vira nota no meu Obsidian, com exemplo **com × sem** usando o RKF Bank — por isso vários assuntos já aparecem como **praticados** no painel abaixo.
 
@@ -2274,7 +2274,7 @@ mindmap
 <a name="-segundo-cérebro-estudo-contínuo-prática-no-rkf-bank"></a>
 ### 🧠 Segundo cérebro: estudo contínuo, prática no RKF Bank e na Barbearia Altas Horas
 
-> Por mais de 4 anos atuei como **Java backend na Zup**, prestando serviço para o **Itaú**. Hoje sigo **duas trilhas de estudo** e transformo cada assunto em uma nota no meu Obsidian, com diagrama, exemplo **com × sem** usando o **RKF Bank** (projeto de portfólio) e a **Barbearia Altas Horas**, e como testar. Depois levo o que aprendi para o projeto. Este painel se atualiza sozinho a cada commit.
+> Por mais de 4 anos atuei como **Java backend na Zup**, em squad que atendia o **Itaú**. Hoje sigo **duas trilhas de estudo** e transformo cada assunto em uma nota no meu Obsidian, com diagrama, exemplo **com × sem** usando o **RKF Bank** (projeto de portfólio) e a **Barbearia Altas Horas**, e como testar. Depois levo o que aprendi para o projeto. Este painel se atualiza sozinho a cada commit.
 
 <!-- AUTO:cerebro:START -->
 <div align="center">
@@ -2608,10 +2608,10 @@ public class Kevin extends Developer implements AprendizContinuo {
 
     String nome     = "Kevin Richard";
     String cidade   = "Osasco, SP";
-    String empresa  = "Zup Innovation (grupo Itaú), 2022–2026";
+    String exEmpresa = "ex-Zup Innovation (grupo Itaú), 2022–2026";
     String nivel    = "Junior -> Pleno (em progresso)";
     String entrada  = "Programa Catalisa - Zup Innovation";
-    String agora    = "aberto a novas oportunidades";
+    String agora    = "aberto a propostas: remoto, presencial ou híbrido, início imediato";
 
     List<String> foco       = List.of("Java", "Spring Boot", "APIs REST", "JPA/Hibernate", "Testes", "MongoDB");
     List<String> aprendendo = List.of("AWS", "AI Agents", "Spec-Driven Development", "Skill em IA");
@@ -2780,11 +2780,11 @@ Exemplo do padrão: na nota de **lock otimista**, o "sem" é duas transferência
 
 | Pilar | Status | Foco |
 |---|---|---|
-| ☕ Java + Spring | ![](https://img.shields.io/badge/Em%20andamento-6DB33F?style=flat-square) | Spring Boot, JPA, MongoDB, testes |
+| ☕ Java + Spring | ![](https://img.shields.io/badge/Em%20andamento-3FB950?style=flat-square) | Spring Boot, JPA, MongoDB, testes |
 | ☁️ AWS | ![](https://img.shields.io/badge/Em%20estudo-FF9900?style=flat-square) | EC2, S3, Lambda, IAM, Cloud Practitioner |
 | 🤖 Agent IA | ![](https://img.shields.io/badge/Iniciando-412991?style=flat-square) | LLMs, agentes, integração Java + IA |
 | 🧠 Spec-Driven Dev | ![](https://img.shields.io/badge/Iniciando-0D47A1?style=flat-square) | API First, OpenAPI, contratos |
-| 📈 Skill em IA | ![](https://img.shields.io/badge/Iniciando-F97316?style=flat-square) | Copilot, produtividade técnica com IA |
+| 📈 Skill em IA | ![](https://img.shields.io/badge/Iniciando-22D3EE?style=flat-square) | Copilot, produtividade técnica com IA |
 
 </div>
 
@@ -2946,7 +2946,7 @@ gantt
 <br/>
 
 <p>
-  <img src="https://img.shields.io/badge/Spec--Driven%20Dev-6A1B9A?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Spec--Driven%20Dev-8B5CF6?style=flat-square"/>
   <img src="https://img.shields.io/badge/API%20First-0D47A1?style=flat-square"/>
   <img src="https://img.shields.io/badge/OpenAPI%2FSwagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
 </p>
@@ -2966,7 +2966,7 @@ gantt
 
 <p>
   <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=flat-square&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IA%20Aplicada-F97316?style=flat-square"/>
+  <img src="https://img.shields.io/badge/IA%20Aplicada-22D3EE?style=flat-square"/>
 </p>
 
 - Meu objetivo é transformar IA em **alavanca real de produtividade**, não só em geração de código.
@@ -2986,9 +2986,9 @@ gantt
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/progresso-63%25-F97316?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/progresso-63%25-22D3EE?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-3fb950?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-58a6ff?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-22d3ee?style=for-the-badge"/>
 
 </div>
 
@@ -3133,7 +3133,7 @@ flowchart LR
 
 Tenho 24 anos, sou homem negro, pessoa com deficiência física e moro em Osasco, SP.
 
-Entrei na tecnologia pelo **[Programa Catalisa](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** da **Zup Innovation**. Por mais de 4 anos fui **Desenvolvedor de Software Junior na Zup** (2022–2026), empresa do grupo **[Itaú](https://www.itau.com.br/)**, e prestei serviço para o maior banco privado do Brasil. Hoje estou **aberto a oportunidades** como Desenvolvedor Java e estudo todos os dias para chegar ao nível **Pleno**.
+Entrei na tecnologia pelo **[Programa Catalisa](https://www.linkedin.com/company/zupinnovation/posts/?feedView=all)** da **Zup Innovation**. Por mais de 4 anos fui **Desenvolvedor de Software Junior na Zup** (2022–2026), empresa do grupo **[Itaú](https://www.itau.com.br/)**, em squad que atendia o maior banco privado do Brasil. Hoje estou **aberto a propostas** (remoto, presencial ou híbrido, início imediato) como Desenvolvedor Java e estudo todos os dias para chegar ao nível **Pleno**.
 
 > *Conhecimento não tem teto. Código não tem limite. Só tem próximo nível.*
 
@@ -3152,7 +3152,7 @@ Entrei na tecnologia pelo **[Programa Catalisa](https://www.linkedin.com/company
       "properties": {
         "title": "Osasco, SP",
         "description": "Kevin Richard — Java Backend Developer",
-        "marker-color": "#F97316",
+        "marker-color": "#22D3EE",
         "marker-size": "large",
         "marker-symbol": "rocket"
       },
@@ -3283,7 +3283,7 @@ public void sacar(BigDecimal valor) {
 <!-- AUTO:recrutador:START -->
 | Pergunta | Resposta rápida |
 |---|---|
-| Quem é? | Dev **Java backend**, **4+ anos na Zup Innovation** (serviço para o **Itaú**, 2022–2026), em transição para **Pleno** e **aberto a novas oportunidades** (**13/15** competências já praticadas) |
+| Quem é? | Dev **Java backend**, ex-**Zup Innovation** (2022–2026, 4+ anos, serviço para o **Itaú**), em transição para **Pleno** e **aberto a propostas** (remoto, presencial ou híbrido · início imediato) (**13/15** competências já praticadas) |
 | Em produção? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
 | Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · 🔄 **beta em reta final (release #166 de 01/12/2026; banco em migração para o Neon)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
@@ -3369,10 +3369,10 @@ Dica: **um projeto completo vale mais que vinte exercícios soltos**. Em 2022 cr
 <div align="center">
 
 <!-- AUTO:status:START -->
-<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=F97316&style=flat-square"/>
+<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=22D3EE&style=flat-square"/>
 <img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=3fb950&style=flat-square&logo=junit5&logoColor=white"/>
-<img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=1E3A8A&style=flat-square"/>
-<img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=6A1B9A&style=flat-square"/>
+<img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=8B5CF6&style=flat-square"/>
+<img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=8B5CF6&style=flat-square"/>
 <!-- AUTO:status:END -->
 
 </div>
@@ -3470,16 +3470,16 @@ flowchart LR
 ### 🎯 Metas em andamento: Java + AWS + IA em conjunto
 
 <!-- METAS:START -->
-<p align="center"><img src="https://img.shields.io/badge/Java%20%2B%20AWS%20%2B%20IA-em%20conjunto-F97316?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
+<p align="center"><img src="https://img.shields.io/badge/Java%20%2B%20AWS%20%2B%20IA-em%20conjunto-22D3EE?style=for-the-badge" alt="Java + AWS + IA em conjunto"/></p>
 
 <table>
 <tr>
 <td valign="top" width="33%">
 
 <h3 align="center">☕ Java</h3>
-<p align="center"><img src="https://img.shields.io/badge/63%25-F97316?style=for-the-badge" alt="63%"/><br/><img src="../assets/metas/java.svg" width="100%" alt="Barra de progresso de Java"/></p>
+<p align="center"><img src="https://img.shields.io/badge/63%25-22D3EE?style=for-the-badge" alt="63%"/><br/><img src="../assets/metas/java.svg" width="100%" alt="Barra de progresso de Java"/></p>
 
-<img src="https://img.shields.io/badge/63%25-F97316?style=flat-square" alt="63%"/> <a href="https://devsuperior.club/courses/5/lessons?lessonId=248">Java Spring Professional</a> · DevSuperior<br/><sub>atualizado em 05/12/2026</sub><br/><sub>📚 4/5 capítulos fechados</sub><br/><sub>✅ Componentes e injeção de dependência <code>14/14</code></sub><br/><sub>✅ Modelo de domínio e ORM <code>15/15</code></sub><br/><sub>✅ API REST, camadas, CRUD, exceções, validações <code>23/23</code></sub><br/><sub>✅ JPA, consultas SQL e JPQL <code>38/38</code></sub><br/><sub>⬜ Login e controle de acesso <code>0/34</code></sub><br/><sub>⬜ Homologação e implantação com CI/CD (opcional) <code>0/18</code></sub><br/><br/>
+<img src="https://img.shields.io/badge/63%25-22D3EE?style=flat-square" alt="63%"/> <a href="https://devsuperior.club/courses/5/lessons?lessonId=248">Java Spring Professional</a> · DevSuperior<br/><sub>atualizado em 05/12/2026</sub><br/><sub>📚 4/5 capítulos fechados</sub><br/><sub>✅ Componentes e injeção de dependência <code>14/14</code></sub><br/><sub>✅ Modelo de domínio e ORM <code>15/15</code></sub><br/><sub>✅ API REST, camadas, CRUD, exceções, validações <code>23/23</code></sub><br/><sub>✅ JPA, consultas SQL e JPQL <code>38/38</code></sub><br/><sub>⬜ Login e controle de acesso <code>0/34</code></sub><br/><sub>⬜ Homologação e implantação com CI/CD (opcional) <code>0/18</code></sub><br/><br/>
 <img src="https://img.shields.io/badge/a%20atualizar-8b949e?style=flat-square" alt="a atualizar"/> Java Spring Expert · DevSuperior
 
 </td>
@@ -3522,7 +3522,7 @@ flowchart LR
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=k3vinrich4rd&theme=tokyonight" alt="Contribuições no GitHub mês a mês" width="100%"/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=k3vinrich4rd&theme=tokyonight" alt="GitHub Stats" width="49%"/>
-<img src="https://streak-stats.demolab.com/?user=k3vinrich4rd&theme=tokyonight&hide_border=true&background=0d1117&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=1E3A8A" alt="GitHub Streak" width="49%"/>
+<img src="https://streak-stats.demolab.com/?user=k3vinrich4rd&theme=tokyonight&hide_border=true&background=0d1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=8B5CF6" alt="GitHub Streak" width="49%"/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=k3vinrich4rd&theme=tokyonight" alt="Linguagens por repositório" width="49%"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=k3vinrich4rd&theme=tokyonight" alt="Linguagens por commit" width="49%"/>
@@ -3566,13 +3566,13 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="../assets/chamada.svg" width="100%" alt="Vamos conversar? Desenvolvedor Java backend, 4+ anos na Zup Innovation, aberto a oportunidades. Falar no LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="../assets/chamada.svg" width="100%" alt="Vamos conversar? Desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o Itaú), aberto a propostas remotas, presenciais ou híbridas, com início imediato. Falar no LinkedIn"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,50:1E3A8A,100:1a1a1a&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:8B5CF6,100:1a1a1a&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="footer"/>
 
 <sub>🛠️ <a href="../COMO-FUNCIONA.md">Como este repositório funciona</a> · <a href="../scripts/README.md">como executar os scripts</a></sub>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1500&color=F97316&center=true&vCenter=true&width=500&lines=Sempre+tem+mais+para+aprender.;Sempre+tem+pr%C3%B3ximo+n%C3%ADvel.;C%C3%B3digo+todo+dia.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1500&color=22D3EE&center=true&vCenter=true&width=500&lines=Sempre+tem+mais+para+aprender.;Sempre+tem+pr%C3%B3ximo+n%C3%ADvel.;C%C3%B3digo+todo+dia.)](https://git.io/typing-svg)
 
 </div>
 
@@ -3580,6 +3580,6 @@ flowchart LR
 
 <div align="center">
 
-<p align="center"><sub><a href="03-quiz.md">← anterior</a> · <b>Página 5 de 5</b> · <a href="README.md">voltar ao sumário</a></sub></p>
+<p align="center"><a href="03-quiz.md"><b>← anterior</b></a> · <b>▰▰▰▰▰ Página 5 de 5</b> · <a href="README.md"><b>voltar ao sumário</b></a></p>
 
 </div>

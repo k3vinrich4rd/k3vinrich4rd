@@ -4,23 +4,24 @@
 // formação e a conversa do "Pergunte ao Kevin". Os dados saem do próprio README (ou do progresso.json, no caso do
 // cérebro): o texto continua lá, recolhido em "ver em tabela", e o SVG só desenha o mesmo conteúdo.
 import { xml } from './lib.mjs';
+import { ESCURO as C, SANS, crepusculo, finalizar } from './tema.mjs';
 
-const AZUL = '#1E3A8A';
-const AZUL_CLARO = '#58a6ff';
-const LARANJA = '#F97316';
-const FUNDO = '#0d1117';
-const CARTAO = '#161b22';
-const BORDA = '#30363d';
-const TEXTO = '#e6edf3';
-const APAGADO = '#8b949e';
-const VERDE = '#3fb950';
-const AMARELO = '#d29922';
-const SANS = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif";
+// Paleta "crepúsculo tech" (scripts/tema.mjs). Em andamento = violeta (com ícone e texto, nunca só cor).
+const VIOLETA_FILL = C.violetaFill;
+const AZUL_CLARO = C.ciano; // nome antigo: acento de destaque, agora o ciano
+const CIANO = C.ciano;
+const FUNDO = C.fundo;
+const CARTAO = C.cartao;
+const BORDA = C.borda;
+const TEXTO = C.texto;
+const APAGADO = C.apagado;
+const VERDE = C.verde;
+const AMARELO = C.violeta; // "em andamento"
 
 const cabecalho = (w, h, rotulo) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${xml(rotulo)}">
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->`;
-const marca = `<linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="${AZUL}"/><stop offset="1" stop-color="${LARANJA}"/></linearGradient>`;
+const marca = crepusculo('marca');
 const animacoes = `
     .entra { opacity: 0; animation: entra .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -117,7 +118,7 @@ ${linhas}
   }).join('\n');
   const rotulo = `Segundo cérebro: ${tiles.map(([, v, r, s]) => `${v} ${r} (${s})`).join(', ')}. ` +
     c.trilhas.map((t) => `${capa[t.nome] ?? t.nome}: ${conta(t.modulos.flatMap((m) => m.notas), 'praticado')} de ${t.modulos.flatMap((m) => m.notas).length} praticados`).join('; ');
-  return `${cabecalho(1200, altura, rotulo)}
+  return finalizar(`${cabecalho(1200, altura, rotulo)}
   <defs>${marca}</defs>
   <style>${animacoes}
     .anel { animation: anel 2s cubic-bezier(.2,.8,.2,1) .6s forwards; }
@@ -127,7 +128,7 @@ ${linhas}
 ${blocoTiles}
 ${blocoTrilhas}
 </svg>
-`;
+`, { extra: '.anel { stroke-dashoffset: var(--alvo) !important; }' });
 }
 
 // ---------- 🎯 pilares do PDI ----------
@@ -151,7 +152,7 @@ export function pilares(linhas) {
     ${quebrar(semMarkdown(foco), 28, 3).map((l, k) => `<text x="${x + 20}" y="${212 + k * 17}" style="font: 400 12.5px ${SANS}" fill="${APAGADO}">${xml(l)}</text>`).join('\n    ')}
   </g>`;
   }).join('\n');
-  return `${cabecalho(1200, 280, `PDI 2026, pilares: ${linhas.map(([p, s, f]) => `${p} (${semMarkdown(s.replace(/!\[\]\([^)]*badge\/([^-]+)-.*/, '$1')).replace(/%20/g, ' ')}): ${semMarkdown(f)}`).join('; ')}`)}
+  return finalizar(`${cabecalho(1200, 280, `PDI 2026, pilares: ${linhas.map(([p, s, f]) => `${p} (${semMarkdown(s.replace(/!\[\]\([^)]*badge\/([^-]+)-.*/, '$1')).replace(/%20/g, ' ')}): ${semMarkdown(f)}`).join('; ')}`)}
   <defs>${marca}</defs>
   <style>${animacoes}</style>
   <rect width="1200" height="280" rx="16" fill="${FUNDO}" stroke="${BORDA}"/>
@@ -160,13 +161,13 @@ export function pilares(linhas) {
   <rect x="22" y="52" width="1156" height="2" rx="1" fill="url(#marca)" class="barra"/>
 ${cards}
 </svg>
-`;
+`);
 }
 
 // ---------- 💼 atuação profissional ----------
 
 export function atuacao(linhas) {
-  const cores = [AZUL_CLARO, VERDE, LARANJA, '#a371f7', AMARELO];
+  const cores = [CIANO, VERDE, VIOLETA_FILL, C.violeta, AMARELO];
   const altura = 70 + linhas.length * 58 + 10;
   const itens = linhas.map(([area, competencia], i) => {
     const y = 64 + i * 58;
@@ -185,15 +186,15 @@ export function atuacao(linhas) {
     ${chips}
   </g>`;
   }).join('\n');
-  return `${cabecalho(1200, altura, `Atuação profissional: ${linhas.map(([a, c]) => `${a}: ${semMarkdown(c)}`).join('; ')}`)}
+  return finalizar(`${cabecalho(1200, altura, `Atuação profissional: ${linhas.map(([a, c]) => `${a}: ${semMarkdown(c)}`).join('; ')}`)}
   <defs>${marca}</defs>
   <style>${animacoes}</style>
   <rect width="1200" height="${altura}" rx="16" fill="${FUNDO}" stroke="${BORDA}"/>
   <text x="22" y="40" style="font: 800 21px ${SANS}" fill="${TEXTO}">💼 O que eu levo para o time</text>
-  <text x="1178" y="40" text-anchor="end" style="font: 400 13px ${SANS}" fill="${APAGADO}">Zup Innovation (2022–2026) · serviço para o Itaú</text>
+  <text x="1178" y="40" text-anchor="end" style="font: 400 13px ${SANS}" fill="${APAGADO}">ex-Zup Innovation (2022–2026) · serviço para o Itaú</text>
 ${itens}
 </svg>
-`;
+`);
 }
 
 // ---------- 🎓 formação ----------
@@ -210,12 +211,12 @@ export function formacao(categorias) {
     return `  <g class="entra" style="animation-delay:${(0.1 + i * 0.14).toFixed(2)}s">
     <rect x="${x}" y="66" width="${W}" height="150" rx="14" fill="${CARTAO}" stroke="${BORDA}"/>
     <text x="${x + 20}" y="108" style="font: 28px ${SANS}">${icone}</text>
-    <text x="${x + W - 20}" y="112" text-anchor="end" style="font: 800 40px ${SANS}" fill="${LARANJA}">${cat.cursos.length}</text>
+    <text x="${x + W - 20}" y="112" text-anchor="end" style="font: 800 40px ${SANS}" fill="${CIANO}">${cat.cursos.length}</text>
     ${quebrar(nome, 30, 2).map((l, k) => `<text x="${x + 20}" y="${146 + k * 19}" style="font: 700 15px ${SANS}" fill="${TEXTO}">${xml(l)}</text>`).join('\n    ')}
     <text x="${x + 20}" y="200" style="font: 400 12.5px ${SANS}" fill="${APAGADO}">${xml(quebrar(porInstituicao, 36, 1)[0])}</text>
   </g>`;
   }).join('\n');
-  return `${cabecalho(1200, 236, `Formação e certificações: ${total} cursos. ${categorias.map((c) => `${c.titulo}: ${c.cursos.map(([n, i]) => `${n} (${i})`).join(', ')}`).join('; ')}`)}
+  return finalizar(`${cabecalho(1200, 236, `Formação e certificações: ${total} cursos. ${categorias.map((c) => `${c.titulo}: ${c.cursos.map(([n, i]) => `${n} (${i})`).join(', ')}`).join('; ')}`)}
   <defs>${marca}</defs>
   <style>${animacoes}</style>
   <rect width="1200" height="236" rx="16" fill="${FUNDO}" stroke="${BORDA}"/>
@@ -223,7 +224,7 @@ export function formacao(categorias) {
   <text x="1178" y="40" text-anchor="end" style="font: 400 13px ${SANS}" fill="${APAGADO}">abra cada área abaixo para ver a lista completa</text>
 ${cards}
 </svg>
-`;
+`);
 }
 
 // ---------- 💬 conversa do "Pergunte ao Kevin" ----------
@@ -235,15 +236,15 @@ export function conversa(perguntas) {
     const texto = quebrar(semMarkdown(p), 92, 1)[0];
     const w = Math.min(980, Math.round(texto.length * 7.4 + 40));
     return `  <g class="entra" style="animation-delay:${(0.3 + i * 0.45).toFixed(2)}s">
-    <circle cx="44" cy="${y + 18}" r="16" fill="${AZUL}"/>
-    <text x="44" y="${y + 24}" text-anchor="middle" style="font: 800 16px ${SANS}" fill="#fff">?</text>
+    <circle cx="44" cy="${y + 18}" r="16" fill="${CIANO}"/>
+    <text x="44" y="${y + 24}" text-anchor="middle" style="font: 800 16px ${SANS}" fill="${FUNDO}">?</text>
     <rect x="72" y="${y}" width="${w}" height="36" rx="18" fill="${CARTAO}" stroke="${BORDA}"/>
     <text x="92" y="${y + 23}" style="font: 500 13.5px ${SANS}" fill="${TEXTO}">${xml(texto)}</text>
   </g>`;
   }).join('\n');
   const yk = 60 + perguntas.length * 50 + 6;
   const atraso = (0.3 + perguntas.length * 0.45).toFixed(2);
-  return `${cabecalho(1200, altura, `Pergunte ao Kevin: ${perguntas.map(semMarkdown).join(' ')} As respostas estão logo abaixo.`)}
+  return finalizar(`${cabecalho(1200, altura, `Pergunte ao Kevin: ${perguntas.map(semMarkdown).join(' ')} As respostas estão logo abaixo.`)}
   <defs>${marca}</defs>
   <style>${animacoes}
     .digitando circle { animation: ponto 1.2s ease-in-out infinite; }
@@ -255,14 +256,15 @@ export function conversa(perguntas) {
   <text x="1178" y="38" text-anchor="end" style="font: 400 13px ${SANS}" fill="${APAGADO}">respondidas com o que eu fiz de verdade</text>
 ${bolhas}
   <g class="entra" style="animation-delay:${atraso}s">
-    <rect x="${1200 - 72 - 470}" y="${yk}" width="470" height="40" rx="20" fill="url(#marca)"/>
-    <text x="${1200 - 72 - 235}" y="${yk + 26}" text-anchor="middle" style="font: 700 14px ${SANS}" fill="#fff">Respondo cada uma logo abaixo, é só clicar 👇</text>
-    <circle cx="1156" cy="${yk + 20}" r="16" fill="${LARANJA}"/>
-    <text x="1156" y="${yk + 26}" text-anchor="middle" style="font: 800 16px ${SANS}" fill="#fff">K</text>
+    <rect x="${1200 - 72 - 470}" y="${yk}" width="470" height="40" rx="20" fill="${CARTAO}"/>
+    <rect x="${1200 - 72 - 470 + 1}" y="${yk + 1}" width="468" height="38" rx="19" fill="none" stroke="url(#marca)" stroke-width="2"/>
+    <text x="${1200 - 72 - 235}" y="${yk + 26}" text-anchor="middle" style="font: 700 14px ${SANS}" fill="${TEXTO}">Respondo cada uma logo abaixo, é só clicar 👇</text>
+    <circle cx="1156" cy="${yk + 20}" r="16" fill="${CIANO}"/>
+    <text x="1156" y="${yk + 26}" text-anchor="middle" style="font: 800 16px ${SANS}" fill="${FUNDO}">K</text>
   </g>
   <g class="digitando" transform="translate(${1200 - 72 - 470 - 50} ${yk + 20})"><circle cx="0" r="4" fill="${APAGADO}"/><circle cx="12" r="4" fill="${APAGADO}"/><circle cx="24" r="4" fill="${APAGADO}"/></g>
 </svg>
-`;
+`);
 }
 
 // ---------- aplicação no README ----------

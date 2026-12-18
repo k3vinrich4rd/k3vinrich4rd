@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="684" viewBox="0 0 1200 684" role="img" aria-label="Competências de Pleno: 13 de 15 praticadas. API REST em camadas com DTOs e erros padronizados (praticada); Modelagem JPA: relacionamentos, chave composta, cascata (praticada); Testes unitários, web e de repositório (praticada); Transações e concorrência (praticada); Integração com API externa e falhas (praticada); Logs e rastreabilidade (praticada); CI/CD, segurança e dependências (praticada); Git Flow, PRs e commits semânticos (praticada); Banco NoSQL (praticada); Migrações versionadas (praticada); Autenticação e autorização (praticada); Testes de integração com banco real (praticada); Deploy em nuvem (praticada); Inglês técnico (andamento); Mensageria e microsserviços (planejada)">
+  <title>Competências de Pleno</title>
+  <desc>Competências de Pleno: 13 de 15 praticadas. API REST em camadas com DTOs e erros padronizados (praticada); Modelagem JPA: relacionamentos, chave composta, cascata (praticada); Testes unitários, web e de repositório (praticada); Transações e concorrência (praticada); Integração com API externa e falhas (praticada); Logs e rastreabilidade (praticada); CI/CD, segurança e dependências (praticada); Git Flow, PRs e commits semânticos (praticada); Banco NoSQL (praticada); Migrações versionadas (praticada); Autenticação e autorização (praticada); Testes de integração com banco real (praticada); Deploy em nuvem (praticada); Inglês técnico (andamento); Mensageria e microsserviços (planejada)</desc>
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
     <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
   </defs>
   <style>
@@ -8,155 +10,177 @@
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
     .brilho { opacity: 0; animation: brilho 6s ease-in-out infinite; }
     @keyframes brilho { 0%, 70%, 100% { opacity: 0; } 80% { opacity: 1; } }
-    .pulsa { animation: pulsa 1.4s ease-in-out infinite; }
+    .check { stroke-dasharray: 14; stroke-dashoffset: 14; animation: traca .7s ease-out forwards; }
+    @keyframes traca { to { stroke-dashoffset: 0; } }
+    .pulsa { animation: pulsa 1.8s ease-in-out infinite; }
     @keyframes pulsa { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
     .barra { transform: scaleX(0); transform-origin: left; animation: cresce 2s cubic-bezier(.2,.8,.2,1) .2s forwards; }
     @keyframes cresce { to { transform: scaleX(1); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    @media (prefers-reduced-motion: reduce) {
+      .card { opacity: 1 !important; }
+      .brilho { opacity: 1 !important; }
+      .check { stroke-dashoffset: 0 !important; }
+      .barra { transform: none !important; }
+    }
   </style>
-  <rect width="1200" height="684" rx="16" fill="#0d1117" stroke="#30363d"/>
-  <text x="18" y="38" style="font: 800 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">🧩 Competências de Pleno</text>
-  <text x="18" y="60" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">cada uma com evidência em projeto público</text>
-  <rect x="860" y="30" width="320" height="12" rx="6" fill="#21262d"/>
+  <rect width="1200" height="684" rx="16" fill="#0D1117" stroke="#30363D"/>
+  <text x="18" y="38" style="font: 800 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">🧩 Competências de Pleno</text>
+  <text x="18" y="60" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">cada uma com evidência em projeto público · ✅ praticada · 🔄 em andamento · ⏳ planejada</text>
+  <rect x="860" y="30" width="320" height="12" rx="6" fill="#21262D"/>
   <rect x="860" y="30" width="277" height="12" rx="6" fill="url(#marca)" class="barra"/>
-  <text x="1180" y="62" text-anchor="end" style="font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#F97316">13 / 15 praticadas</text>
+  <text x="1180" y="62" text-anchor="end" style="font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#22D3EE">13 / 15 praticadas</text>
   <g class="card" style="animation-delay:0.15s">
-    <rect x="16" y="78" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="16" y="92" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="16" y="78" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="16" y="92" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="16" y="78" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:1.60s"/>
+    <g transform="translate(366 102)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.60s"/></g>
     <text x="36" y="114" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🌐</text>
-    <text x="74" y="108" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">API REST em camadas com DTOs e</text>
-    <text x="74" y="127" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">erros padronizados</text>
-    <text x="74" y="162" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank, DSCommerce, Worksho…</text>
-    <text x="378" y="162" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="74" y="108" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">API REST em camadas com DTOs e</text>
+    <text x="74" y="127" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">erros padronizados</text>
+    <text x="74" y="162" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank, DSCommerce, Worksho…</text>
+    <text x="378" y="162" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:0.24s">
-    <rect x="408" y="78" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="408" y="92" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="408" y="78" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="408" y="92" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="408" y="78" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:1.85s"/>
+    <g transform="translate(758 102)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.72s"/></g>
     <text x="428" y="114" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🗃️</text>
-    <text x="466" y="108" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Modelagem JPA: relacionamentos,</text>
-    <text x="466" y="127" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">chave composta, cascata</text>
-    <text x="466" y="162" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">Workshop JPA, DSCommerce, RKF…</text>
-    <text x="770" y="162" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="466" y="108" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Modelagem JPA: relacionamentos,</text>
+    <text x="466" y="127" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">chave composta, cascata</text>
+    <text x="466" y="162" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">Workshop JPA, DSCommerce, RKF…</text>
+    <text x="770" y="162" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:0.33s">
-    <rect x="800" y="78" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="800" y="92" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="800" y="78" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="800" y="92" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="800" y="78" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:2.10s"/>
+    <g transform="translate(1150 102)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.84s"/></g>
     <text x="820" y="114" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🧪</text>
-    <text x="858" y="108" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Testes unitários, web e de</text>
-    <text x="858" y="127" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">repositório</text>
-    <text x="858" y="162" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank</text>
-    <text x="1162" y="162" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="858" y="108" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Testes unitários, web e de</text>
+    <text x="858" y="127" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">repositório</text>
+    <text x="858" y="162" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank</text>
+    <text x="1162" y="162" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:0.42s">
-    <rect x="16" y="198" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="16" y="212" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="16" y="198" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="16" y="212" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="16" y="198" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:2.35s"/>
+    <g transform="translate(366 222)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:0.96s"/></g>
     <text x="36" y="234" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🔒</text>
-    <text x="74" y="228" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Transações e concorrência</text>
-    <text x="74" y="282" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank</text>
-    <text x="378" y="282" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="74" y="228" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Transações e concorrência</text>
+    <text x="74" y="282" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank</text>
+    <text x="378" y="282" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:0.51s">
-    <rect x="408" y="198" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="408" y="212" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="408" y="198" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="408" y="212" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="408" y="198" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:2.60s"/>
+    <g transform="translate(758 222)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.08s"/></g>
     <text x="428" y="234" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🔌</text>
-    <text x="466" y="228" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Integração com API externa e</text>
-    <text x="466" y="247" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">falhas</text>
-    <text x="466" y="282" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank</text>
-    <text x="770" y="282" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="466" y="228" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Integração com API externa e</text>
+    <text x="466" y="247" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">falhas</text>
+    <text x="466" y="282" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank</text>
+    <text x="770" y="282" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:0.60s">
-    <rect x="800" y="198" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="800" y="212" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="800" y="198" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="800" y="212" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="800" y="198" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:2.85s"/>
+    <g transform="translate(1150 222)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.20s"/></g>
     <text x="820" y="234" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🔎</text>
-    <text x="858" y="228" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Logs e rastreabilidade</text>
-    <text x="858" y="282" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank</text>
-    <text x="1162" y="282" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="858" y="228" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Logs e rastreabilidade</text>
+    <text x="858" y="282" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank</text>
+    <text x="1162" y="282" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:0.69s">
-    <rect x="16" y="318" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="16" y="332" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="16" y="318" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="16" y="332" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="16" y="318" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:3.10s"/>
+    <g transform="translate(366 342)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.32s"/></g>
     <text x="36" y="354" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">⚙️</text>
-    <text x="74" y="348" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">CI/CD, segurança e dependências</text>
-    <text x="74" y="402" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank</text>
-    <text x="378" y="402" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="74" y="348" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">CI/CD, segurança e dependências</text>
+    <text x="74" y="402" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank</text>
+    <text x="378" y="402" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:0.78s">
-    <rect x="408" y="318" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="408" y="332" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="408" y="318" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="408" y="332" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="408" y="318" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:3.35s"/>
+    <g transform="translate(758 342)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.44s"/></g>
     <text x="428" y="354" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🌿</text>
-    <text x="466" y="348" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Git Flow, PRs e commits semânticos</text>
-    <text x="466" y="402" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank</text>
-    <text x="770" y="402" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="466" y="348" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Git Flow, PRs e commits semânticos</text>
+    <text x="466" y="402" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank</text>
+    <text x="770" y="402" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:0.87s">
-    <rect x="800" y="318" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="800" y="332" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="800" y="318" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="800" y="332" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="800" y="318" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:3.60s"/>
+    <g transform="translate(1150 342)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.56s"/></g>
     <text x="820" y="354" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🍃</text>
-    <text x="858" y="348" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Banco NoSQL</text>
-    <text x="858" y="402" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">Workshop MongoDB</text>
-    <text x="1162" y="402" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="858" y="348" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Banco NoSQL</text>
+    <text x="858" y="402" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">Workshop MongoDB</text>
+    <text x="1162" y="402" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:0.96s">
-    <rect x="16" y="438" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="16" y="452" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="16" y="438" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="16" y="452" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="16" y="438" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:3.85s"/>
+    <g transform="translate(366 462)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.68s"/></g>
     <text x="36" y="474" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🛫</text>
-    <text x="74" y="468" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Migrações versionadas</text>
-    <text x="74" y="522" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank</text>
-    <text x="378" y="522" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="74" y="468" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Migrações versionadas</text>
+    <text x="74" y="522" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank</text>
+    <text x="378" y="522" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:1.05s">
-    <rect x="408" y="438" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="408" y="452" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="408" y="438" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="408" y="452" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="408" y="438" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:4.10s"/>
+    <g transform="translate(758 462)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.80s"/></g>
     <text x="428" y="474" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🛡️</text>
-    <text x="466" y="468" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Autenticação e autorização</text>
-    <text x="466" y="522" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank</text>
-    <text x="770" y="522" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="466" y="468" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Autenticação e autorização</text>
+    <text x="466" y="522" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank</text>
+    <text x="770" y="522" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:1.14s">
-    <rect x="800" y="438" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="800" y="452" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="800" y="438" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="800" y="452" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="800" y="438" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:4.35s"/>
+    <g transform="translate(1150 462)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:1.92s"/></g>
     <text x="820" y="474" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🐳</text>
-    <text x="858" y="468" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Testes de integração com banco</text>
-    <text x="858" y="487" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">real</text>
-    <text x="858" y="522" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank</text>
-    <text x="1162" y="522" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="858" y="468" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Testes de integração com banco</text>
+    <text x="858" y="487" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">real</text>
+    <text x="858" y="522" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank</text>
+    <text x="1162" y="522" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:1.23s">
-    <rect x="16" y="558" width="376" height="104" rx="12" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
-    <rect x="16" y="572" width="4" height="76" rx="2" fill="#3fb950"/>
+    <rect x="16" y="558" width="376" height="104" rx="12" fill="#161B22" stroke="#3FB950" stroke-opacity=".55"/>
+    <rect x="16" y="572" width="4" height="76" rx="2" fill="#3FB950"/>
     <rect x="16" y="558" width="376" height="104" rx="12" fill="url(#brilho)" class="brilho" style="animation-delay:4.60s"/>
+    <g transform="translate(366 582)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.04s"/></g>
     <text x="36" y="594" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">☁️</text>
-    <text x="74" y="588" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Deploy em nuvem</text>
-    <text x="74" y="642" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">RKF Bank em produção: site na…</text>
-    <text x="378" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3fb950">✅ praticada</text>
+    <text x="74" y="588" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Deploy em nuvem</text>
+    <text x="74" y="642" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank em produção: site na…</text>
+    <text x="378" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:1.32s">
-    <rect x="408" y="558" width="376" height="104" rx="12" fill="#161b22" stroke="#d29922" stroke-opacity=".55"/>
-    <rect x="408" y="572" width="4" height="76" rx="2" fill="#d29922" class="pulsa"/>
+    <rect x="408" y="558" width="376" height="104" rx="12" fill="#161B22" stroke="#A78BFA" stroke-opacity=".55"/>
+    <rect x="408" y="572" width="4" height="76" rx="2" fill="#A78BFA" class="pulsa"/>
     
     <text x="428" y="594" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">🗣️</text>
-    <text x="466" y="588" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Inglês técnico</text>
-    <text x="466" y="642" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">em andamento</text>
-    <text x="770" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#d29922">🔄 em andamento</text>
+    <text x="466" y="588" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Inglês técnico</text>
+    <text x="466" y="642" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">em andamento</text>
+    <text x="770" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#A78BFA">🔄 em andamento</text>
   </g>
   <g class="card" style="animation-delay:1.41s">
-    <rect x="800" y="558" width="376" height="104" rx="12" fill="#161b22" stroke="#8b949e" stroke-opacity=".55" stroke-dasharray="6 5"/>
-    <rect x="800" y="572" width="4" height="76" rx="2" fill="#8b949e"/>
+    <rect x="800" y="558" width="376" height="104" rx="12" fill="#161B22" stroke="#8B949E" stroke-opacity=".55" stroke-dasharray="6 5"/>
+    <rect x="800" y="572" width="4" height="76" rx="2" fill="#8B949E"/>
     
     <text x="820" y="594" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">📨</text>
-    <text x="858" y="588" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#e6edf3">Mensageria e microsserviços</text>
-    <text x="858" y="642" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">Outbox do comprovante pronto…</text>
-    <text x="1162" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8b949e">⏳ planejada</text>
+    <text x="858" y="588" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Mensageria e microsserviços</text>
+    <text x="858" y="642" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">Outbox do comprovante pronto…</text>
+    <text x="1162" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">⏳ planejada</text>
   </g>
 </svg>

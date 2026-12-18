@@ -1,28 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-label="Avatar do Kevin acenando: Oi! Eu sou o Kevin, dev Java backend">
-  <!-- Avatar do banner antigo, maior e com balão. Desenho em scripts/svgs.mjs (avatar); este arquivo é estático. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-label="Avatar do Kevin acenando: Oi! Eu sou o Kevin, dev Java backend. Osasco/SP, Júnior ou Pleno, remoto, presencial ou híbrido, início imediato">
+  <title>Avatar do Kevin acenando</title>
+  <desc>Avatar do Kevin acenando: Oi! Eu sou o Kevin, dev Java backend. Osasco/SP, Júnior ou Pleno, remoto, presencial ou híbrido, início imediato</desc>
+  <!-- Avatar do Kevin, maior e com balão. Desenho em scripts/svgs.mjs (avatar); este arquivo é estático. -->
+  <defs><linearGradient id="cre" x1="0" x2="1"><stop offset="0" stop-color="#0E7490"/><stop offset="1" stop-color="#6D28D9"/></linearGradient></defs>
   <style>
     .aceno { animation: aceno 1.8s ease-in-out infinite; }
     @keyframes aceno { 0%,55%,100% { transform: rotate(0deg); } 12%,36% { transform: rotate(16deg); } 24%,48% { transform: rotate(-10deg); } }
     .balao { transform-box: fill-box; transform-origin: 0% 60%; animation: balao .7s cubic-bezier(.2,.8,.2,1) .2s both; }
     @keyframes balao { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
     .a { font: 800 26px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif; fill: #0d1117; }
-    .b { font: 400 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif; fill: #57606a; }
+    .b { font: 400 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif; fill: #4A545F; }
     @media (prefers-reduced-motion: reduce) { .aceno, .balao { animation: none; } }
   </style>
   <g class="balao">
-    <path d="M232 112 L214 126 L232 134 Z" fill="#ffffff" stroke="#F97316" stroke-width="2.5" stroke-linejoin="round"/>
-    <rect x="232" y="52" width="388" height="132" rx="20" fill="#ffffff" stroke="#F97316" stroke-width="2.5"/>
+    <path d="M232 112 L214 126 L232 134 Z" fill="#ffffff" stroke="#22D3EE" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="232" y="52" width="388" height="144" rx="20" fill="#ffffff" stroke="url(#cre)" stroke-width="3"/>
     <rect x="231" y="114" width="4" height="18" fill="#ffffff"/>
     <text x="258" y="98" class="a">Oi! Eu sou o Kevin,</text>
     <text x="258" y="132" class="a">dev Java backend 👋</text>
-    <text x="258" y="164" class="b">Osasco/SP · Júnior ou Pleno · início imediato</text>
+    <text x="258" y="160" class="b">Osasco/SP · Júnior ou Pleno · início imediato</text>
+    <text x="258" y="180" class="b">remoto, presencial ou híbrido · início imediato</text>
   </g>
   <g transform="translate(28 22) scale(1.75)">
     <g class="">
       <ellipse cx="50" cy="121" rx="30" ry="3" fill="#000" opacity=".35"/>
-      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="#1E3A8A"/>
-      <path d="M50 80 L50 120" stroke="#F97316" stroke-width="2.5"/>
-      <path d="M38 80 Q50 92 62 80" fill="none" stroke="#0a2c52" stroke-width="3"/>
+      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="#8B5CF6"/>
+      <path d="M50 80 L50 120" stroke="#22D3EE" stroke-width="2.5"/>
+      <path d="M38 80 Q50 92 62 80" fill="none" stroke="#5b21b6" stroke-width="3"/>
       <rect x="42" y="62" width="16" height="18" rx="5" fill="#45281a"/>
       <circle cx="28" cy="46" r="5.5" fill="#45281a"/>
       <circle cx="72" cy="46" r="5.5" fill="#45281a"/>
@@ -38,7 +42,7 @@
       <path d="M45 63.5 C46 66 48 69.5 50 70.5 C52 69.5 54 66 55 63.5 C53 64.6 47 64.6 45 63.5 Z" fill="#121212"/>
       <path d="M45 59.4 Q50 62.6 55 59.4" stroke="#f2e6dc" stroke-width="1.8" fill="none" stroke-linecap="round"/>
       <g class="aceno" style="transform-origin: 80px 92px">
-        <path d="M78 92 Q92 74 94 56" stroke="#1E3A8A" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <path d="M78 92 Q92 74 94 56" stroke="#8B5CF6" stroke-width="11" stroke-linecap="round" fill="none"/>
         <circle cx="94" cy="52" r="7" fill="#5a3520"/>
       </g>
     </g>

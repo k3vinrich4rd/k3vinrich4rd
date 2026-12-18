@@ -1,25 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="Capítulo 16 de 18: ⏱️ Últimos commits e metas">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="Capítulo 16 de 18: ⏱️ Últimos commits e metas">
+  <title>Capítulo 16 de 18</title>
+  <desc>Capítulo 16 de 18: ⏱️ Últimos commits e metas</desc>
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
+  <defs>
+    <linearGradient id="cre" x1="0" x2="1"><stop class="g1" offset="0"/><stop class="g2" offset="1"/></linearGradient>
+    <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="fio"><rect x="0" y="52" width="1200" height="3"/></clipPath>
+  </defs>
   <style>
-    .papel { fill: #fffdf5; stroke: #d9d2bd; }
-    .pauta { stroke: #a9c7ea; stroke-width: 1; }
-    .margem { stroke: #e0605a; stroke-width: 1.6; }
-    .tinta { fill: #1f3a5f; }
-    .leve { fill: #7a7566; }
-    .furo { fill: #e9e4d2; stroke: #cfc8b0; }
-    @media (prefers-color-scheme: dark) {
-      .papel { fill: #1b2230; stroke: #2d3748; }
-      .pauta { stroke: #2f4a6e; }
-      .margem { stroke: #c25550; }
-      .tinta { fill: #dbe7fb; }
-      .leve { fill: #8b97ab; }
-      .furo { fill: #0d1117; stroke: #2d3748; }
+    .fundo { fill: #0D1117; stroke: #30363D; }
+    .titulo { fill: #E6EDF3; }
+    .leve { fill: #8B949E; }
+    .prompt { fill: #22D3EE; }
+    .trilho { fill: #21262D; }
+    .g1 { stop-color: #22D3EE; } .g2 { stop-color: #8B5CF6; }
+    @media (prefers-color-scheme: light) {
+      .fundo { fill: #F6F8FA; stroke: #D0D7DE; }
+      .titulo { fill: #1F2328; }
+      .leve { fill: #59636E; }
+      .prompt { fill: #0E7490; }
+      .trilho { fill: #D8DEE4; }
+      .g1 { stop-color: #0E7490; } .g2 { stop-color: #6D28D9; }
+    }
+    .cursor { animation: pisca 1.1s step-end infinite; }
+    @keyframes pisca { 50% { opacity: 0; } }
+    .entra { opacity: 0; animation: entra .7s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes entra { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+    .enche, .seg { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: enche 1.2s cubic-bezier(.2,.8,.2,1) .3s forwards; }
+    @keyframes enche { to { transform: scaleX(1); } }
+    .passa { animation: passa 4.2s ease-in-out infinite; }
+    @keyframes passa { 0% { transform: translateX(-300px); } 65%, 100% { transform: translateX(1500px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    @media (prefers-reduced-motion: reduce) {
+      .entra { opacity: 1 !important; }
+      .enche, .seg { transform: none !important; }
+      .passa { display: none; }
     }
   </style>
-  <rect x=".5" y=".5" width="1199" height="51" rx="6" class="papel"/>
-  <path class="pauta" d="M0 17H1200M0 33H1200M0 49H1200" fill="none"/>
-  <line class="margem" x1="64" y1="0" x2="64" y2="52"/>
-  <circle cx="30" cy="26" r="7" class="furo"/>
-  <text x="84" y="32" class="tinta" style="font: 700 21px 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive">Cap. 16 · ⏱️ Últimos commits e metas</text>
-  <text x="1180" y="32" text-anchor="end" class="leve" style="font: 400 15px 'Segoe Print', 'Bradley Hand', 'Comic Sans MS', 'Chalkboard SE', cursive">pág. 16/18</text>
+  <rect x=".5" y=".5" width="1199" height="55" rx="10" class="fundo"/>
+  <rect x="0" y="52" width="1200" height="3" fill="url(#cre)"/>
+  <g clip-path="url(#fio)"><rect class="passa" x="0" y="52" width="300" height="3" fill="url(#brilho)"/></g>
+  <text x="26" y="35" class="prompt" style="font: 700 22px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace">❯</text>
+  <text x="58" y="35" class="titulo entra" style="font: 800 21px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Cap. 16 · ⏱️ Últimos commits e metas<tspan class="prompt cursor" style="font-family: Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace"> ▌</tspan></text>
+  <text x="1018" y="31" text-anchor="end" class="leve" style="font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">capítulo 16 de 18</text>
+  <rect x="1030" y="21" width="150" height="8" rx="4" class="trilho"/><rect x="1030" y="21" width="133" height="8" rx="4" fill="url(#cre)" class="enche"/>
 </svg>

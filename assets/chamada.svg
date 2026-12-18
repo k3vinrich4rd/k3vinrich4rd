@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Vamos conversar? Desenvolvedor Java backend, 4+ anos na Zup Innovation, aberto a oportunidades. Clique para falar comigo no LinkedIn.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Vamos conversar? Desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o Itaú), 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. Clique para falar comigo no LinkedIn.">
+  <title>Vamos conversar? Desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o </title>
+  <desc>Vamos conversar? Desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o Itaú), 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. Clique para falar comigo no LinkedIn.</desc>
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#F97316"/></linearGradient>
-    <radialGradient id="g1" cx=".2" cy=".3" r=".7"><stop offset="0" stop-color="#1E3A8A" stop-opacity=".6"/><stop offset="1" stop-color="#1E3A8A" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g2" cx=".85" cy=".8" r=".6"><stop offset="0" stop-color="#F97316" stop-opacity=".35"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <radialGradient id="g1" cx=".2" cy=".3" r=".7"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".35"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".85" cy=".8" r=".6"><stop offset="0" stop-color="#22D3EE" stop-opacity=".22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .onda { animation: onda 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
@@ -14,15 +16,19 @@
     @keyframes aceno { 0%,55%,100% { transform: rotate(0deg); } 12%,36% { transform: rotate(16deg); } 24%,48% { transform: rotate(-10deg); } }
     .anda-avatar { animation: passo .5s ease-in-out infinite alternate; }
     @keyframes passo { from { transform: translateY(0); } to { transform: translateY(-4px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    @media (prefers-reduced-motion: reduce) {
+      .entra { opacity: 1 !important; }
+    }
   </style>
-  <rect width="1200" height="210" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <rect width="1200" height="210" rx="16" fill="#0D1117" stroke="#30363D"/>
   <rect width="1200" height="210" rx="16" fill="url(#g1)"/><rect width="1200" height="210" rx="16" fill="url(#g2)"/>
   <g transform="translate(44 46) scale(1.05)">
     <g class="">
       <ellipse cx="50" cy="121" rx="30" ry="3" fill="#000" opacity=".35"/>
-      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="#1E3A8A"/>
-      <path d="M50 80 L50 120" stroke="#F97316" stroke-width="2.5"/>
-      <path d="M38 80 Q50 92 62 80" fill="none" stroke="#0a2c52" stroke-width="3"/>
+      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="#8B5CF6"/>
+      <path d="M50 80 L50 120" stroke="#22D3EE" stroke-width="2.5"/>
+      <path d="M38 80 Q50 92 62 80" fill="none" stroke="#5B21B6" stroke-width="3"/>
       <rect x="42" y="62" width="16" height="18" rx="5" fill="#45281a"/>
       <circle cx="28" cy="46" r="5.5" fill="#45281a"/>
       <circle cx="72" cy="46" r="5.5" fill="#45281a"/>
@@ -38,17 +44,20 @@
       <path d="M45 63.5 C46 66 48 69.5 50 70.5 C52 69.5 54 66 55 63.5 C53 64.6 47 64.6 45 63.5 Z" fill="#121212"/>
       <path d="M45 59.4 Q50 62.6 55 59.4" stroke="#f2e6dc" stroke-width="1.8" fill="none" stroke-linecap="round"/>
       <g class="aceno" style="transform-origin: 80px 92px">
-        <path d="M78 92 Q92 74 94 56" stroke="#1E3A8A" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <path d="M78 92 Q92 74 94 56" stroke="#8B5CF6" stroke-width="11" stroke-linecap="round" fill="none"/>
         <circle cx="94" cy="52" r="7" fill="#5a3520"/>
       </g>
     </g>
   </g>
   <text x="180" y="88" class="entra" style="font: 800 34px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; animation-delay:.2s" fill="#fff">Vamos conversar?</text>
-  <text x="182" y="122" class="entra" style="font: 400 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; animation-delay:.4s" fill="#c9d1d9">Desenvolvedor Java backend · 4+ anos na Zup Innovation (2022–2026, serviço para o Itaú)</text>
-  <text x="182" y="150" class="entra" style="font: 400 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; animation-delay:.6s" fill="#8b949e">Aberto a oportunidades · Java · Spring Boot · APIs REST · JPA · Testes · CI/CD</text>
-  <g transform="translate(860 70)">
-    <rect width="290" height="64" rx="32" fill="none" stroke="#F97316" stroke-width="2" class="onda"/>
-    <rect width="290" height="64" rx="32" fill="url(#marca)"/>
-    <text x="145" y="40" text-anchor="middle" style="font: 700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">Falar no LinkedIn  ›</text>
+  <text x="182" y="120" class="entra" style="font: 400 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; animation-delay:.4s" fill="#C9D1D9">Desenvolvedor Java backend · ex-Zup Innovation (2022–2026, serviço para o Itaú)</text>
+  <text x="182" y="146" class="entra" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; animation-delay:.6s" fill="#C9D1D9">4+ anos de experiência · aberto a propostas: remoto, presencial ou híbrido · início imediato</text>
+  <text x="182" y="172" class="entra" style="font: 400 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; animation-delay:.8s" fill="#8B949E">Java · Spring Boot · APIs REST · JPA · Testes · CI/CD</text>
+  <g transform="translate(870 70)">
+    <rect width="290" height="64" rx="32" fill="none" stroke="#22D3EE" stroke-width="2" class="onda"/>
+    <rect width="290" height="64" rx="32" fill="#161B22"/>
+    <rect width="290" height="64" rx="32" fill="url(#marca)" opacity=".18"/>
+    <rect x="1" y="1" width="288" height="62" rx="31" fill="none" stroke="url(#marca)" stroke-width="2"/>
+    <text x="145" y="40" text-anchor="middle" style="font: 700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Falar no LinkedIn  ›</text>
   </g>
 </svg>
