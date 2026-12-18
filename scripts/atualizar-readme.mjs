@@ -46,7 +46,7 @@ function blocoAgora() {
     '- 💈 **Barbearia Altas Horas:** beta em reta final (painel e últimos ajustes), depois na web e na Play Store',
     curso && `- 🎓 **${curso.nome}:** ${curso.progresso}% (${curso.aulas.feitas} de ${curso.aulas.total} aulas), lido na plataforma em ${dataBr(cursos.atualizado)}`,
     fechado && `- ✅ **RKF Bank:** ${fechado.replace(/ — (\d{4}-\d{2}-\d{2})$/, (_, d) => ` (${dataBr(d)})`)}`,
-    ...abertos.slice(0, 2).map((t) => `- 🔨 Em aberto: ${t}`),
+    ...abertos.slice(0, 2).map((t) => `- 🔨 Em aberto no RKF Bank: ${t}`),
     `- 🎯 Foco de estudo: **${apelido(p.foco)}**`,
   ].filter(Boolean);
   return `**📦 Últimas entregas**\n\n${linhas.join('\n')}`;
@@ -89,7 +89,7 @@ function blocoRecrutador() {
 |---|---|
 | Quem é? | Dev **Java backend**, **4+ anos na Zup Innovation** (serviço para o **Itaú**, 2022–2026), em transição para **Pleno** e **aberto a novas oportunidades** (**${regua.praticadas}/${regua.total}** competências já praticadas) |
 | Em produção? | **[RKF Bank](https://github.com/${USUARIO}/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **${rkf.testes} testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
-| Construindo agora? | **[Barbearia Altas Horas](https://github.com/${USUARIO}/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · ✅ **beta 100% no ar (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
+| Construindo agora? | **[Barbearia Altas Horas](https://github.com/${USUARIO}/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · 🔄 **beta em reta final (painel e últimos ajustes), depois na web e na Play Store (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
 | O que está estudando? | ${p.trilha.map(apelido).join(' → ')} |
 | Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com) |`;
