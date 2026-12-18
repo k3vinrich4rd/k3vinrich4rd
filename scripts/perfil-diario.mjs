@@ -129,7 +129,7 @@ function lerMetas() {
   }
   return m;
 }
-const corPct = (pct) => (pct === null ? '8b949e' : pct >= 100 ? '3fb950' : pct > 0 ? '22D3EE' : '8b949e');
+const corPct = (pct) => (pct === null ? '59636E' : pct >= 100 ? '1A7F37' : pct > 0 ? '0E7490' : '59636E');
 const esc = (t) => encodeURIComponent(String(t)).replace(/-/g, '--').replace(/_/g, '__');
 const selo = (rotulo, pct, estilo = 'flat-square') =>
   `https://img.shields.io/badge/${rotulo ? `${esc(rotulo)}-` : ''}${esc(pct === null ? 'a atualizar' : `${pct}%`)}-${corPct(pct)}?style=${estilo}`;
