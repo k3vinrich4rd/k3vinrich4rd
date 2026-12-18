@@ -1,5 +1,5 @@
 ---
-atualizado: 2026-11-13
+atualizado: 2026-12-17
 fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 ---
 # Progresso do Kevin
@@ -10,16 +10,16 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 
 | | Projeto | Último commit | Data |
 |:-:|---|---|---|
-| 📦 | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`664c4f0`](https://github.com/k3vinrich4rd/cpf-utils/commit/664c4f02c74492d8e520af9514600e4e2f7bee4c) docs(readme): adiciona Por que existe e O que aprendi | 09/11/2026 |
-| 📦 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`8510d19`](https://github.com/k3vinrich4rd/rkf_bank/commit/8510d19697631c6fda2f728aaa4803462ef4a1c5) docs(readme): bloco de revisão técnica em 2 minutos no topo | 06/11/2026 |
-| 📦 | [`JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) | [`f430211`](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM/commit/f430211de74e8756ebb6520b13b52ea0bae60578) refactor: renomeia OrdemItem para OrderItem | 28/10/2026 |
-| 📦 | [`desafio-devsuperior-componentes-injecao-dependencia`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) | [`4997708`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia/commit/4997708166e270a54829b3ea94912378a03fa100) revert: main volta a ter so o desafio de componentes (o ORM foi para desafio-dev | 28/10/2026 |
-| 📦 | [`desafio-devsuperior-crud-clientes`](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) | [`9b0eb79`](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes/commit/9b0eb794bf407bdbe22af1196065717ef72591a9) feat: implementando correcao sugerida no feedback | 05/10/2026 |
-| 📦 | [`workshop-springboot4-mongodb`](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb) | [`ecad5ce`](https://github.com/k3vinrich4rd/workshop-springboot4-mongodb/commit/ecad5cec16d1f5ef7b606e6f8b5daf5ce74ade25) feat: Implementando ajustes no projeto | 15/09/2026 |
-| 📦 | [`Curso-Java-COMPLETO-Programa-o-Orientada-a-Objetos-Projetos`](https://github.com/k3vinrich4rd/Curso-Java-COMPLETO-Programa-o-Orientada-a-Objetos-Projetos) | [`9b33db9`](https://github.com/k3vinrich4rd/Curso-Java-COMPLETO-Programa-o-Orientada-a-Objetos-Projetos/commit/9b33db9d76858e15d3bd1d01e8fb610ebe997f69) feat: implementando mudanças de organização | 31/08/2026 |
-| 📦 | [`desafio-devsuperior-modelo-orm`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) | [`757f944`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm/commit/757f944837b07f090ea785449adbc2b0e28cd45e) docs: atualiza informações do README | 27/10/2025 |
+| 📦 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`930ff74`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/930ff748851c706d5f7886e641a8a125811c15da) fix(painel): reserva a altura do calendário e da página enquanto a sessão carreg | 17/12/2026 |
+| 📦 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | 10/12/2026 |
+| 📦 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | 02/12/2026 |
+| 📦 | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`13b4f67`](https://github.com/k3vinrich4rd/lk-bank/commit/13b4f674c3f453a38fa23eab0183fa6e2b6e753c) docs: guia de leitura do repositório | 02/12/2026 |
+| 📦 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | 02/12/2026 |
+| 📦 | [`intensivao-java-spring`](https://github.com/k3vinrich4rd/intensivao-java-spring) | [`dfc967d`](https://github.com/k3vinrich4rd/intensivao-java-spring/commit/dfc967d17362c450dcc8e34f77cf26f96cb9e2ad) docs: guia de leitura do repositório | 02/12/2026 |
+| 📦 | [`gado-control`](https://github.com/k3vinrich4rd/gado-control) | [`33c02cb`](https://github.com/k3vinrich4rd/gado-control/commit/33c02cbcd02cca8a7f597d64b4fe0621f068c497) docs: guia de leitura do repositório | 02/12/2026 |
+| 📦 | [`desafio-devsuperior-modelo-orm`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) | [`778dc81`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm/commit/778dc8144201567738ed329a48bea4885f80a467) docs: guia de leitura do repositório | 02/12/2026 |
 
-<sub>🤖 Atualizado em 13/11/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
+<sub>🤖 Atualizado em 17/12/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
 
 ## 🎯 Metas (Java + AWS + IA, em conjunto)
 
@@ -52,4 +52,4 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 
 ## 📓 Diário de hoje
 
-[diario/2026-11-13.md](https://github.com/k3vinrich4rd/k3vinrich4rd/blob/main/diario/2026-11-13.md) · fonte: obsidian
+[diario/2026-12-17.md](https://github.com/k3vinrich4rd/k3vinrich4rd/blob/main/diario/2026-12-17.md) · fonte: github
