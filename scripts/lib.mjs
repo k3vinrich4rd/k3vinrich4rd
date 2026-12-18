@@ -65,3 +65,9 @@ export function substituirBloco(md, nome, conteudo) {
 }
 
 export const hoje = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+
+/**
+ * Tira de um texto de evidência a promessa de demo "no ar" do RKF Bank (o banco está em migração e os links de teste
+ * voltam depois). Os dados vêm de progresso.json, que não é editado à mão; o filtro vale para o README e os SVGs.
+ */
+export const semDemo = (t) => (t ? String(t).replace(/RKF Bank em produção:[^|]*?(\s*\(\d{2}\/\d{2}\/\d{4}\))?$/, 'RKF Bank: banco em migração (publicado em nuvem em 03/11/2026; links de teste voltam depois)') : t);

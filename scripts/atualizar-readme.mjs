@@ -4,7 +4,7 @@
 // Como executar: node scripts/atualizar-readme.mjs --api   (sem --api, pula as chamadas à API do GitHub)
 // Rodado por: Action "Atualizar README" (.github/workflows/atualizar-readme.yml) ou à mão.
 import path from 'node:path';
-import { RAIZ, ler, escrever, substituirBloco, xml } from './lib.mjs';
+import { RAIZ, ler, escrever, substituirBloco, xml, semDemo } from './lib.mjs';
 import * as svg from './svgs.mjs';
 import { aplicar as aplicarVisuais } from './visuais.mjs';
 import { blocoCursos } from './cursos.mjs';
@@ -28,8 +28,8 @@ function blocoStatus() {
     ? badge('MVP', `${ck.mvp.feitos}/${ck.mvp.total}`, '0B63B5')
     : badge('Entregas recentes', `${ck.recentes.length} ✔`, '0B63B5');
   return [
-    badge('Régua Pleno', `${regua.praticadas}/${regua.total}`, '22D3EE'),
-    badge('Testes RKF Bank (portfólio)', `${rkf.testes} ✔`, '3FB950', '&logo=junit5&logoColor=white'),
+    badge('Régua Pleno', `${regua.praticadas}/${regua.total}`, '0E7490'),
+    badge('Testes RKF Bank (portfólio)', `${rkf.testes} ✔`, '1A7F37', '&logo=junit5&logoColor=white'),
     mvp,
     badge('Foco agora', apelido(p.foco), '0B63B5'),
   ].join('\n');
@@ -70,7 +70,7 @@ function blocoParaRecrutadores() {
 - 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
 - 📧 **E-mail:** [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
-  - **[RKF Bank](${R}/rkf_bank)** (projeto de portfólio, 🔄 em migração do banco para o Neon): idempotência (\`Idempotency-Key\`), lock otimista (\`@Version\`) e **350+ testes** automatizados.
+  - **[RKF Bank](${R}/rkf_bank)** (projeto de portfólio, 🔄 em migração do banco para o Neon): idempotência (\`Idempotency-Key\`), lock otimista (\`@Version\`) e **${rkf.testes} testes** automatizados.
   - **[Barbearia Altas Horas](${R}/barbearia-altas-horas)** (beta, 🔄 em migração do banco para o Neon; depois na web e na Play Store): Spring Modulith, constraint \`EXCLUDE\` no PostgreSQL contra horário duplicado e **1.000+ testes**.
   - **4+ anos em produção** (2022–2026), num squad que atendia o Itaú, com code review, CI/CD e testes no dia a dia.
   - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
@@ -89,7 +89,7 @@ function blocoRecrutador() {
   return `| Pergunta | Resposta rápida |
 |---|---|
 | Quem é? | Dev **Java backend**, ex-**Zup Innovation** (2022–2026, 4+ anos, serviço para o **Itaú**), em transição para **Pleno** e **aberto a propostas** (remoto, presencial ou híbrido · início imediato) (**${regua.praticadas}/${regua.total}** competências já praticadas) |
-| Em produção? | **[RKF Bank](https://github.com/${USUARIO}/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **${rkf.testes} testes**, CI e logs rastreáveis · ✅ **no ar**: [abrir o banco](https://rkfbank.vercel.app) |
+| Projeto de portfólio? | **[RKF Bank](https://github.com/${USUARIO}/rkf_bank)** · banco digital com Spring Boot 4, Java 25, MySQL, **${rkf.testes} testes**, CI e logs rastreáveis · 🔄 **em migração do banco**: os links de teste voltam depois, o código está no GitHub |
 | Construindo agora? | **[Barbearia Altas Horas](https://github.com/${USUARIO}/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · 🔄 **beta em reta final (painel e últimos ajustes), depois na web e na Play Store (release #166 de 01/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
 | O que está estudando? | ${p.trilha.map(apelido).join(' → ')} |
@@ -99,7 +99,7 @@ function blocoRecrutador() {
 function blocoRegua() {
   const icone = { praticada: '✅', andamento: '🔄', planejada: '⏳' };
   const linhas = regua.itens.map((i) => {
-    const evidencia = i.evidencia || (i.status === 'andamento' ? (i.proximo ? '⏫ próximo da fila' : 'em andamento') : 'próximo ciclo');
+    const evidencia = semDemo(i.evidencia) || (i.status === 'andamento' ? (i.proximo ? '⏫ próximo da fila' : 'em andamento') : 'próximo ciclo');
     return `| ${i.nome} | ${icone[i.status]} | ${evidencia} |`;
   });
   return `| Competência de Pleno | Status | Evidência |
@@ -123,7 +123,7 @@ function blocoChecklist() {
   }).join('\n');
   const recentes = ck.recentes.length ? `\n**✔️ Concluído recentemente** <sub>${ck.recentes.length} entregas</sub>\n${ck.recentes.map((r) => `- ✅ ${r}`).join('\n')}\n` : '';
   return `${recentes}
-**📜 Histórico do MVP do RKF Bank · projeto de portfólio (${ck.mvp.total && ck.mvp.feitos === ck.mvp.total ? 'concluído · em produção desde 03/11/2026' : '31/10/2026'})** ${progresso(ck.mvp.feitos, ck.mvp.total)}
+**📜 Histórico do MVP do RKF Bank · projeto de portfólio (${ck.mvp.total && ck.mvp.feitos === ck.mvp.total ? 'concluído · banco em migração' : '31/10/2026'})** ${progresso(ck.mvp.feitos, ck.mvp.total)}
 
 ${mvp}
 

@@ -37,7 +37,7 @@ flowchart TB
 
 <p align="center">
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.biblioteca.notas&label=notas%20de%20estudo&color=0B63B5&style=flat-square" alt="Notas de estudo"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.biblioteca.comSem&label=com%20exemplo%20com%20%C3%97%20sem&color=3fb950&style=flat-square" alt="Notas com exemplo com × sem"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.biblioteca.comSem&label=com%20exemplo%20com%20%C3%97%20sem&color=1A7F37&style=flat-square" alt="Notas com exemplo com × sem"/>
 </p>
 
 <details>

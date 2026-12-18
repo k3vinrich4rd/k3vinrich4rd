@@ -12,7 +12,7 @@ const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PROJETOS = {
   'rkf-bank': {
     tag: 'PORTFÓLIO', titulo: 'RKF Bank', sub: 'Projeto de portfólio · banco digital',
-    linhas: ['Banco simulado: sem clientes nem dinheiro real', 'Idempotência · lock otimista · JWT · 350+ testes'],
+    linhas: ['Banco simulado: sem clientes nem dinheiro real', 'Idempotência · lock otimista · JWT · 360 testes'],
     aria: 'RKF Bank, projeto de portfólio, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.',
   },
   barbearia: {

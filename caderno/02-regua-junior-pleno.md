@@ -13,8 +13,8 @@
 > Uma lista de competências de Pleno, cada uma com a prova em código. Só marco como **praticada** quando existe um projeto ou um teste que mostra isso.
 
 <p align="center">
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.regua.praticadas&label=praticadas&color=3fb950&style=for-the-badge" alt="Competências praticadas"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.regua.total&label=no%20total&color=22D3EE&style=for-the-badge" alt="Total de competências"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.regua.praticadas&label=praticadas&color=1A7F37&style=for-the-badge" alt="Competências praticadas"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.regua.total&label=no%20total&color=0E7490&style=for-the-badge" alt="Total de competências"/>
 </p>
 
 <div align="center">
