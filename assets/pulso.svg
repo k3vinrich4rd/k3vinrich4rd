@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Pulso da semana: 57 dias seguidos, 155 contribuições em 7 dias, 1336 em 30 dias, 30 dias ativos no mês. Último commit há 15 h.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Pulso da semana: 57 dias seguidos, 155 contribuições em 7 dias, 1336 em 30 dias, 30 dias ativos no mês. Último commit há 21 h.">
   <title>Pulso da semana</title>
-  <desc>Pulso da semana: 57 dias seguidos, 155 contribuições em 7 dias, 1336 em 30 dias, 30 dias ativos no mês. Último commit há 15 h.</desc>
+  <desc>Pulso da semana: 57 dias seguidos, 155 contribuições em 7 dias, 1336 em 30 dias, 30 dias ativos no mês. Último commit há 21 h.</desc>
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
   <style>
     .cel { opacity: 0; animation: acende .35s ease-out forwards; }
@@ -123,5 +123,5 @@
       <text x="826" y="189" style="font: 800 28px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#22D3EE">30</text>
       <text x="874" y="188" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">dias ativos no mês</text>
     </g>
-  <text x="368" y="246" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">⏱️ Último commit <tspan fill="#E6EDF3" font-weight="700">há 15 h</tspan> · atualizado em 20/12 às 09:23 (Brasília)</text>
+  <text x="368" y="246" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">⏱️ Último commit <tspan fill="#E6EDF3" font-weight="700">há 21 h</tspan> · atualizado em 20/12 às 15:23 (Brasília)</text>
 </svg>
