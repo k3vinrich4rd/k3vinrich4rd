@@ -1,5 +1,5 @@
 ---
-atualizado: 2026-12-19
+atualizado: 2026-12-20
 fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 ---
 # Progresso do Kevin
@@ -10,7 +10,7 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 
 | | Projeto | Último commit | Data |
 |:-:|---|---|---|
-| 📦 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`54f0b32`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/54f0b324380c723bbd14fe6d01e8713223202030) test(contrato): autoteste do oasdiff com base fixa, sem depender da main | 19/12/2026 |
+| 📦 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`f089a0d`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/f089a0dd23c1f6fd51bd183a4d8434edb84a19fb) fix(front): serviços na ordem do cardápio (A278) | 19/12/2026 |
 | 📦 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | 10/12/2026 |
 | 📦 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | 02/12/2026 |
 | 📦 | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`13b4f67`](https://github.com/k3vinrich4rd/lk-bank/commit/13b4f674c3f453a38fa23eab0183fa6e2b6e753c) docs: guia de leitura do repositório | 02/12/2026 |
@@ -19,7 +19,7 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 | 📦 | [`gado-control`](https://github.com/k3vinrich4rd/gado-control) | [`33c02cb`](https://github.com/k3vinrich4rd/gado-control/commit/33c02cbcd02cca8a7f597d64b4fe0621f068c497) docs: guia de leitura do repositório | 02/12/2026 |
 | 📦 | [`desafio-devsuperior-modelo-orm`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) | [`778dc81`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm/commit/778dc8144201567738ed329a48bea4885f80a467) docs: guia de leitura do repositório | 02/12/2026 |
 
-<sub>🤖 Atualizado em 19/12/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
+<sub>🤖 Atualizado em 20/12/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
 
 ## 🎯 Metas (Java + AWS + IA, em conjunto)
 
@@ -52,4 +52,4 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 
 ## 📓 Diário de hoje
 
-[diario/2026-12-19.md](https://github.com/k3vinrich4rd/k3vinrich4rd/blob/main/diario/2026-12-19.md) · fonte: github
+[diario/2026-12-20.md](https://github.com/k3vinrich4rd/k3vinrich4rd/blob/main/diario/2026-12-20.md) · fonte: github
