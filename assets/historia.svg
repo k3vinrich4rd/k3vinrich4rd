@@ -98,7 +98,7 @@
   <g class="marcador"><g transform="translate(80 238) scale(0.6)">
     <g class="anda-avatar">
       <ellipse cx="50" cy="121" rx="30" ry="3" fill="#000" opacity=".35"/>
-      <!-- camiseta polo bege: corpo, dobra lateral, gola com abertura em V, carcela e 3 botões -->
+      <!-- camisa social branca: corpo, dobra lateral, colarinho com abertura em V, carcela e 3 botões -->
       <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="#F8FAFC" stroke="#AEB9C7" stroke-width="1.6" stroke-linejoin="round"/>
       <path d="M13 120 C13 100 19 88 29 82" fill="none" stroke="#AEB9C7" stroke-width="2" stroke-linecap="round" opacity=".8"/>
       <rect x="42" y="62" width="16" height="18" rx="5" fill="#45281a"/>
