@@ -162,7 +162,7 @@
     <g transform="translate(366 582)"><circle r="11" fill="#3FB950" fill-opacity=".14" stroke="#3FB950" stroke-opacity=".6"/><path class="check" d="M-5 0.5 L-1.5 4 L5.5 -4" pathLength="14" fill="none" stroke="#3FB950" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:2.04s"/></g>
     <text x="36" y="594" style="font: 24px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">☁️</text>
     <text x="74" y="588" style="font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Deploy em nuvem</text>
-    <text x="74" y="642" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank: banco em migração</text>
+    <text x="74" y="642" style="font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">RKF Bank em produção: site na…</text>
     <text x="378" y="642" text-anchor="end" style="font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#3FB950">✅ praticada</text>
   </g>
   <g class="card" style="animation-delay:1.32s">
