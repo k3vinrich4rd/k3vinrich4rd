@@ -256,7 +256,7 @@ function svgBanner() {
 function atualizarTerminal(svg) {
   return svg
     .replace(/(Tests run: <tspan class="ok">)\d+/, `$1${rkf.testes}`)
-    .replace(/(RKF Bank: )\d+( testes)/, `$1${rkf.testes}$2`);
+    .replace(/(RKF Bank: )\d+( testes)/g, `$1${rkf.testes}$2`);
 }
 
 // ---------- blocos que dependem da API do GitHub ----------
