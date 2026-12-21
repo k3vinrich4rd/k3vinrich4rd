@@ -3,10 +3,10 @@
   <desc>Terminal rodando os testes do RKF Bank: 360 testes, BUILD SUCCESS</desc>
   <style>
     .t { font-family: Consolas, 'Fira Code', Menlo, 'Courier New', monospace; font-size: 15px; fill: #c9d1d9; }
-    .p { fill: #22D3EE; font-weight: bold; }
+    .p { fill: #6FA3C7; font-weight: bold; }
     .ok { fill: #3fb950; font-weight: bold; }
     .dim { fill: #8b949e; }
-    .info { fill: #22d3ee; }
+    .info { fill: #6FA3C7; }
     .l { opacity: 0; animation: show 0.01s forwards; }
     @keyframes show { to { opacity: 1; } }
     .typing { clip-path: inset(0 100% 0 0); animation: type 1.2s steps(16) 0.4s forwards; }
@@ -38,7 +38,7 @@
   <text x="24" y="148" class="t dim l" style="animation-delay:2.8s">&gt;&gt;&gt; Rodando todos os testes do projeto</text>
 
   <rect x="24" y="162" width="772" height="10" rx="5" fill="#21262d" class="l" style="animation-delay:1.8s"/>
-  <rect x="24" y="162" width="772" height="10" rx="5" fill="#22D3EE" class="bar"/>
+  <rect x="24" y="162" width="772" height="10" rx="5" fill="#6FA3C7" class="bar"/>
 
   <text x="24" y="198" class="t l" style="animation-delay:3.3s"><tspan class="ok">✔</tspan> ClienteServiceTest · ContaServiceTest       <tspan class="dim">regras de negócio</tspan></text>
   <text x="24" y="222" class="t l" style="animation-delay:3.8s"><tspan class="ok">✔</tspan> ClienteControllerTest · ContaControllerTest <tspan class="dim">rotas HTTP</tspan></text>

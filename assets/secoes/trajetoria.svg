@@ -11,16 +11,16 @@
     .fundo { fill: #0D1117; stroke: #30363D; }
     .titulo { fill: #E6EDF3; }
     .leve { fill: #8B949E; }
-    .prompt { fill: #22D3EE; }
+    .prompt { fill: #6FA3C7; }
     .trilho { fill: #21262D; }
-    .g1 { stop-color: #6DB33F; } .g2 { stop-color: #2496ED; }
+    .g1 { stop-color: #E76F00; } .g2 { stop-color: #3A75B0; }
     @media (prefers-color-scheme: light) {
       .fundo { fill: #F6F8FA; stroke: #D0D7DE; }
       .titulo { fill: #1F2328; }
       .leve { fill: #59636E; }
-      .prompt { fill: #0E7490; }
+      .prompt { fill: #2B5F8F; }
       .trilho { fill: #D8DEE4; }
-      .g1 { stop-color: #3B7A1E; } .g2 { stop-color: #0B63B5; }
+      .g1 { stop-color: #B45309; } .g2 { stop-color: #2B5F8F; }
     }
     .cursor { animation: pisca 1.1s step-end infinite; }
     @keyframes pisca { 50% { opacity: 0; } }

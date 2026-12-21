@@ -6,11 +6,13 @@
 import { xml, semDemo } from './lib.mjs';
 import { ESCURO as C, SANS, MONO, assinatura, texturaTech, finalizar } from './tema.mjs';
 
-// Paleta "cara de tech": verde Spring + azul Docker (Java laranja só em detalhes) sobre o cinza-carvão do GitHub escuro (scripts/tema.mjs).
+// Paleta Java: laranja #E76F00/#F89820 + azul #5382A1/#3A75B0, com Spring, Docker e AWS só como cor de cada tema, sobre o cinza-carvão do GitHub escuro (scripts/tema.mjs).
 const DOCKER = C.docker; // #2496ED, preenchimentos, texto e traços secundários
 const SPRING = C.spring; // #6DB33F
 const JAVA = C.java; // #E76F00, só detalhe pequeno
-const CIANO = C.ciano; // #22D3EE, acento principal
+const CIANO = C.ciano; // #6FA3C7, azul Java claro (texto e acento, passa de 4,5:1)
+const LARANJA = C.laranja; // #F89820, texto e destaque
+const AZUL = C.azul; // #3A75B0, preenchimentos
 const FUNDO = C.fundo;
 const CARTAO = C.cartao;
 const BORDA = C.borda;
@@ -29,14 +31,14 @@ const gradientes = assinatura('marca');
 const PELE = '#5a3520';
 const PELE_SOMBRA = '#45281a';
 const CABELO = '#121212';
-const BEGE = '#D8C3A5'; // camiseta polo
-const BEGE_SOMBRA = '#B9A27F'; // dobras, gola e sombra da camiseta
-const BOTAO = '#6B5A3E';
+const BEGE = '#F8FAFC'; // camisa social branca
+const BEGE_SOMBRA = '#AEB9C7'; // dobras, gola e contorno da camisa (aparece também no fundo claro)
+const BOTAO = '#8A97A8';
 const METAL = '#E6EDF3'; // armação do óculos, brinco e piercing
 
 /**
  * Avatar vetorial do Kevin: homem negro, cabelo na máquina 1, bigode e barbicha, óculos de armação visível, brinco de
- * argola, piercing na sobrancelha e camiseta polo bege (gola e 3 botões). Sem nenhum roxo.
+ * argola, piercing na sobrancelha e camisa social branca (colarinho e 3 botões). Sem nenhum roxo.
  * Desenhado numa caixa de 100x120; `escala` e a posição (canto superior esquerdo) vêm de fora.
  * Com `acenar`, o braço direito acena; com `andar`, o corpo balança como quem caminha.
  */
@@ -51,8 +53,8 @@ export function avatar(x, y, escala = 1, { acenar = false, andar = false } = {})
   return `<g transform="translate(${x} ${y}) scale(${escala})">
     <g class="${andar ? 'anda-avatar' : ''}">
       <ellipse cx="50" cy="121" rx="30" ry="3" fill="#000" opacity=".35"/>
-      <!-- camiseta polo bege: corpo, dobra lateral, gola com abertura em V, carcela e 3 botões -->
-      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="${BEGE}"/>
+      <!-- camisa social branca: corpo, dobra lateral, colarinho com abertura em V, carcela e 3 botões -->
+      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="${BEGE}" stroke="${BEGE_SOMBRA}" stroke-width="1.6" stroke-linejoin="round"/>
       <path d="M13 120 C13 100 19 88 29 82" fill="none" stroke="${BEGE_SOMBRA}" stroke-width="2" stroke-linecap="round" opacity=".8"/>
       <rect x="42" y="62" width="16" height="18" rx="5" fill="${PELE_SOMBRA}"/>
       <path d="M41 79 L50 91 L59 79 Z" fill="${PELE_SOMBRA}"/>
@@ -163,7 +165,7 @@ export function historia({ testes, praticadas, total, foco }) {
 
 /** Mapa de calor das últimas semanas (as células acendem em sequência) com os números da semana ao lado. */
 export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado }) {
-  const cores = [CARTAO, '#3E7B25', '#52A02F', SPRING, '#A6E07A'];
+  const cores = [CARTAO, '#1D3F5E', AZUL, JAVA, LARANJA];
   const tam = 20;
   const passo = 24;
   const x0 = 40;
@@ -177,9 +179,9 @@ export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado
   const semanas = Math.ceil(dias.length / 7);
   const xs = x0 + semanas * passo + 40;
   const cards = [
-    ['🔥', sequencia, sequencia === 1 ? 'dia seguido' : 'dias seguidos', CIANO],
-    ['⚡', semana, 'contribuições em 7 dias', DOCKER],
-    ['📅', mes, 'contribuições em 30 dias', VERDE],
+    ['🔥', sequencia, sequencia === 1 ? 'dia seguido' : 'dias seguidos', LARANJA],
+    ['⚡', semana, 'contribuições em 7 dias', CIANO],
+    ['📅', mes, 'contribuições em 30 dias', LARANJA],
     ['🗓️', ativos, 'dias ativos no mês', CIANO],
   ];
   const largCard = (1160 - xs) / 2 - 10;
@@ -188,9 +190,10 @@ export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado
     const y = 56 + Math.floor(i / 2) * 88;
     return `<g class="sobe" style="animation-delay:${(0.4 + i * 0.12).toFixed(2)}s">
       <rect x="${x}" y="${y}" width="${largCard}" height="72" rx="10" fill="${CARTAO}" stroke="${BORDA}"/>
-      <text x="${x + 16}" y="${y + 45}" font-size="22">${ico}</text>
-      <text x="${x + 52}" y="${y + 45}" style="font: 800 28px ${MONO}" fill="${cor}">${valor}</text>
-      <text x="${x + 52 + String(valor).length * 18 + 12}" y="${y + 44}" style="font: 400 14px ${SANS}" fill="${APAGADO}">${xml(rot)}</text>
+      <rect x="${x}" y="${y + 10}" width="4" height="52" rx="2" fill="${cor}"/>
+      <text x="${x + 18}" y="${y + 46}" font-size="22">${ico}</text>
+      <text x="${x + 54}" y="${y + 48}" style="font: 800 38px ${MONO}" fill="${cor}">${valor}</text>
+      <text x="${x + 54 + String(valor).length * 23 + 12}" y="${y + 46}" style="font: 500 15px ${SANS}" fill="#C9D1D9">${xml(rot)}</text>
     </g>`;
   }).join('\n  ');
   return finalizar(`${cabecalho(1200, 270, `Pulso da semana: ${sequencia} ${sequencia === 1 ? 'dia seguido' : 'dias seguidos'}, ${semana} contribuições em 7 dias, ${mes} em 30 dias, ${ativos} dias ativos no mês. Último commit ${ultimo}.`)}
@@ -206,10 +209,13 @@ export function pulso({ dias, semana, mes, ativos, sequencia, ultimo, atualizado
     @keyframes vivo { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
   </style>
   <rect width="1200" height="270" rx="14" fill="${FUNDO}" stroke="${BORDA}"/>
-  <circle cx="44" cy="31" r="5" fill="${VERDE}" class="vivo"/>
+  <circle cx="44" cy="31" r="5" fill="${LARANJA}" class="vivo"/>
   <text x="58" y="36" style="font: 700 14px ${SANS}; letter-spacing: 2px" fill="${TEXTO}">PULSO · ÚLTIMAS ${semanas} SEMANAS</text>
   ${celulas}
   ${blocos}
+  <text x="${x0}" y="${y0 + 7 * passo + 20}" style="font: 400 12px ${SANS}" fill="${APAGADO}">menos</text>
+  ${cores.map((c, k) => `<rect x="${x0 + 44 + k * 16}" y="${y0 + 7 * passo + 9}" width="12" height="12" rx="2" fill="${c}"/>`).join('')}
+  <text x="${x0 + 44 + 5 * 16 + 4}" y="${y0 + 7 * passo + 20}" style="font: 400 12px ${SANS}" fill="${APAGADO}">mais</text>
   <text x="${xs}" y="246" style="font: 400 14px ${SANS}" fill="${APAGADO}">⏱️ Último commit <tspan fill="${TEXTO}" font-weight="700">${xml(ultimo)}</tspan> · atualizado em ${xml(atualizado)} (Brasília)</text>
 </svg>
 `);
@@ -327,7 +333,7 @@ export function ide(linhas) {
 // ---------- ➖ divisor ----------
 
 export function divisor() {
-  return finalizar(`${cabecalho(1200, 14, 'Divisor decorativo em gradiente do verde ao azul')}
+  return finalizar(`${cabecalho(1200, 14, 'Divisor decorativo em gradiente do laranja ao azul')}
   <defs>${gradientes}
     <radialGradient id="luz"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="${CIANO}" stop-opacity=".8"/><stop offset="1" stop-color="${CIANO}" stop-opacity="0"/></radialGradient>
   </defs>
@@ -346,8 +352,8 @@ export function divisor() {
 export function chamada() {
   return finalizar(`${cabecalho(1200, 210, 'Vamos conversar? Desenvolvedor Java backend, ex-Zup Innovation (2022–2026, serviço para o Itaú), 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. Clique para falar comigo no LinkedIn.')}
   <defs>${gradientes}
-    <radialGradient id="g1" cx=".2" cy=".3" r=".7"><stop offset="0" stop-color="${DOCKER}" stop-opacity=".35"/><stop offset="1" stop-color="${DOCKER}" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g2" cx=".85" cy=".8" r=".6"><stop offset="0" stop-color="${CIANO}" stop-opacity=".22"/><stop offset="1" stop-color="${CIANO}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g1" cx=".2" cy=".3" r=".7"><stop offset="0" stop-color="${JAVA}" stop-opacity=".30"/><stop offset="1" stop-color="${JAVA}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".85" cy=".8" r=".6"><stop offset="0" stop-color="${AZUL}" stop-opacity=".34"/><stop offset="1" stop-color="${AZUL}" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .onda { animation: onda 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
@@ -364,7 +370,7 @@ ${estiloAvatar}
   <text x="182" y="146" class="entra" style="font: 400 14px ${SANS}; animation-delay:.6s" fill="#C9D1D9">4+ anos de experiência · aberto a propostas: remoto, presencial ou híbrido · início imediato</text>
   <text x="182" y="172" class="entra" style="font: 400 13px ${SANS}; animation-delay:.8s" fill="${APAGADO}">Java · Spring Boot · APIs REST · JPA · Testes · CI/CD</text>
   <g transform="translate(870 70)">
-    <rect width="290" height="64" rx="32" fill="none" stroke="${CIANO}" stroke-width="2" class="onda"/>
+    <rect width="290" height="64" rx="32" fill="none" stroke="${LARANJA}" stroke-width="2" class="onda"/>
     <rect width="290" height="64" rx="32" fill="${CARTAO}"/>
     <rect width="290" height="64" rx="32" fill="url(#marca)" opacity=".18"/>
     <rect x="1" y="1" width="288" height="62" rx="31" fill="none" stroke="url(#marca)" stroke-width="2"/>
@@ -453,7 +459,7 @@ ${cards.join('\n')}
 
 /**
  * Faixa animada de capítulo (README) ou de página (caderno): "prompt" ciano com cursor piscando, título, posição
- * ("Cap. 03 de 06" / "Página 3 de 5") com barra de progresso que enche e uma linha de gradiente (Spring → Docker)
+ * ("Cap. 03 de 06" / "Página 3 de 5") com barra de progresso que enche e uma linha de gradiente (laranja → azul Java)
  * onde passa um brilho. Tema claro/escuro dentro do SVG, com texto sempre acima de 4,5:1.
  * `segmentos` desenha a barra em pedaços (páginas do caderno); sem ele, a barra é contínua (capítulos do README).
  */
@@ -478,14 +484,14 @@ function faixa({ titulo, posicao, atual, total, rotuloAria, segmentos = false })
     .leve { fill: ${APAGADO}; }
     .prompt { fill: ${CIANO}; }
     .trilho { fill: ${C.trilho}; }
-    .g1 { stop-color: ${SPRING}; } .g2 { stop-color: ${DOCKER}; }
+    .g1 { stop-color: ${JAVA}; } .g2 { stop-color: ${AZUL}; }
     @media (prefers-color-scheme: light) {
       .fundo { fill: #F6F8FA; stroke: #D0D7DE; }
       .titulo { fill: #1F2328; }
       .leve { fill: #59636E; }
-      .prompt { fill: #0E7490; }
+      .prompt { fill: #2B5F8F; }
       .trilho { fill: #D8DEE4; }
-      .g1 { stop-color: #3B7A1E; } .g2 { stop-color: #0B63B5; }
+      .g1 { stop-color: #B45309; } .g2 { stop-color: #2B5F8F; }
     }
     .cursor { animation: pisca 1.1s step-end infinite; }
     @keyframes pisca { 50% { opacity: 0; } }
@@ -560,10 +566,10 @@ export const BOTOES = {
 
 const TEXTO_BALAO = 'Oi! Eu sou o Kevin, dev Java backend. Osasco/SP, Júnior ou Pleno, remoto, presencial ou híbrido, início imediato';
 
-/** Avatar acenando com balão de fala (assets/avatar-acenando.svg). Fundo claro, texto escuro, borda Spring → Docker. */
+/** Avatar acenando com balão de fala (assets/avatar-acenando.svg). Fundo claro, texto escuro, borda laranja → azul Java. */
 export function avatarAcenando() {
   return finalizar(`${cabecalho(640, 240, `Avatar do Kevin acenando: ${TEXTO_BALAO}`)}
-  <defs>${assinatura('cre', { de: '#3B7A1E', ate: '#0B63B5' })}</defs>
+  <defs>${assinatura('cre', { de: '#E76F00', ate: '#3A75B0' })}</defs>
   <style>
     .balao { transform-box: fill-box; transform-origin: 0% 60%; animation: balao .7s cubic-bezier(.2,.8,.2,1) .2s both; }
     @keyframes balao { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
@@ -571,7 +577,7 @@ export function avatarAcenando() {
     .b { font: 400 13px ${SANS}; fill: #4A545F; }${estiloAvatar}
   </style>
   <g class="balao">
-    <path d="M232 112 L214 126 L232 134 Z" fill="#ffffff" stroke="#3B7A1E" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M232 112 L214 126 L232 134 Z" fill="#ffffff" stroke="#E76F00" stroke-width="2.5" stroke-linejoin="round"/>
     <rect x="232" y="52" width="388" height="144" rx="20" fill="#ffffff" stroke="url(#cre)" stroke-width="3"/>
     <rect x="231" y="114" width="4" height="18" fill="#ffffff"/>
     <text x="258" y="98" class="a">Oi! Eu sou o Kevin,</text>
@@ -587,14 +593,14 @@ export function avatarAcenando() {
 /** Foto de conta 460x460: rosto e busto em fundo escuro tech (grade, circuito e trechos de terminal discretos). */
 export function avatarFoto() {
   const tx = texturaTech(460, 460, C, 'ft', { trechos: 7 });
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 460 460" role="img" aria-label="Foto do Kevin: rosto e busto do avatar, de óculos e camiseta polo bege, em fundo escuro com grade e circuito">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 460 460" role="img" aria-label="Foto do Kevin: rosto e busto do avatar, de óculos e camisa social branca, em fundo escuro com grade e circuito">
   <title>Foto do Kevin</title>
-  <desc>Rosto e busto do avatar do Kevin, de óculos e camiseta polo bege, em fundo escuro com grade e circuito.</desc>
+  <desc>Rosto e busto do avatar do Kevin, de óculos e camisa social branca, em fundo escuro com grade e circuito.</desc>
   <!-- Gerado por scripts/avatar.mjs (função avatarFoto em scripts/svgs.mjs). Não edite à mão. -->
   <defs>
     ${tx.defs}
-    <radialGradient id="luzS" cx=".3" cy=".25" r=".7"><stop offset="0" stop-color="${SPRING}" stop-opacity=".30"/><stop offset="1" stop-color="${SPRING}" stop-opacity="0"/></radialGradient>
-    <radialGradient id="luzD" cx=".85" cy=".9" r=".7"><stop offset="0" stop-color="${DOCKER}" stop-opacity=".34"/><stop offset="1" stop-color="${DOCKER}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="luzS" cx=".3" cy=".25" r=".7"><stop offset="0" stop-color="${JAVA}" stop-opacity=".30"/><stop offset="1" stop-color="${JAVA}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="luzD" cx=".85" cy=".9" r=".7"><stop offset="0" stop-color="${AZUL}" stop-opacity=".40"/><stop offset="1" stop-color="${AZUL}" stop-opacity="0"/></radialGradient>
   </defs>
   <rect width="460" height="460" fill="${FUNDO}"/>
   <rect width="460" height="460" fill="url(#luzS)"/><rect width="460" height="460" fill="url(#luzD)"/>

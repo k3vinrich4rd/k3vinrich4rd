@@ -2,7 +2,7 @@
   <title>Pergunte ao Kevin</title>
   <desc>Pergunte ao Kevin: Como você garante que uma transferência não deixa o saldo errado? Por que testar repositório, se o Spring Data já gera as consultas? O que acontece se o ViaCEP cair? Como você rastreia um erro em produção? Como você lida com vulnerabilidades em dependências? Como você protege as contas de um cliente contra outro cliente? Por que trocar o ddl-auto=update pelo Flyway? Como você descobriu e resolveu um problema de performance? As respostas estão logo abaixo.</desc>
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#2496ED"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+  <defs><linearGradient id="marca" x1="0" x2="1"><stop offset="0" stop-color="#2496ED"/><stop offset="1" stop-color="#6FA3C7"/></linearGradient></defs>
   <style>
     .entra { opacity: 0; animation: entra .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -73,7 +73,7 @@
   <g class="entra" style="animation-delay:3.90s">
     <rect x="658" y="466" width="470" height="40" rx="20" fill="url(#marca)"/>
     <text x="893" y="492" text-anchor="middle" style="font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">Respondo cada uma logo abaixo, é só clicar 👇</text>
-    <circle cx="1156" cy="486" r="16" fill="#22D3EE"/>
+    <circle cx="1156" cy="486" r="16" fill="#6FA3C7"/>
     <text x="1156" y="492" text-anchor="middle" style="font: 800 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#fff">K</text>
   </g>
   <g class="digitando" transform="translate(608 486)"><circle cx="0" r="4" fill="#8b949e"/><circle cx="12" r="4" fill="#8b949e"/><circle cx="24" r="4" fill="#8b949e"/></g>

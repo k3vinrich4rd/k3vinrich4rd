@@ -3,15 +3,15 @@
   <desc>Sou dev curioso(a): Como eu estudo e o que estou aprendendo. O que estou estudando agora; Caderno, quiz e flashcards; Minha atividade no GitHub</desc>
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#161B22"/></linearGradient>
-    <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#3FB950" stop-opacity="0"/><stop offset=".5" stop-color="#3FB950" stop-opacity=".9"/><stop offset="1" stop-color="#3FB950" stop-opacity="0"/></linearGradient>
+    <linearGradient id="brilho" x1="0" x2="1"><stop offset="0" stop-color="#6DB33F" stop-opacity="0"/><stop offset=".5" stop-color="#6DB33F" stop-opacity=".9"/><stop offset="1" stop-color="#6DB33F" stop-opacity="0"/></linearGradient>
     <clipPath id="c"><rect width="400" height="190" rx="16"/></clipPath>
   </defs>
   <style>
     .t{font:700 22px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F0F6FC}
     .s{font:500 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F0F6FC;opacity:.9}
     .i{font:400 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#C9D1D9}
-    .tag{font:700 10.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:1.4px;fill:#3FB950}
-    .cta{font:700 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#3FB950}
+    .tag{font:700 10.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:1.4px;fill:#6DB33F}
+    .cta{font:700 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#6DB33F}
     .sweep{animation:s 4.5s ease-in-out infinite}
     .seta{animation:a 1.4s ease-in-out infinite}
     @keyframes s{0%{transform:translateX(-420px)}60%,100%{transform:translateX(420px)}}
@@ -21,15 +21,15 @@
   <g clip-path="url(#c)">
     <rect width="400" height="190" fill="url(#g)"/>
     <rect class="sweep" x="0" y="0" width="400" height="3" fill="url(#brilho)"/>
-    <rect x="0" y="187" width="400" height="3" fill="#3FB950" opacity=".85"/>
+    <rect x="0" y="187" width="400" height="3" fill="#6DB33F" opacity=".85"/>
   </g>
   <rect x=".5" y=".5" width="399" height="189" rx="15.5" fill="none" stroke="#30363D"/>
   <text class="tag" x="24" y="30">TRILHA 3 · SEM PRESSA</text>
   <text x="376" y="46" text-anchor="end" font-size="30">🌱</text>
   <text class="t" x="24" y="62">Sou dev curioso(a)</text>
   <text class="s" x="24" y="84">Como eu estudo e o que estou aprendendo</text>
-  <text class="i" x="24" y="108"><tspan fill="#3FB950">▸ </tspan>O que estou estudando agora</text>
-  <text class="i" x="24" y="130"><tspan fill="#3FB950">▸ </tspan>Caderno, quiz e flashcards</text>
-  <text class="i" x="24" y="152"><tspan fill="#3FB950">▸ </tspan>Minha atividade no GitHub</text>
+  <text class="i" x="24" y="108"><tspan fill="#6DB33F">▸ </tspan>O que estou estudando agora</text>
+  <text class="i" x="24" y="130"><tspan fill="#6DB33F">▸ </tspan>Caderno, quiz e flashcards</text>
+  <text class="i" x="24" y="152"><tspan fill="#6DB33F">▸ </tspan>Minha atividade no GitHub</text>
   <text class="cta" x="24" y="172">Ver como eu estudo <tspan class="seta">›</tspan></text>
 </svg>

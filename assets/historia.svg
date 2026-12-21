@@ -2,11 +2,11 @@
   <title>Minha história em 6 cenas, de 2022 até agora</title>
   <desc>Minha história em 6 cenas, de 2022 até agora: 2022 A porta de entrada; 2023 Novas linguagens, mais testes; 2024 Base sólida; 2025 Formação profissional; 2026 Projeto de verdade; Agora Rumo ao Pleno</desc>
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#6DB33F"/><stop offset="1" stop-color="#2496ED"/></linearGradient>
+  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#E76F00"/><stop offset="1" stop-color="#3A75B0"/></linearGradient>
     <radialGradient id="brilho" cx=".85" cy=".2" r=".6"><stop offset="0" stop-color="#2496ED" stop-opacity=".22"/><stop offset="1" stop-color="#2496ED" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
-    .ano { font: 800 34px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #22D3EE; }
+    .ano { font: 800 34px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #6FA3C7; }
     .titulo { font: 700 30px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #E6EDF3; }
     .linha { font: 400 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #C9D1D9; }
     .marco { font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8B949E; }
@@ -36,77 +36,77 @@
     <text x="120" y="118" font-size="64">🚪</text>
     <text x="220" y="92" class="ano">2022</text>
     <text x="220" y="132" class="titulo">A porta de entrada</text>
-    <text x="222" y="178" class="linha"><tspan fill="#22D3EE">▸ </tspan>Programa Catalisa da Zup Innovation</text>
-    <text x="222" y="208" class="linha"><tspan fill="#22D3EE">▸ </tspan>Lógica, POO, SOLID e Design Patterns</text>
-    <text x="222" y="238" class="linha"><tspan fill="#22D3EE">▸ </tspan>Spring Boot, JPA, Mockito e Spring Security</text>
+    <text x="222" y="178" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Programa Catalisa da Zup Innovation</text>
+    <text x="222" y="208" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Lógica, POO, SOLID e Design Patterns</text>
+    <text x="222" y="238" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Spring Boot, JPA, Mockito e Spring Security</text>
   </g>
   <g class="cena" style="animation-delay:4s">
     <text x="120" y="118" font-size="64">🧪</text>
     <text x="220" y="92" class="ano">2023</text>
     <text x="220" y="132" class="titulo">Novas linguagens, mais testes</text>
-    <text x="222" y="178" class="linha"><tspan fill="#22D3EE">▸ </tspan>Kotlin + Spring Boot no BookMarket</text>
-    <text x="222" y="208" class="linha"><tspan fill="#22D3EE">▸ </tspan>Testes automatizados e Mockito (Alura)</text>
-    <text x="222" y="238" class="linha"><tspan fill="#22D3EE">▸ </tspan>Spring Boot 3</text>
+    <text x="222" y="178" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Kotlin + Spring Boot no BookMarket</text>
+    <text x="222" y="208" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Testes automatizados e Mockito (Alura)</text>
+    <text x="222" y="238" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Spring Boot 3</text>
   </g>
   <g class="cena" style="animation-delay:8s">
     <text x="120" y="118" font-size="64">🧱</text>
     <text x="220" y="92" class="ano">2024</text>
     <text x="220" y="132" class="titulo">Base sólida</text>
-    <text x="222" y="178" class="linha"><tspan fill="#22D3EE">▸ </tspan>Spring Boot Essentials (DevDojo)</text>
-    <text x="222" y="208" class="linha"><tspan fill="#22D3EE">▸ </tspan>API REST de cadastro de estudantes</text>
-    <text x="222" y="238" class="linha"><tspan fill="#22D3EE">▸ </tspan>Menos volume, mais profundidade</text>
+    <text x="222" y="178" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Spring Boot Essentials (DevDojo)</text>
+    <text x="222" y="208" class="linha"><tspan fill="#6FA3C7">▸ </tspan>API REST de cadastro de estudantes</text>
+    <text x="222" y="238" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Menos volume, mais profundidade</text>
   </g>
   <g class="cena" style="animation-delay:12s">
     <text x="120" y="118" font-size="64">🎓</text>
     <text x="220" y="92" class="ano">2025</text>
     <text x="220" y="132" class="titulo">Formação profissional</text>
-    <text x="222" y="178" class="linha"><tspan fill="#22D3EE">▸ </tspan>Formação Spring Professional (DevSuperior)</text>
-    <text x="222" y="208" class="linha"><tspan fill="#22D3EE">▸ </tspan>Injeção de dependência e componentes</text>
-    <text x="222" y="238" class="linha"><tspan fill="#22D3EE">▸ </tspan>Projeto em dupla: LkBank</text>
+    <text x="222" y="178" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Formação Spring Professional (DevSuperior)</text>
+    <text x="222" y="208" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Injeção de dependência e componentes</text>
+    <text x="222" y="238" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Projeto em dupla: LkBank</text>
   </g>
   <g class="cena" style="animation-delay:16s">
     <text x="120" y="118" font-size="64">🏦</text>
     <text x="220" y="92" class="ano">2026</text>
     <text x="220" y="132" class="titulo">Projeto de verdade</text>
-    <text x="222" y="178" class="linha"><tspan fill="#22D3EE">▸ </tspan>Java 25 + Spring Boot 4</text>
-    <text x="222" y="208" class="linha"><tspan fill="#22D3EE">▸ </tspan>RKF Bank: 360 testes, CI, logs e lock otimista</text>
-    <text x="222" y="238" class="linha"><tspan fill="#22D3EE">▸ </tspan>Workshops JPA e MongoDB · CRUD nota 10/10</text>
+    <text x="222" y="178" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Java 25 + Spring Boot 4</text>
+    <text x="222" y="208" class="linha"><tspan fill="#6FA3C7">▸ </tspan>RKF Bank: 360 testes, CI, logs e lock otimista</text>
+    <text x="222" y="238" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Workshops JPA e MongoDB · CRUD nota 10/10</text>
   </g>
   <g class="cena ultima" style="animation-delay:20s">
     <text x="120" y="118" font-size="64">🚀</text>
     <text x="220" y="92" class="ano">Agora</text>
     <text x="220" y="132" class="titulo">Rumo ao Pleno</text>
-    <text x="222" y="178" class="linha"><tspan fill="#22D3EE">▸ </tspan>13 de 15 competências de Pleno praticadas</text>
-    <text x="222" y="208" class="linha"><tspan fill="#22D3EE">▸ </tspan>Ex-Zup Innovation (2022–2026), serviço para o Itaú</text>
-    <text x="222" y="238" class="linha"><tspan fill="#22D3EE">▸ </tspan>Próximo passo: inglês</text>
+    <text x="222" y="178" class="linha"><tspan fill="#6FA3C7">▸ </tspan>13 de 15 competências de Pleno praticadas</text>
+    <text x="222" y="208" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Ex-Zup Innovation (2022–2026), serviço para o Itaú</text>
+    <text x="222" y="238" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Próximo passo: inglês</text>
   </g>
   <line x1="110" y1="318" x2="1090" y2="318" stroke="#30363D" stroke-width="3"/>
   <line x1="110" y1="318" x2="1090" y2="318" stroke="url(#marca)" stroke-width="3" class="rastro"/>
   
-    <circle cx="110" cy="318" r="7" fill="#0D1117" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="110" cy="318" r="7" fill="#0D1117" stroke="#6FA3C7" stroke-width="2"/>
     <text x="110" y="346" text-anchor="middle" class="marco">2022</text>
-    <circle cx="306" cy="318" r="7" fill="#0D1117" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="306" cy="318" r="7" fill="#0D1117" stroke="#6FA3C7" stroke-width="2"/>
     <text x="306" y="346" text-anchor="middle" class="marco">2023</text>
-    <circle cx="502" cy="318" r="7" fill="#0D1117" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="502" cy="318" r="7" fill="#0D1117" stroke="#6FA3C7" stroke-width="2"/>
     <text x="502" y="346" text-anchor="middle" class="marco">2024</text>
-    <circle cx="698" cy="318" r="7" fill="#0D1117" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="698" cy="318" r="7" fill="#0D1117" stroke="#6FA3C7" stroke-width="2"/>
     <text x="698" y="346" text-anchor="middle" class="marco">2025</text>
-    <circle cx="894" cy="318" r="7" fill="#0D1117" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="894" cy="318" r="7" fill="#0D1117" stroke="#6FA3C7" stroke-width="2"/>
     <text x="894" y="346" text-anchor="middle" class="marco">2026</text>
-    <circle cx="1090" cy="318" r="7" fill="#0D1117" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="1090" cy="318" r="7" fill="#0D1117" stroke="#6FA3C7" stroke-width="2"/>
     <text x="1090" y="346" text-anchor="middle" class="marco">Agora</text>
   <g class="marcador"><g transform="translate(80 238) scale(0.6)">
     <g class="anda-avatar">
       <ellipse cx="50" cy="121" rx="30" ry="3" fill="#000" opacity=".35"/>
       <!-- camiseta polo bege: corpo, dobra lateral, gola com abertura em V, carcela e 3 botões -->
-      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="#D8C3A5"/>
-      <path d="M13 120 C13 100 19 88 29 82" fill="none" stroke="#B9A27F" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+      <path d="M12 120 C12 90 29 78 50 78 C71 78 88 90 88 120 Z" fill="#F8FAFC" stroke="#AEB9C7" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M13 120 C13 100 19 88 29 82" fill="none" stroke="#AEB9C7" stroke-width="2" stroke-linecap="round" opacity=".8"/>
       <rect x="42" y="62" width="16" height="18" rx="5" fill="#45281a"/>
       <path d="M41 79 L50 91 L59 79 Z" fill="#45281a"/>
-      <path d="M36 78.5 L50 92 L43.5 98 L29.5 84 Z" fill="#D8C3A5" stroke="#B9A27F" stroke-width="1.6" stroke-linejoin="round"/>
-      <path d="M64 78.5 L50 92 L56.5 98 L70.5 84 Z" fill="#D8C3A5" stroke="#B9A27F" stroke-width="1.6" stroke-linejoin="round"/>
-      <path d="M50 92 V120" stroke="#B9A27F" stroke-width="3.2"/>
-      <circle cx="50" cy="100" r="1.6" fill="#6B5A3E"/><circle cx="50" cy="108" r="1.6" fill="#6B5A3E"/><circle cx="50" cy="116" r="1.6" fill="#6B5A3E"/>
+      <path d="M36 78.5 L50 92 L43.5 98 L29.5 84 Z" fill="#F8FAFC" stroke="#AEB9C7" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M64 78.5 L50 92 L56.5 98 L70.5 84 Z" fill="#F8FAFC" stroke="#AEB9C7" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M50 92 V120" stroke="#AEB9C7" stroke-width="3.2"/>
+      <circle cx="50" cy="100" r="1.6" fill="#8A97A8"/><circle cx="50" cy="108" r="1.6" fill="#8A97A8"/><circle cx="50" cy="116" r="1.6" fill="#8A97A8"/>
       <circle cx="28" cy="46" r="5.5" fill="#45281a"/>
       <circle cx="72" cy="46" r="5.5" fill="#45281a"/>
       <!-- brinco: argola pequena no lóbulo da orelha esquerda -->
@@ -135,5 +135,5 @@
       <path d="M45 59.4 Q50 62.6 55 59.4" stroke="#f2e6dc" stroke-width="1.8" fill="none" stroke-linecap="round"/>
       
     </g>
-  </g><circle cx="110" cy="318" r="10" fill="#22D3EE" class="pulso"/><circle cx="110" cy="318" r="7" fill="#22D3EE"/></g>
+  </g><circle cx="110" cy="318" r="10" fill="#6FA3C7" class="pulso"/><circle cx="110" cy="318" r="7" fill="#6FA3C7"/></g>
 </svg>

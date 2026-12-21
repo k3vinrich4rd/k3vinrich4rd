@@ -51,8 +51,8 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 <p align="center">
 <a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-<a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-0B63B5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"/></a>
+<a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-2B5F8F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-3A75B0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"/></a>
 </p>
 
 <p align="center"><sub>Quer ver a prova? Siga para os <a href="#projetos">projetos em destaque</a> ↓</sub></p>
@@ -120,10 +120,10 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <div align="center">
 
 <!-- AUTO:status:START -->
-<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=0E7490&labelColor=161B22&style=flat-square" alt="Régua Pleno: 13/15"/>
-<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=1A7F37&labelColor=161B22&style=flat-square&logo=junit5&logoColor=white" alt="Testes RKF Bank (portfólio): 360 ✔"/>
-<img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=0B63B5&labelColor=161B22&style=flat-square" alt="MVP: 13/13"/>
-<img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=0B63B5&labelColor=161B22&style=flat-square" alt="Foco agora: inglês"/>
+<img src="https://img.shields.io/static/v1?label=R%C3%A9gua%20Pleno&message=13%2F15&color=B45309&labelColor=161B22&style=flat-square" alt="Régua Pleno: 13/15"/>
+<img src="https://img.shields.io/static/v1?label=Testes%20RKF%20Bank%20(portf%C3%B3lio)&message=360%20%E2%9C%94&color=3A75B0&labelColor=161B22&style=flat-square&logo=junit5&logoColor=white" alt="Testes RKF Bank (portfólio): 360 ✔"/>
+<img src="https://img.shields.io/static/v1?label=MVP&message=13%2F13&color=2B5F8F&labelColor=161B22&style=flat-square" alt="MVP: 13/13"/>
+<img src="https://img.shields.io/static/v1?label=Foco%20agora&message=ingl%C3%AAs&color=A85400&labelColor=161B22&style=flat-square" alt="Foco agora: inglês"/>
 <!-- AUTO:status:END -->
 
 <img src="assets/rumo-ao-pleno.svg" width="100%" alt="Rumo ao Pleno: competências praticadas em projeto"/>
@@ -156,9 +156,9 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/progresso-63%25-0E7490?style=for-the-badge&labelColor=161B22" alt="progresso: 63%"/>
-<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-1A7F37?style=for-the-badge&labelColor=161B22" alt="capítulos concluídos: 4 de 6"/>
-<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-0B63B5?style=for-the-badge&labelColor=161B22" alt="desafios entregues: 4 de 5"/>
+<img src="https://img.shields.io/badge/progresso-63%25-B45309?style=for-the-badge&labelColor=161B22" alt="progresso: 63%"/>
+<img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-2B5F8F?style=for-the-badge&labelColor=161B22" alt="capítulos concluídos: 4 de 6"/>
+<img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-3A75B0?style=for-the-badge&labelColor=161B22" alt="desafios entregues: 4 de 5"/>
 
 </div>
 
@@ -210,11 +210,11 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <div align="center">
 
 <!-- Ofensiva (dias seguidos) e total de contribuições. -->
-<img src="https://streak-stats.demolab.com/?user=k3vinrich4rd&theme=dark&hide_border=true&background=0D1117&ring=22D3EE&fire=E76F00&currStreakNum=E6EDF3&currStreakLabel=22D3EE&sideNums=E6EDF3&sideLabels=2496ED&dates=8B949E&stroke=30363D" alt="Ofensiva de código no GitHub" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=k3vinrich4rd&theme=tokyonight" alt="Estatísticas do GitHub" width="49%"/>
+<img src="https://streak-stats.demolab.com/?user=k3vinrich4rd&theme=dark&hide_border=true&background=0D1117&ring=F89820&fire=E76F00&currStreakNum=F89820&currStreakLabel=F89820&sideNums=6FA3C7&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Ofensiva de código no GitHub" width="49%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=k3vinrich4rd&theme=github_dark&title_color=F89820&text_color=C9D1D9&bg_color=0d1117&border_color=30363d&icon_color=5382A1&chart_color=F89820" alt="Estatísticas do GitHub" width="49%"/>
 
 <!-- Contribuições mês a mês ao longo do ano. -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=k3vinrich4rd&theme=tokyonight" alt="Contribuições no GitHub mês a mês" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=k3vinrich4rd&theme=github_dark&title_color=F89820&text_color=C9D1D9&bg_color=0d1117&border_color=30363d&icon_color=5382A1&chart_color=3A75B0" alt="Contribuições no GitHub mês a mês" width="100%"/>
 
 <!-- Pulso gerado por scripts/svgs.mjs: dias seguidos e contribuições em 7 e 30 dias. -->
 <img src="assets/pulso.svg" width="100%" alt="Pulso das últimas semanas: dias seguidos, contribuições em 7 e 30 dias e último commit"/>
@@ -274,7 +274,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
   </tr>
 </table>
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/tree/main/caderno"><img src="https://img.shields.io/badge/%F0%9F%93%93%20Abrir%20o%20caderno%20de%20estudos-0B63B5?style=for-the-badge" alt="Abrir o caderno de estudos"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/tree/main/caderno"><img src="https://img.shields.io/badge/%F0%9F%93%93%20Abrir%20o%20caderno%20de%20estudos-3A75B0?style=for-the-badge" alt="Abrir o caderno de estudos"/></a>
 
 <details>
 <summary><b>🧠 Pergunta da semana</b> · clique para tentar</summary>
@@ -316,16 +316,16 @@ Acertou? Veja as outras perguntas no Quiz → [caderno/03-quiz.md](caderno/03-qu
 <sub>1 pessoa já passou por aqui · clique num avatar para ler o recado</sub>
 <!-- AUTO:visitas:END -->
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=visita.yml&title=%5Bvisita%5D%20Ol%C3%A1%2C%20Kevin!"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Assinar%20o%20livro%20de%20visitas-1A7F37?style=for-the-badge" alt="Assinar o livro de visitas"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Pergunte%20ao%20Kevin-0B63B5?style=for-the-badge" alt="Pergunte ao Kevin"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=visita.yml&title=%5Bvisita%5D%20Ol%C3%A1%2C%20Kevin!"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Assinar%20o%20livro%20de%20visitas-A85400?style=for-the-badge" alt="Assinar o livro de visitas"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=pergunta.yml&title=%5Bpergunta%5D%20"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Pergunte%20ao%20Kevin-2B5F8F?style=for-the-badge" alt="Pergunte ao Kevin"/></a>
 
 <br/>
 
 **🗳️ Enquete de 1 clique:** o que você quer ver primeiro depois da migração para o Neon?
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Demo%20do%20RKF%20Bank%20no%20ar"><img src="https://img.shields.io/badge/%F0%9F%8F%A6%20Demo%20do%20RKF%20Bank%20no%20ar-0E7490?style=for-the-badge" alt="Votar: Demo do RKF Bank no ar"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Barbearia%20com%20agendamento%20real"><img src="https://img.shields.io/badge/%F0%9F%92%88%20Barbearia%20com%20agendamento%20real-0E7490?style=for-the-badge" alt="Votar: Barbearia com agendamento real"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Post%20contando%20a%20migra%C3%A7%C3%A3o"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20Post%20contando%20a%20migra%C3%A7%C3%A3o-0E7490?style=for-the-badge" alt="Votar: Post contando a migração"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Demo%20do%20RKF%20Bank%20no%20ar"><img src="https://img.shields.io/badge/%F0%9F%8F%A6%20Demo%20do%20RKF%20Bank%20no%20ar-B45309?style=for-the-badge" alt="Votar: Demo do RKF Bank no ar"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Barbearia%20com%20agendamento%20real"><img src="https://img.shields.io/badge/%F0%9F%92%88%20Barbearia%20com%20agendamento%20real-3A75B0?style=for-the-badge" alt="Votar: Barbearia com agendamento real"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Post%20contando%20a%20migra%C3%A7%C3%A3o"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20Post%20contando%20a%20migra%C3%A7%C3%A3o-2B5F8F?style=for-the-badge" alt="Votar: Post contando a migração"/></a>
 
 </div>
 
@@ -337,6 +337,6 @@ Acertou? Veja as outras perguntas no Quiz → [caderno/03-quiz.md](caderno/03-qu
 
 <a href="https://www.linkedin.com/in/kevinrichard-java/" target="_blank"><img src="assets/chamada.svg" width="100%" alt="Vamos conversar? Desenvolvedor Java backend, aberto a oportunidades. Falar no LinkedIn"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B7A1E,100:0B63B5&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="Rodapé decorativo em gradiente do verde ao azul, com a frase: Informação e conhecimento nunca são demais"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E76F00,50:3A75B0,100:0d1117&height=130&section=footer&animation=twinkling&text=Informa%C3%A7%C3%A3o%20e%20conhecimento%20nunca%20s%C3%A3o%20demais&fontSize=18&fontColor=ffffff&fontAlignY=65" alt="Rodapé decorativo em gradiente do laranja ao azul, com a frase: Informação e conhecimento nunca são demais"/>
 
 </div>

@@ -13,21 +13,23 @@ import { xml } from './lib.mjs';
 export const ESCURO = {
   fundo: '#0D1117', cartao: '#161B22', borda: '#30363D', trilho: '#21262D',
   texto: '#E6EDF3', apagado: '#8B949E',
-  ciano: '#22D3EE', spring: '#6DB33F', docker: '#2496ED', java: '#E76F00', postgres: '#4F8CC9', verde: '#3FB950',
+  ciano: '#6FA3C7', spring: '#6DB33F', docker: '#2496ED', java: '#E76F00', postgres: '#4F8CC9', verde: '#3FB950',
+  laranja: '#F89820', azul: '#3A75B0', azulJava: '#5382A1', aws: '#FF9900',
 };
 
 /** Equivalentes claros, escurecidos para dar 4,5:1 (ou mais) sobre #FFFFFF e #F6F8FA. */
 export const CLARO = {
   fundo: '#FFFFFF', cartao: '#F6F8FA', borda: '#D0D7DE', trilho: '#E6EAEF',
   texto: '#1F2328', apagado: '#59636E',
-  ciano: '#0E7490', spring: '#3B7A1E', docker: '#0B63B5', java: '#B45309', postgres: '#336791', verde: '#1A7F37',
+  ciano: '#2B5F8F', spring: '#3B7A1E', docker: '#0B63B5', java: '#B45309', postgres: '#336791', verde: '#1A7F37',
+  laranja: '#B45309', azul: '#2B5F8F', azulJava: '#2B5F8F', aws: '#B45309',
 };
 
 export const SANS = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif";
 export const MONO = "Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace";
 
-/** Gradiente de assinatura: do verde Spring ao azul Docker. `id` evita colisão dentro do SVG. */
-export const assinatura = (id = 'marca', { de = ESCURO.spring, ate = ESCURO.docker } = {}) =>
+/** Gradiente de assinatura: do laranja Java ao azul Java. `id` evita colisão dentro do SVG. */
+export const assinatura = (id = 'marca', { de = ESCURO.java, ate = ESCURO.azul } = {}) =>
   `<linearGradient id="${id}" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="${de}"/><stop offset="1" stop-color="${ate}"/></linearGradient>`;
 
 const TRECHOS = [
@@ -63,8 +65,8 @@ export function texturaTech(w, h, T = ESCURO, id = 'tx', { trechos = 5, grade = 
     defs: `<pattern id="${id}-grade" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="${T.ciano}" stroke-opacity="${op}" stroke-width="1"/></pattern>`,
     corpo: `<g aria-hidden="true">
     ${grade ? `<rect width="${w}" height="${h}" fill="url(#${id}-grade)"/>` : ''}
-    <g fill="none" stroke="${T.spring}" stroke-opacity="${op}" stroke-width="1.5">${trilhas.map((d) => `<path d="${d}"/>`).join('')}</g>
-    <g fill="${T.spring}" fill-opacity="${op}">${nos.join('')}</g>
+    <g fill="none" stroke="${T.java}" stroke-opacity="${op}" stroke-width="1.5">${trilhas.map((d) => `<path d="${d}"/>`).join('')}</g>
+    <g fill="${T.java}" fill-opacity="${op}">${nos.join('')}</g>
     <g font-family="${MONO}" font-size="12" fill="${T.texto}" fill-opacity="${op}">${linhas}</g>
   </g>`,
   };

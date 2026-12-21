@@ -2,7 +2,7 @@
   <title>Segundo cérebro</title>
   <desc>Segundo cérebro: 24 dias com registro (nos últimos 30), 175 notas de estudo (61 com exemplo com × sem), 3 trilhas (18 módulos), 53 assuntos (praticados em projeto). ☕🌱 Java &amp; Spring: 59 de 62 praticados; 🤖 Inteligência Artificial: 13 de 15 praticados; Trilha 3 - Stack dos projetos: 34 de 36 praticados</desc>
   <!-- Gerado por scripts/visuais.mjs a partir do README e do progresso.json. Não edite à mão. -->
-  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#6DB33F"/><stop offset="1" stop-color="#2496ED"/></linearGradient></defs>
+  <defs><linearGradient id="marca" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#E76F00"/><stop offset="1" stop-color="#3A75B0"/></linearGradient></defs>
   <style>
     .entra { opacity: 0; animation: entra .6s cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -51,7 +51,7 @@
   <g class="entra" style="animation-delay:0.50s">
     <rect x="20" y="160" width="570" height="326" rx="14" fill="#161B22" stroke="#30363D"/>
     <circle cx="90" cy="226" r="42" fill="none" stroke="#21262d" stroke-width="10"/>
-    <circle cx="90" cy="226" r="42" fill="none" stroke="#3FB950" stroke-width="10" stroke-linecap="round"
+    <circle cx="90" cy="226" r="42" fill="none" stroke="#F89820" stroke-width="10" stroke-linecap="round"
       stroke-dasharray="263.9" stroke-dashoffset="263.9" transform="rotate(-90 90 226)" class="anel" style="--alvo:12.8"/>
     <text x="90" y="232" text-anchor="middle" style="font: 800 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">95%</text>
     <text x="152" y="212" style="font: 800 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">☕🌱 Java &amp; Spring</text>
@@ -85,7 +85,7 @@
   <g class="entra" style="animation-delay:0.70s">
     <rect x="610" y="160" width="570" height="326" rx="14" fill="#161B22" stroke="#30363D"/>
     <circle cx="680" cy="226" r="42" fill="none" stroke="#21262d" stroke-width="10"/>
-    <circle cx="680" cy="226" r="42" fill="none" stroke="#22D3EE" stroke-width="10" stroke-linecap="round"
+    <circle cx="680" cy="226" r="42" fill="none" stroke="#3A75B0" stroke-width="10" stroke-linecap="round"
       stroke-dasharray="263.9" stroke-dashoffset="263.9" transform="rotate(-90 680 226)" class="anel" style="--alvo:35.2"/>
     <text x="680" y="232" text-anchor="middle" style="font: 800 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">87%</text>
     <text x="742" y="212" style="font: 800 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">🤖 Inteligência Artificial</text>
@@ -119,7 +119,7 @@
   <g class="entra" style="animation-delay:0.90s">
     <rect x="1200" y="160" width="570" height="326" rx="14" fill="#161B22" stroke="#30363D"/>
     <circle cx="1270" cy="226" r="42" fill="none" stroke="#21262d" stroke-width="10"/>
-    <circle cx="1270" cy="226" r="42" fill="none" stroke="#22D3EE" stroke-width="10" stroke-linecap="round"
+    <circle cx="1270" cy="226" r="42" fill="none" stroke="#3A75B0" stroke-width="10" stroke-linecap="round"
       stroke-dasharray="263.9" stroke-dashoffset="263.9" transform="rotate(-90 1270 226)" class="anel" style="--alvo:14.7"/>
     <text x="1270" y="232" text-anchor="middle" style="font: 800 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">94%</text>
     <text x="1332" y="212" style="font: 800 19px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#E6EDF3">Trilha 3 - Stack dos projetos</text>

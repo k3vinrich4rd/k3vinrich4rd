@@ -139,7 +139,7 @@ function svgBarra(meta) {
   const texto = meta.pct === null ? 'a atualizar' : `${meta.pct}%`;
   const cheio = meta.pct >= 100;
   return finalizar(`<svg xmlns="http://www.w3.org/2000/svg" width="${largura}" height="18" viewBox="0 0 ${largura} 18" role="img" aria-label="${xml(meta.titulo)}: ${texto}">
-<defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="${cheio ? '#3FB950' : '#6DB33F'}"/><stop offset="1" stop-color="${cheio ? '#3FB950' : '#2496ED'}"/></linearGradient></defs>
+<defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="${cheio ? '#3FB950' : '#E76F00'}"/><stop offset="1" stop-color="${cheio ? '#3FB950' : '#3A75B0'}"/></linearGradient></defs>
 <style>
 .b { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: enche 1.4s cubic-bezier(.2,.8,.2,1) .2s forwards; }
 @keyframes enche { to { transform: scaleX(1); } }

@@ -8,7 +8,7 @@ import { ESCURO as C, SANS, assinatura, finalizar } from './tema.mjs';
 
 // Paleta "cara de tech" (scripts/tema.mjs). Em andamento = azul Docker (com ícone e texto, nunca só cor).
 const DOCKER = C.docker;
-const AZUL_CLARO = C.ciano; // nome antigo: acento de destaque, agora o ciano
+const AZUL_CLARO = C.ciano; // azul Java claro
 const CIANO = C.ciano;
 const FUNDO = C.fundo;
 const CARTAO = C.cartao;
@@ -107,7 +107,7 @@ export function cerebro({ cerebro: c, biblioteca: b = {}, estudos = [] }) {
     return `  <g class="entra" style="animation-delay:${(0.5 + ti * 0.2).toFixed(2)}s">
     <rect x="${x}" y="${y}" width="570" height="${ALT_TRILHA}" rx="14" fill="${CARTAO}" stroke="${BORDA}"/>
     <circle cx="${x + 70}" cy="${y + 66}" r="${R}" fill="none" stroke="#21262d" stroke-width="10"/>
-    <circle cx="${x + 70}" cy="${y + 66}" r="${R}" fill="none" stroke="${ti ? AZUL_CLARO : VERDE}" stroke-width="10" stroke-linecap="round"
+    <circle cx="${x + 70}" cy="${y + 66}" r="${R}" fill="none" stroke="${ti ? C.azul : C.laranja}" stroke-width="10" stroke-linecap="round"
       stroke-dasharray="${volta.toFixed(1)}" stroke-dashoffset="${volta.toFixed(1)}" transform="rotate(-90 ${x + 70} ${y + 66})" class="anel" style="--alvo:${(volta * (1 - pct)).toFixed(1)}"/>
     <text x="${x + 70}" y="${y + 72}" text-anchor="middle" style="font: 800 18px ${SANS}" fill="${TEXTO}">${Math.round(pct * 100)}%</text>
     <text x="${x + 132}" y="${y + 52}" style="font: 800 19px ${SANS}" fill="${TEXTO}">${xml(capa[t.nome] ?? t.nome)}</text>
@@ -167,7 +167,7 @@ ${cards}
 // ---------- 💼 atuação profissional ----------
 
 export function atuacao(linhas) {
-  const cores = [CIANO, VERDE, DOCKER, C.spring, C.postgres];
+  const cores = [C.laranja, CIANO, C.java, C.azul, C.postgres];
   const altura = 70 + linhas.length * 58 + 10;
   const itens = linhas.map(([area, competencia], i) => {
     const y = 64 + i * 58;

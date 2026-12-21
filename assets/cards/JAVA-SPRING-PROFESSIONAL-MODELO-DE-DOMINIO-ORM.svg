@@ -3,7 +3,7 @@
 <desc id="d">DSCommerce: e-commerce da formação Spring Professional (DevSuperior)</desc>
 <!-- Card estático de repositório (substitui o /api/pin do github-readme-stats.vercel.app, fora do ar). Dados do repo k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM. -->
 <style>
-.t{font:600 18px 'Segoe UI',Ubuntu,Sans-Serif;fill:#22D3EE}
+.t{font:600 18px 'Segoe UI',Ubuntu,Sans-Serif;fill:#6FA3C7}
 .d{font:400 12px 'Segoe UI',Ubuntu,Sans-Serif;fill:#ffffff}
 .s{font:400 12px 'Segoe UI',Ubuntu,Sans-Serif;fill:#ffffff}
 </style>

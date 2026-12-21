@@ -36,9 +36,9 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
   return finalizar(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="${xml(rotulo)}">
   <!-- Gerado por scripts/atualizar-readme.mjs (scripts/banner.mjs) a partir de progresso.json. Não edite à mão. -->
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.fundo}"/><stop offset=".55" stop-color="#0F1B1A"/><stop offset="1" stop-color="${C.fundo}"/></linearGradient>
-    <radialGradient id="glowL" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="${C.spring}" stop-opacity=".22"/><stop offset="1" stop-color="${C.spring}" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowR" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="${C.docker}" stop-opacity=".26"/><stop offset="1" stop-color="${C.docker}" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.fundo}"/><stop offset=".55" stop-color="#10151C"/><stop offset="1" stop-color="${C.fundo}"/></linearGradient>
+    <radialGradient id="glowL" cx=".15" cy=".2" r=".6"><stop offset="0" stop-color="${C.java}" stop-opacity=".24"/><stop offset="1" stop-color="${C.java}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowR" cx=".85" cy=".85" r=".55"><stop offset="0" stop-color="${C.azul}" stop-opacity=".34"/><stop offset="1" stop-color="${C.azul}" stop-opacity="0"/></radialGradient>
     ${assinatura('marca')}
     ${assinatura('prog')}
     <linearGradient id="varre" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
@@ -102,7 +102,7 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
       <text x="238" y="328" font-size="22" font-weight="800" fill="${C.verde}">${rkf.testes}</text>
       <text x="238" y="348" font-size="12" fill="${C.apagado}">testes no RKF (portfólio)</text>
       <rect x="404" y="302" width="170" height="58" rx="10" fill="${C.cartao}" stroke="${C.borda}"/>
-      <text x="420" y="328" font-size="22" font-weight="800" fill="${C.docker}">${mvp}</text>
+      <text x="420" y="328" font-size="22" font-weight="800" fill="${C.laranja}">${mvp}</text>
       <text x="420" y="348" font-size="12" fill="${C.apagado}">${ck.mvp.feitos ? 'entregas do MVP' : 'entregas recentes'}</text>
     </g>
   </g>
