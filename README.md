@@ -235,7 +235,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`c9ca15a`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/c9ca15ae0f87875ec46a3acac33967202e8dec89) fix(contrato): convite aceita nome e WhatsApp; cancelamento responde o e | há 30 min |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`c9ca15a`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/c9ca15ae0f87875ec46a3acac33967202e8dec89) fix(contrato): convite aceita nome e WhatsApp; cancelamento responde o e | há 32 min |
 | 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`42b722f`](https://github.com/k3vinrich4rd/rkf_bank/commit/42b722fc686c12853df9784be9765b375cdc8ccd) docs(banco): guia de corte agora para o Neon (variáveis, ADMIN, sem cópi | há 4 h |
 | 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`d44e446`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/d44e4467135ab5f1e0ff5d804ecd003a0e21b22f) fix(frontend): estabiliza o E2E do catálogo de 22 serviços | há 4 h |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 11 dias |
@@ -244,7 +244,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 21/12 às 12:11</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 21/12 às 12:13</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
