@@ -21,7 +21,7 @@
       {
         "nome": "Testes unitários, web e de repositório",
         "status": "praticada",
-        "evidencia": "RKF Bank (360 testes; TDD na `Conta`, PR #79; N+1 medido pelo `ConsultasSqlIntegracaoTest`, PR #82)",
+        "evidencia": "RKF Bank (368 testes; TDD na `Conta`, PR #79; N+1 medido pelo `ConsultasSqlIntegracaoTest`, PR #82)",
         "proximo": false
       },
       {
