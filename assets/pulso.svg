@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Pulso da semana: 58 dias seguidos, 164 contribuições em 7 dias, 1347 em 30 dias, 30 dias ativos no mês. Último commit há 1 h.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Pulso da semana: 58 dias seguidos, 177 contribuições em 7 dias, 1360 em 30 dias, 30 dias ativos no mês. Último commit há 30 min.">
   <title>Pulso da semana</title>
-  <desc>Pulso da semana: 58 dias seguidos, 164 contribuições em 7 dias, 1347 em 30 dias, 30 dias ativos no mês. Último commit há 1 h.</desc>
+  <desc>Pulso da semana: 58 dias seguidos, 177 contribuições em 7 dias, 1360 em 30 dias, 30 dias ativos no mês. Último commit há 30 min.</desc>
   <!-- Gerado por scripts/svgs.mjs. Não edite à mão. -->
   <style>
     .cel { opacity: 0; animation: acende .35s ease-out forwards; }
@@ -97,9 +97,9 @@
     <rect x="280" y="128" width="20" height="20" rx="3" fill="#1D3F5E" class="cel" style="animation-delay:0.65s"><title>2026-12-16: 1</title></rect>
     <rect x="280" y="152" width="20" height="20" rx="3" fill="#1D3F5E" class="cel" style="animation-delay:0.66s"><title>2026-12-17: 46</title></rect>
     <rect x="280" y="176" width="20" height="20" rx="3" fill="#3A75B0" class="cel" style="animation-delay:0.67s"><title>2026-12-18: 91</title></rect>
-    <rect x="280" y="200" width="20" height="20" rx="3" fill="#1D3F5E" class="cel" style="animation-delay:0.69s"><title>2026-12-19: 14</title></rect>
+    <rect x="280" y="200" width="20" height="20" rx="3" fill="#1D3F5E" class="cel" style="animation-delay:0.69s"><title>2026-12-19: 21</title></rect>
     <rect x="304" y="56" width="20" height="20" rx="3" fill="#1D3F5E" class="cel" style="animation-delay:0.66s"><title>2026-12-20: 2</title></rect>
-    <rect x="304" y="80" width="20" height="20" rx="3" fill="#1D3F5E" class="cel hoje" style="animation-delay:0.67s"><title>2026-12-21: 9</title></rect>
+    <rect x="304" y="80" width="20" height="20" rx="3" fill="#1D3F5E" class="cel hoje" style="animation-delay:0.67s"><title>2026-12-21: 15</title></rect>
   <g class="sobe" style="animation-delay:0.40s">
       <rect x="368" y="56" width="386" height="72" rx="10" fill="#161B22" stroke="#30363D"/>
       <rect x="368" y="66" width="4" height="52" rx="2" fill="#F89820"/>
@@ -111,14 +111,14 @@
       <rect x="774" y="56" width="386" height="72" rx="10" fill="#161B22" stroke="#30363D"/>
       <rect x="774" y="66" width="4" height="52" rx="2" fill="#6FA3C7"/>
       <text x="792" y="102" font-size="22">⚡</text>
-      <text x="828" y="104" style="font: 800 38px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#6FA3C7">164</text>
+      <text x="828" y="104" style="font: 800 38px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#6FA3C7">177</text>
       <text x="909" y="102" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#C9D1D9">contribuições em 7 dias</text>
     </g>
   <g class="sobe" style="animation-delay:0.64s">
       <rect x="368" y="144" width="386" height="72" rx="10" fill="#161B22" stroke="#30363D"/>
       <rect x="368" y="154" width="4" height="52" rx="2" fill="#F89820"/>
       <text x="386" y="190" font-size="22">📅</text>
-      <text x="422" y="192" style="font: 800 38px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#F89820">1347</text>
+      <text x="422" y="192" style="font: 800 38px Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" fill="#F89820">1360</text>
       <text x="526" y="190" style="font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#C9D1D9">contribuições em 30 dias</text>
     </g>
   <g class="sobe" style="animation-delay:0.76s">
@@ -131,5 +131,5 @@
   <text x="40" y="244" style="font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">menos</text>
   <rect x="84" y="233" width="12" height="12" rx="2" fill="#161B22"/><rect x="100" y="233" width="12" height="12" rx="2" fill="#1D3F5E"/><rect x="116" y="233" width="12" height="12" rx="2" fill="#3A75B0"/><rect x="132" y="233" width="12" height="12" rx="2" fill="#E76F00"/><rect x="148" y="233" width="12" height="12" rx="2" fill="#F89820"/>
   <text x="168" y="244" style="font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">mais</text>
-  <text x="368" y="246" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">⏱️ Último commit <tspan fill="#E6EDF3" font-weight="700">há 1 h</tspan> · atualizado em 21/12 às 09:26 (Brasília)</text>
+  <text x="368" y="246" style="font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#8B949E">⏱️ Último commit <tspan fill="#E6EDF3" font-weight="700">há 30 min</tspan> · atualizado em 21/12 às 12:11 (Brasília)</text>
 </svg>
