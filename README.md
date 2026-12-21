@@ -134,7 +134,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 **📦 Últimas entregas**
 
 - 💈 **Barbearia Altas Horas:** beta em reta final (painel e últimos ajustes), depois na web e na Play Store
-- 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 17/12/2026
+- 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 21/12/2026
 - ✅ **RKF Bank:** Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações (29/10/2026)
 - 🔨 Em aberto no RKF Bank: Revisar a branch `refactor/monolito-modular`
 - 🎯 Foco de estudo: **inglês**, e agora também **Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code)**
@@ -148,7 +148,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/trilha-de-estudos-claro.svg"/>
-  <img src="assets/trilha-de-estudos.svg" width="100%" alt="Trilha de estudos animada. Curso atual: Java Spring Professional, 63%, 4 de 6 capítulos concluídos. Próximas paradas por tema: Arquitetura (3), Mensageria (2), Cloud e DevOps (7), IA (2), Spring (4). O mesmo conteúdo está em texto logo abaixo."/>
+  <img src="assets/trilha-de-estudos.svg" width="100%" alt="Trilha de estudos animada. Curso atual: Java Spring Professional, 63%, 4 de 6 capítulos concluídos. Próximas paradas por tema: Arquitetura (3), Mensageria (2), Cloud e DevOps (7), IA (10), Spring (4). O mesmo conteúdo está em texto logo abaixo."/>
 </picture>
 </div>
 
@@ -186,14 +186,14 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 **📌 Na fila, por tema (matriculado, ainda não comecei):**
 
 - 🏛️ **Arquitetura:** [Análise de Requisitos Expert](https://devsuperior.club/courses/10) (DevSuperior, 50 aulas) · Arquitetura Hexagonal/Ports and Adapters NA PRÁTICA (Udemy) · Arquitetura de Microsserviços: Padrão Saga Orquestrado (Udemy)
-- 📨 **Mensageria:** Spring Boot + Kafka: Arquitetura Completa de Microservices (Udemy) · Apache Kafka para iniciantes (Udemy)
-- ☁️ **Cloud e DevOps:** [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) (DevSuperior, 17 aulas) · DOCKER Completo do Zero ao Avançado (Udemy) · Kubernetes: Do Básico ao Avançado (Udemy) · Criando microsserviços em Java com AWS ECS Fargate e AWS CDK (Udemy) · AWS, na prática! · Ultimate AWS Certified Cloud Practitioner CLF-C02 · Terraform - Do Básico ao Avançado
-- 🤖 **IA:** Claude Code do Zero ao avançado, MCP, Skills, hooks, Rules (Udemy) · Formação Inteligência Artificial: Do Zero ao Avançado
-- 🌱 **Spring:** [Java Spring Expert](https://devsuperior.club/courses/6) (DevSuperior, 206 aulas) · [Java Spring Reference](https://devsuperior.club/courses/7) (DevSuperior, 151 aulas) · [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) (DevSuperior, 11 aulas)
+- 📨 **Mensageria:** Apache Kafka para iniciantes (Udemy) · Spring Boot + Kafka: Arquitetura Completa de Microservices (Udemy)
+- ☁️ **Cloud e DevOps:** [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) (DevSuperior, 17 aulas) · DOCKER Completo do Zero ao Avançado (Udemy) · Ultimate AWS Certified Cloud Practitioner CLF-C02 · AWS, na prática! · Criando microsserviços em Java com AWS ECS Fargate e AWS CDK (Udemy) · Kubernetes: Do Básico ao Avançado (Udemy) · Terraform - Do Básico ao Avançado
+- 🤖 **IA:** [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action) (Claude Academy, 9 aulas) · [The AI-native SDLC playbook](https://academy.claude.com/courses/the-ai-native-sdlc-playbook) (Claude Academy, 14 aulas) · [Introduction to subagents](https://academy.claude.com/courses/introduction-to-subagents) (Claude Academy, 4 aulas) · [Introduction to agent skills](https://academy.claude.com/courses/introduction-to-agent-skills) (Claude Academy, 6 aulas) · [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) (Claude Academy, 10 aulas) · [Tool use with the Messages API](https://academy.claude.com/courses/tool-use-with-the-messages-api) (Claude Academy, 9 aulas) · [Model Context Protocol: Advanced topics](https://academy.claude.com/courses/model-context-protocol-advanced-topics) (Claude Academy, 11 aulas) · [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) (Claude Academy, 4 aulas) · Claude Code do Zero ao avançado, MCP, Skills, hooks, Rules (Udemy) · Formação Inteligência Artificial: Do Zero ao Avançado
+- 🌱 **Spring:** [Java Spring Expert](https://devsuperior.club/courses/6) (DevSuperior, 206 aulas) · [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) (DevSuperior, 11 aulas) · [Java Spring Reference](https://devsuperior.club/courses/7) (DevSuperior, 151 aulas)
 
 **✅ Concluídos:** Kotlin e Spring do ZERO ao Avançado · Algoritmo e Lógica de Programação do Absoluto ZERO!
 
-<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-17.</sub>
+<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-21.</sub>
 <!-- AUTO:cursos:END -->
 
 </details>
@@ -235,16 +235,16 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`42b722f`](https://github.com/k3vinrich4rd/rkf_bank/commit/42b722fc686c12853df9784be9765b375cdc8ccd) docs(banco): guia de corte agora para o Neon (variáveis, ADMIN, sem cópi | há 13 min |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`f089a0d`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/f089a0dd23c1f6fd51bd183a4d8434edb84a19fb) fix(front): serviços na ordem do cardápio (A278) | há 2 dias |
-| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`54f0b32`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/54f0b324380c723bbd14fe6d01e8713223202030) test(contrato): autoteste do oasdiff com base fixa, sem depender da main | há 2 dias |
+| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`42b722f`](https://github.com/k3vinrich4rd/rkf_bank/commit/42b722fc686c12853df9784be9765b375cdc8ccd) docs(banco): guia de corte agora para o Neon (variáveis, ADMIN, sem cópi | há 35 min |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`d44e446`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/d44e4467135ab5f1e0ff5d804ecd003a0e21b22f) fix(frontend): estabiliza o E2E do catálogo de 22 serviços | há 38 min |
+| • | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`df274c6`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/df274c64c0447acc5db2556765b100b7c8531144) merge: origin/develop na feature/combos-e-novos-servicos | há 2 dias |
 | 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 11 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 18 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 21/12 às 08:25</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 21/12 às 08:47</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
