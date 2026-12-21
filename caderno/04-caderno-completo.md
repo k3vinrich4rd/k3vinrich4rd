@@ -41,8 +41,8 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 - 🛠️ **Stack:** Java · Spring Boot · Spring Data JPA/Hibernate · PostgreSQL/MySQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions.
 - 📧 **E-mail:** [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend)
 - 🧪 **Provas, não promessas:**
-  - **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** (banco em migração): idempotência (`Idempotency-Key`), lock otimista (`@Version`) e **360 testes** automatizados.
-  - **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** (beta, 🔄 em migração do banco para o Neon): Spring Modulith, constraint `EXCLUDE` no PostgreSQL contra horário duplicado e **1.000+ testes**.
+  - **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** (no ar desde 21/12, banco no Neon): idempotência (`Idempotency-Key`), lock otimista (`@Version`) e **368 testes** automatizados.
+  - **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)** (beta, banco de produção no Neon desde 21/12): Spring Modulith, constraint `EXCLUDE` no PostgreSQL contra horário duplicado e **1.641 testes**.
   - **4+ anos em produção** (2022–2026), num squad que atendia o Itaú, com code review, CI/CD e testes no dia a dia.
   - ⏳ Os dois sites rodam em servidor gratuito: o primeiro acesso pode levar até 1 minuto (acordando).
 

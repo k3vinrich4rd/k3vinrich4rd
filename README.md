@@ -45,7 +45,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 - 💼 **Trabalhei 4+ anos na Zup Innovation** (2022–2026), em squad que atendia o **Itaú**: code review, CI/CD e testes no dia a dia.
 - 🛠️ **Java · Spring Boot · JPA/Hibernate · PostgreSQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions**
-- 🧪 **Provas, não promessas:** [RKF Bank](#projetos) (360 testes) e [Barbearia Altas Horas](#projetos) (1.000+ testes), os dois em migração do banco para o Neon.
+- 🧪 **Provas, não promessas:** [RKF Bank](#projetos) (368 testes) e [Barbearia Altas Horas](#projetos) (1.641 testes), os dois com o banco no Neon desde 21/12.
 - 📍 Osasco/SP · PcD · **remoto, presencial ou híbrido · início imediato** · vaga Júnior ou Pleno em backend Java
 - 📚 **Estudando agora:** Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code), [veja a trilha](#estudando)
 
