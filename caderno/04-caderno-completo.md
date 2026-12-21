@@ -17,7 +17,7 @@
 
 <sub>Tudo o que não cabe no perfil: PDI, régua Júnior → Pleno, diário de entregas, cursos, flashcards e a história completa dos projetos.<br/>
 As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam se atualizando sozinhos.<br/>
-🚧 RKF Bank e Barbearia Altas Horas estão migrando o banco para o Neon: os links de demonstração podem ficar fora do ar até o fim da migração.</sub>
+🟢 RKF Bank e Barbearia Altas Horas estão no ar (Vercel + Render + Neon), migrados para o Neon em 21/12/2026. A API grátis do Render pode levar cerca de 1 minuto para acordar.</sub>
 
 </div>
 
@@ -107,7 +107,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
     <td width="33%" align="center" valign="top">
       <a href="#-rkf-bank--em-produção"><picture>
         <source media="(prefers-color-scheme: light)" srcset="../assets/bento/rkf-bank-claro.svg"/>
-        <img src="../assets/bento/rkf-bank-escuro.svg" width="100%" alt="RKF Bank · projeto de portfólio, banco digital com o banco em migração: ver o código"/>
+        <img src="../assets/bento/rkf-bank-escuro.svg" width="100%" alt="RKF Bank · projeto de portfólio, banco digital no ar no Neon: ver o código"/>
       </picture></a>
     </td>
     <td width="33%" align="center" valign="top">
@@ -128,7 +128,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
 <!-- Vitrine · GitHub: resumo de 30 segundos (bloco manual, fora dos marcadores AUTO) -->
 <p align="center">
   <b>Dev Java backend</b> · Spring Boot · Spring Data JPA/Hibernate · Spring Security · ex-Zup Innovation (2022–2026, 4+ anos, serviço para o Itaú) · aberto a propostas: remoto, presencial ou híbrido · início imediato<br/>
-  🏦 <b>Em migração do banco:</b> <a href="https://github.com/k3vinrich4rd/rkf_bank">RKF Bank</a> · projeto de portfólio: Java 25 + Spring Boot 4.1 · JWT · <code>Idempotency-Key</code> · lock otimista (<code>@Version</code>) · Flyway · CI com CodeQL<br/>
+  🏦 <b>No ar (Neon):</b> <a href="https://github.com/k3vinrich4rd/rkf_bank">RKF Bank</a> · projeto de portfólio: Java 25 + Spring Boot 4.1 · JWT · <code>Idempotency-Key</code> · lock otimista (<code>@Version</code>) · Flyway · CI com CodeQL<br/>
   <a href="https://github.com/k3vinrich4rd/rkf_bank"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fk3vinrich4rd%2Fk3vinrich4rd%2Fmain%2Fprogresso.json&query=%24.rkf.testes&label=testes%20no%20RKF%20Bank&color=22C55E&style=flat-square&logo=junit5&logoColor=white" alt="Testes no RKF Bank"/></a>
   <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml/badge.svg?branch=develop" alt="CI do RKF Bank"/></a><br/>
   <a href="https://github.com/k3vinrich4rd/rkf_bank">📂 código</a> ·
@@ -136,7 +136,7 @@ As imagens e gráficos vêm da pasta <code>assets/</code> do perfil e continuam 
   <a href="https://github.com/k3vinrich4rd/rkf_bank#-arquitetura">🧱 arquitetura</a> ·
   <a href="https://github.com/k3vinrich4rd/rkf_bank#-qualidade-e-testes">🧪 testes</a> ·
   <a href="../diario/">📓 diário de estudos</a><br/>
-  ✂️ <b>Beta em reta final (🔄 banco em migração para o Neon):</b> <a href="https://barbearia-altas-horas.vercel.app">Barbearia Altas Horas</a>: a agenda online da barbearia do meu pai · Java 25 + Spring Boot 4.2 · Spring Modulith · PostgreSQL 18 · Next.js · pagamento 100% antecipado (Pix simulado no beta) · <code>EXCLUDE USING gist</code> contra horário duplicado · 673 testes no backend, 319 no front e 77 E2E · Spec-Driven Development · <b>próximo (planejado):</b> levar para produção e disponibilizar na Play Store<br/>
+  ✂️ <b>Beta em reta final (🟢 no ar, banco no Neon):</b> <a href="https://barbearia-altas-horas.vercel.app">Barbearia Altas Horas</a>: a agenda online da barbearia do meu pai · Java 25 + Spring Boot 4.2 · Spring Modulith · PostgreSQL 18 · Next.js · pagamento 100% antecipado (Pix simulado no beta) · <code>EXCLUDE USING gist</code> contra horário duplicado · 673 testes no backend, 319 no front e 77 E2E · Spec-Driven Development · <b>próximo (planejado):</b> levar para produção e disponibilizar na Play Store<br/>
   <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas"><img src="https://img.shields.io/badge/testes%20no%20backend%20da%20Barbearia-673-22C55E?style=flat-square&logo=junit5&logoColor=white" alt="673 testes no backend da Barbearia Altas Horas"/></a>
   <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml/badge.svg?branch=main" alt="CI da Barbearia Altas Horas"/></a><br/>
   <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas">📂 código</a> ·
@@ -285,9 +285,9 @@ mindmap
 
 ## 🏦 RKF Bank — projeto de portfólio
 
-<sub>Projeto de portfólio · MVP concluído em 29/10/2026 · banco em migração, os links de teste voltam depois</sub>
+<sub>Projeto de portfólio · MVP concluído em 29/10/2026 · no ar: Vercel + Render + Neon</sub>
 
-<a href="https://github.com/k3vinrich4rd/rkf_bank"><img src="../assets/rkf-bank-banner.png" width="100%" alt="RKF Bank · projeto de portfólio: banco digital full stack, com o banco em migração. Confiança, tecnologia, liberdade. Ver o código."/></a>
+<a href="https://github.com/k3vinrich4rd/rkf_bank"><img src="../assets/rkf-bank-banner.png" width="100%" alt="RKF Bank · projeto de portfólio: banco digital full stack, no ar no Neon. Confiança, tecnologia, liberdade. Ver o código."/></a>
 
 <div align="center">
 
@@ -320,7 +320,7 @@ mindmap
   <img src="../assets/terminal.svg" width="100%" alt="Terminal rodando os testes do RKF Bank, BUILD SUCCESS"/>
 </div>
 
-<p align="center"><b><a href="https://github.com/k3vinrich4rd/rkf_bank">📂 código</a></b> · 🔄 banco em migração, links de teste voltam depois · <a href="https://github.com/k3vinrich4rd/rkf_bank#readme">📖 README do projeto</a></p>
+<p align="center"><b><a href="https://github.com/k3vinrich4rd/rkf_bank">📂 código</a></b> · 🟢 no ar (Vercel + Render + Neon) · <a href="https://github.com/k3vinrich4rd/rkf_bank#readme">📖 README do projeto</a></p>
 <p align="center"><sub>⏳ O primeiro acesso pode levar até 1 minuto (servidor gratuito acordando); depois responde normal.</sub></p>
 
 ### 📣 Briefing para o mercado
@@ -454,7 +454,7 @@ timeline
     25 out : primeira release develop → main : Testcontainers, Swagger, refresh token e LGPD
     27 out : domínio rico na Conta com TDD : threads virtuais e entidades com equals/hashCode
     29 out : fim do N+1 nas listas do ADMIN : segunda release develop → main (PR #76, aprovada pelo Renan) : MVP concluído (release PR #85): portfólio para rodar na sua máquina
-    03 nov : publicado na Vercel, no Render e no Aiven, de graça (hoje em migração do banco)
+    03 nov : publicado na Vercel, no Render e no Aiven, de graça (banco migrado para o Neon em 21/12/2026)
 ```
 
 <details>
@@ -482,7 +482,7 @@ Cada regra virou teste antes de virar tela.
 <br/>
 
 Login com CPF + senha (BCrypt), JWT validado pelo **OAuth2 Resource Server** do Spring, regra de dono no service e
-`ADMIN` criado só pelo ambiente (nunca senha em migração). No frontend, o token mora num cookie `httpOnly` que o
+`ADMIN` criado só pelo ambiente (nunca senha no código). No frontend, o token mora num cookie `httpOnly` que o
 JavaScript não alcança. CPF inexistente e senha errada dão a mesma resposta, no mesmo tempo.
 
 </details>
@@ -503,7 +503,7 @@ existem no ambiente dela; visitantes têm um perfil próprio, com contas fictíc
 <summary><b>🚀 Capítulo 5 — Produção (03/11)</b></summary>
 <br/>
 
-**Testcontainers** (MySQL real nos testes), `GET /contas/{id}`, **LGPD mínimo**, **Swagger**, **TDD** no domínio da `Conta` e o fim do **N+1** nas listas do ADMIN estão na `main` desde 29/10 (PR #76): **MVP concluído**. Desde **03/11** o RKF Bank foi publicado em nuvem e hoje está com o **banco em migração** (links de teste voltam depois), e quem preferir ainda roda na própria máquina em 1 comando (perfil `visitante`). O produto está **completo** nessa entrega: sem novas funcionalidades previstas no momento.
+**Testcontainers** (MySQL real nos testes), `GET /contas/{id}`, **LGPD mínimo**, **Swagger**, **TDD** no domínio da `Conta` e o fim do **N+1** nas listas do ADMIN estão na `main` desde 29/10 (PR #76): **MVP concluído**. Desde **03/11** o RKF Bank foi publicado em nuvem e hoje está **no ar no Neon**, e quem preferir ainda roda na própria máquina em 1 comando (perfil `visitante`). O produto está **completo** nessa entrega: sem novas funcionalidades previstas no momento.
 
 </details>
 
@@ -911,7 +911,7 @@ Cada entrega começa por uma **especificação** (Spec-Driven Development), cada
 
 </details>
 
-**O que já roda** (beta publicado em 25/11/2026 e hoje 🔄 em migração do banco para o Neon; release #166 de 01/12/2026 com as fatias 1 a 18, incluindo o WhatsApp com horários livres, a hora cheia e o limite de datas: [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [como testar](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/guia-testes.md) — no beta o pagamento (Pix) é simulado). **Próximo passo (planejado, ainda não feito):** levar a agenda de beta para produção e disponibilizar na Play Store.
+**O que já roda** (beta publicado em 25/11/2026 e hoje 🟢 no ar, com o banco no Neon desde 21/12/2026; release #166 de 01/12/2026 com as fatias 1 a 18, incluindo o WhatsApp com horários livres, a hora cheia e o limite de datas: [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [como testar](https://github.com/k3vinrich4rd/barbearia-altas-horas/blob/main/docs/guia-testes.md) — no beta o pagamento (Pix) é simulado). **Próximo passo (planejado, ainda não feito):** levar a agenda de beta para produção e disponibilizar na Play Store.
 
 <div align="center">
 
@@ -1109,7 +1109,7 @@ Um deploy só e 8 módulos do Spring Modulith, com fronteiras verificadas por te
 | | 🏦 [RKF Bank](https://github.com/k3vinrich4rd/rkf_bank) | ✂️ [Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas) |
 |---|---|---|
 | **O que é** | banco digital full stack, time de três (Osasco, SP) | a agenda online da barbearia do meu pai, Eduardo Cândido (Osasco, desde 1997) |
-| **Status** | 🔄 projeto de portfólio, em migração do banco para o Neon | 🔄 beta em reta final, em migração do banco para o Neon (publicado em 25/11/2026) · fatias 1 a 18 na `main` · release #166 de 01/12/2026 · [abrir a agenda](https://barbearia-altas-horas.vercel.app) (Pix simulado no beta) |
+| **Status** | 🟢 projeto de portfólio, no ar (Neon) | 🟢 beta em reta final, no ar (Neon) (publicado em 25/11/2026) · fatias 1 a 18 na `main` · release #166 de 01/12/2026 · [abrir a agenda](https://barbearia-altas-horas.vercel.app) (Pix simulado no beta) |
 | **Meu papel** | todo o backend | especificação, backend e deploy; frontend gerado com IA e revisado por mim |
 | **Domínio** | clientes, contas, depósito, saque, transferência, extrato | agenda, serviços, contas e sessão, pagamento 100% antecipado (Pix simulado no beta), painel do barbeiro, Web Push |
 | **O que mostra** | transação atômica, lock otimista, ViaCEP com falha tratada, logs com `X-Request-Id` | horário duplicado barrado no banco (`EXCLUDE` com `tstzrange`), webhook idempotente, erros RFC 9457, LGPD, monólito modular com Spring Modulith |
@@ -1844,7 +1844,7 @@ endsolid repositorios_por_ano
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart TB
-    A["✅ 1 · RKF Bank<br/>MVP em 29/10<br/>banco em migração"]:::feito --> B["🎓 2 · Finalizando o<br/>Java Spring Professional<br/>(DevSuperior)"]:::agora
+    A["✅ 1 · RKF Bank<br/>MVP em 29/10<br/>no ar no Neon"]:::feito --> B["🎓 2 · Finalizando o<br/>Java Spring Professional<br/>(DevSuperior)"]:::agora
     B --> C["☕ 3 · Java Spring Expert<br/>API REST + testes<br/>(DevSuperior)"]:::proximo
     C --> D["☁️ 4 · AWS<br/>na prática<br/>(Udemy)"]:::proximo
     D --> E["🤖 5 · IA para backend<br/>(trilha do meu Obsidian)"]:::proximo
@@ -1864,10 +1864,10 @@ flowchart TB
 <br/>
 
 <details>
-<summary><b>✅ 1 · RKF Bank: MVP concluído, banco em migração</b> — 29/10 e 03/11/2026</summary>
+<summary><b>✅ 1 · RKF Bank: MVP concluído, no ar no Neon</b> — 29/10 e 03/11/2026</summary>
 <br/>
 
-Banco digital que construí com o Renan e o Fellipe, **MVP concluído**: **360 testes** na API e **31** no site (todos verdes também num MySQL 8.4 real), coleção do Insomnia com **121/121** requisições passando contra a API real (equipe) e o contrato da API na versão **3.2**. Tudo isso está na `main` desde 29/10 (PR #76, revisado e mergeado pelo Renan). **🔄 Publicado em nuvem em 03/11/2026** (Vercel, Render e Aiven, de graça), hoje com o **banco em migração**: os links de teste voltam depois. Quem preferir roda na própria máquina ([1 comando, sem Docker](https://github.com/k3vinrich4rd/rkf_bank/blob/main/VISITANTES.md)).
+Banco digital que construí com o Renan e o Fellipe, **MVP concluído**: **360 testes** na API e **31** no site (todos verdes também num MySQL 8.4 real), coleção do Insomnia com **121/121** requisições passando contra a API real (equipe) e o contrato da API na versão **3.2**. Tudo isso está na `main` desde 29/10 (PR #76, revisado e mergeado pelo Renan). **🔄 Publicado em nuvem em 03/11/2026** (Vercel, Render e Aiven, de graça), hoje **no ar no Neon**. Quem preferir roda na própria máquina ([1 comando, sem Docker](https://github.com/k3vinrich4rd/rkf_bank/blob/main/VISITANTES.md)).
 
 **Últimos incrementos até o MVP:** domínio rico na `Conta` com **TDD**, `equals`/`hashCode` nas entidades JPA, respostas imutáveis, **threads virtuais** (mantendo o Java 25), `GET /clientes/{clienteId}/contas` só para o ADMIN e o fim do **N+1** nas listas do ADMIN (`LAZY` + `@EntityGraph`, medido por teste) — tudo com teste (27 a 29/10). O README do projeto ganhou o diagnóstico de arquitetura, as **11 skills de IA** do time e as **95 anotações** explicadas. Em **03/11/2026** o RKF Bank entrou **em produção** (Vercel + Render + Aiven) e o produto ficou **completo** nessa entrega.
 
@@ -2010,7 +2010,7 @@ quadrantChart
 | Migrações versionadas | ✅ | RKF Bank (V1, V2, V3; PR #23) · reorganizado em V1–V8 com callbacks de seed (PR #35) · hoje V1–V15, revisadas pelo `/revisar-migracao` |
 | Autenticação e autorização | ✅ | RKF Bank (JWT, BCrypt, perfis, regra de dono; PR #24) · gestão de usuários, revogação imediata, troca de senha e limite de login (PR #35) |
 | Testes de integração com banco real | ✅ | RKF Bank (7 testes no MySQL 8.4 real com `@ServiceConnection`: migrações, fluxo bancário e concorrência; rodam no CI; PR #60, na main em 25/10/2026) |
-| Deploy em nuvem | ✅ | RKF Bank: banco em migração (publicado em nuvem em 03/11/2026; links de teste voltam depois) |
+| Deploy em nuvem | ✅ | RKF Bank em produção (publicado em nuvem em 03/11/2026; no Neon desde 21/12/2026) |
 | Inglês técnico | 🔄 | em andamento |
 | Mensageria e microsserviços | ⏳ | Outbox do comprovante pronto na branch `refactor/monolito-modular` (em revisão); falta o broker |
 
@@ -2798,7 +2798,7 @@ Exemplo do padrão: na nota de **lock otimista**, o "sem" é duas transferência
 
 <sub>RKF Bank · projeto de portfólio</sub>
 
-> O RKF Bank, projeto de portfólio, está **completo (MVP de 29/10/2026)** e com o **banco em migração**. Não há fila de novas funcionalidades no momento. Abaixo, o que já existe de fato — fatos do próprio README e do repositório.
+> O RKF Bank, projeto de portfólio, está **completo (MVP de 29/10/2026)** e **no ar no Neon**. Não há fila de novas funcionalidades no momento. Abaixo, o que já existe de fato — fatos do próprio README e do repositório.
 
 | Entrega | O que é | Onde conferir |
 |---|---|---|
@@ -2806,8 +2806,8 @@ Exemplo do padrão: na nota de **lock otimista**, o "sem" é duas transferência
 | 🔐 Login JWT + regra de dono | Spring Security como OAuth2 Resource Server, BCrypt, `401`/`403` | [guia técnico](https://github.com/k3vinrich4rd/rkf_bank/blob/develop/backend/README_IMPLEMENTACAO.md) |
 | 🗃️ Flyway V1→V15 + seed | schema versionado; Hibernate só valida | [migrações no projeto](https://github.com/k3vinrich4rd/rkf_bank) |
 | 🧪 **360** testes + Testcontainers | 7 testes no MySQL 8.4 real no CI | badge de testes · CI do backend |
-| 📘 Swagger / OpenAPI | springdoc com botão *Authorize* | [código](https://github.com/k3vinrich4rd/rkf_bank) (Swagger volta com a migração) |
-| ☁️ Nuvem (banco em migração) | publicado em 03/11/2026 na Vercel, no Render e no Aiven (R$ 0); os links de teste voltam depois da migração | [código](https://github.com/k3vinrich4rd/rkf_bank) |
+| 📘 Swagger / OpenAPI | springdoc com botão *Authorize* | [código](https://github.com/k3vinrich4rd/rkf_bank) (Swagger no ar) |
+| ☁️ Nuvem (no ar) | publicado em 03/11/2026 na Vercel, no Render e no Aiven (R$ 0); banco migrado para o Neon em 21/12/2026 | [código](https://github.com/k3vinrich4rd/rkf_bank) |
 | ✅ Já saíram de enquetes antigas | **Testcontainers** e **Swagger / OpenAPI** (entregues e na `main`) | PR #76 · produção 03/11 |
 
 <sub>Produto fechado nessa entrega. Estudos rumo ao Pleno (inglês, mensageria como competência, Spring Professional) ficam no PDI abaixo — sem virar feature nova do RKF.</sub>
@@ -2853,7 +2853,7 @@ gantt
 - ✅ Trilhas curtas de teste: visitante em 13 passos, ADMIN em 25 e cliente em 36 (`BACKEND_E2E.md` reescrito), geradas de execução real (83/83; 119/119 no H2 e no MySQL) — 2026-10-26
 - ✅ Dependências do front (TypeScript 6, cn, radix-ui, CI) na develop (PR #69); só o PR #70 develop → main aberto — 2026-10-26
 
-**📜 Histórico do MVP do RKF Bank · projeto de portfólio (concluído · banco em migração)** `████████████` 13/13
+**📜 Histórico do MVP do RKF Bank · projeto de portfólio (concluído · no ar)** `████████████` 13/13
 
 <b>Backend</b> `████████` 3/3
 
@@ -3284,8 +3284,8 @@ public void sacar(BigDecimal valor) {
 | Pergunta | Resposta rápida |
 |---|---|
 | Quem é? | Dev **Java backend**, ex-**Zup Innovation** (2022–2026, 4+ anos, serviço para o **Itaú**), em transição para **Pleno** e **aberto a propostas** (remoto, presencial ou híbrido · início imediato) (**13/15** competências já praticadas) |
-| Projeto de portfólio? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · 🔄 **em migração do banco**: os links de teste voltam depois, o código está no GitHub |
-| Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · 🔄 **beta em reta final (release #166 de 01/12/2026; banco em migração para o Neon)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
+| Projeto de portfólio? | **[RKF Bank](https://github.com/k3vinrich4rd/rkf_bank)** · projeto de portfólio: banco digital com Spring Boot 4, Java 25, MySQL, **360 testes**, CI e logs rastreáveis · 🟢 **no ar no Neon**: Vercel + Render, o código está no GitHub |
+| Construindo agora? | **[Barbearia Altas Horas](https://github.com/k3vinrich4rd/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · 🔄 **beta em reta final (release #166 de 01/12/2026; no ar, banco no Neon)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 673 testes no backend, 319 no front e 77 E2E (CI de 01/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
 | O que está estudando? | inglês → mensageria |
 | Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com) |

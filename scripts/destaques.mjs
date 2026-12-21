@@ -15,19 +15,19 @@ const PROJETOS = {
     cor: { escuro: ['#6FA3C7', '#3A75B0'], claro: ['#2B5F8F', '#2B5F8F'] },
     tag: 'PORTFÓLIO', titulo: 'RKF Bank', sub: 'Projeto de portfólio · banco digital',
     linhas: ['Banco simulado: sem clientes nem dinheiro real', 'Idempotência · lock otimista · JWT · 368 testes'],
-    aria: 'RKF Bank, projeto de portfólio, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.',
+    aria: 'RKF Bank, projeto de portfólio, no ar: Vercel, Render e Neon (PostgreSQL). Há demonstração para testar. Ver o código.',
   },
   barbearia: {
     cor: { escuro: ['#F89820', '#E76F00'], claro: ['#B45309', '#B45309'] },
     tag: 'BETA', titulo: 'Barbearia Altas Horas', sub: 'Beta · depois na web e na Play Store',
     linhas: ['Agenda online da barbearia do meu pai', 'Modulith · EXCLUDE no PostgreSQL · 1.641 testes'],
-    aria: 'Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.',
+    aria: 'Barbearia Altas Horas, em beta e no ar: Vercel, Render e Neon (PostgreSQL), depois na Play Store. Há demonstração para testar. Ver o código.',
   },
 };
 
 function cartao(p, T, claro) {
   const [texto, anel] = p.cor[claro ? 'claro' : 'escuro']; // texto/acento (4,5:1) e anel
-  const dourado = claro ? '#8A6A00' : '#F2CC60'; // selo "em migração"
+  const dourado = T.verde; // selo "no ar" (verde do tema, ícone + texto)
   const tx = texturaTech(400, 262, T, 'dt', { trechos: 3 });
   const ext = 'M16 0 H384 A16 16 0 0 1 400 16 V246 A16 16 0 0 1 384 262 H16 A16 16 0 0 1 0 246 V16 A16 16 0 0 1 16 0 Z';
   const int = 'M18.5 2.5 H381.5 A16 16 0 0 1 397.5 18.5 V243.5 A16 16 0 0 1 381.5 259.5 H18.5 A16 16 0 0 1 2.5 243.5 V18.5 A16 16 0 0 1 18.5 2.5 Z';
@@ -67,17 +67,17 @@ function cartao(p, T, claro) {
   <g clip-path="url(#anel)"><rect class="gira" x="-200" y="-200" width="800" height="662" fill="url(#giro)"/></g>
   <circle class="dot" cx="30" cy="30" r="5" fill="${texto}"/>
   <text class="tag" x="44" y="34">${xml(p.tag)}</text>
-  <rect x="246" y="18" width="134" height="24" rx="12" fill="${dourado}" fill-opacity="${claro ? '.10' : '.16'}" stroke="${dourado}" stroke-opacity=".8"/>
-  <text class="pill" x="257" y="34">🔄 EM MIGRAÇÃO</text>
+  <rect x="294" y="18" width="86" height="24" rx="12" fill="${dourado}" fill-opacity="${claro ? '.10' : '.16'}" stroke="${dourado}" stroke-opacity=".8"/>
+  <text class="pill" x="305" y="34">🟢 NO AR</text>
   <g class="in">
     <text class="t" x="24" y="82">${xml(p.titulo)}</text>
     <text class="s" x="24" y="106">${xml(p.sub)}</text>
     <text class="m" x="24" y="128">${xml(p.linhas[0])}</text>
     <text class="m" x="24" y="146">${xml(p.linhas[1])}</text>
     <rect x="20" y="170" width="360" height="50" rx="10" fill="${anel}" fill-opacity="${claro ? '.07' : '.12'}" stroke="${anel}" stroke-opacity=".6"/>
-    <text x="32" y="190" font-size="13" class="giro-emoji">🔄</text>
-    <text class="st" x="52" y="190">Banco de dados indo para o Neon.</text>
-    <text class="st" x="52" y="208">Os links de teste voltam quando terminar.</text>
+    <text x="32" y="190" font-size="13">🚀</text>
+    <text class="st" x="52" y="190">No ar: Vercel + Render + Neon</text>
+    <text class="st" x="52" y="208">(PostgreSQL). Demonstração pelo README.</text>
     <text class="cta" x="24" y="244">Ver o código e os testes <tspan class="seta">›</tspan></text>
   </g>
 </svg>

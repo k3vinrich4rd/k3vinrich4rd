@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="262" viewBox="0 0 400 262" role="img" aria-label="Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.">
-  <title>Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração</title>
-  <desc>Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="262" viewBox="0 0 400 262" role="img" aria-label="Barbearia Altas Horas, em beta e no ar: Vercel, Render e Neon (PostgreSQL), depois na Play Store. Há demonstração para testar. Ver o código.">
+  <title>Barbearia Altas Horas, em beta e no ar</title>
+  <desc>Barbearia Altas Horas, em beta e no ar: Vercel, Render e Neon (PostgreSQL), depois na Play Store. Há demonstração para testar. Ver o código.</desc>
   <!-- Gerado por scripts/destaques.mjs (tema claro). Não edite à mão. -->
   <defs>
     <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F8FA"/></linearGradient>
@@ -16,7 +16,7 @@
     .m { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #59636E; }
     .tag { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.4px; fill: #B45309; }
     .cta { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #B45309; }
-    .pill { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: .8px; fill: #8A6A00; }
+    .pill { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: .8px; fill: #1A7F37; }
     .st { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #1F2328; }
     .dot { animation: p 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
     .gira { animation: r 12s linear infinite; transform-box: view-box; transform-origin: 200px 131px; }
@@ -45,17 +45,17 @@
   <g clip-path="url(#anel)"><rect class="gira" x="-200" y="-200" width="800" height="662" fill="url(#giro)"/></g>
   <circle class="dot" cx="30" cy="30" r="5" fill="#B45309"/>
   <text class="tag" x="44" y="34">BETA</text>
-  <rect x="246" y="18" width="134" height="24" rx="12" fill="#8A6A00" fill-opacity=".10" stroke="#8A6A00" stroke-opacity=".8"/>
-  <text class="pill" x="257" y="34">🔄 EM MIGRAÇÃO</text>
+  <rect x="294" y="18" width="86" height="24" rx="12" fill="#1A7F37" fill-opacity=".10" stroke="#1A7F37" stroke-opacity=".8"/>
+  <text class="pill" x="305" y="34">🟢 NO AR</text>
   <g class="in">
     <text class="t" x="24" y="82">Barbearia Altas Horas</text>
     <text class="s" x="24" y="106">Beta · depois na web e na Play Store</text>
     <text class="m" x="24" y="128">Agenda online da barbearia do meu pai</text>
     <text class="m" x="24" y="146">Modulith · EXCLUDE no PostgreSQL · 1.641 testes</text>
     <rect x="20" y="170" width="360" height="50" rx="10" fill="#B45309" fill-opacity=".07" stroke="#B45309" stroke-opacity=".6"/>
-    <text x="32" y="190" font-size="13" class="giro-emoji">🔄</text>
-    <text class="st" x="52" y="190">Banco de dados indo para o Neon.</text>
-    <text class="st" x="52" y="208">Os links de teste voltam quando terminar.</text>
+    <text x="32" y="190" font-size="13">🚀</text>
+    <text class="st" x="52" y="190">No ar: Vercel + Render + Neon</text>
+    <text class="st" x="52" y="208">(PostgreSQL). Demonstração pelo README.</text>
     <text class="cta" x="24" y="244">Ver o código e os testes <tspan class="seta">›</tspan></text>
   </g>
 </svg>

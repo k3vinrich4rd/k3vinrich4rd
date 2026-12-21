@@ -39,7 +39,7 @@
 | Migrações versionadas | ✅ | RKF Bank (Flyway) |
 | Autenticação e autorização | ✅ | RKF Bank (JWT, BCrypt, perfis, regra de dono) |
 | Testes de integração com banco real | ✅ | RKF Bank (testes no MySQL 8.4 real com `@ServiceConnection`, rodando no CI) |
-| Deploy em nuvem | ✅ | RKF Bank, publicado em 03/11/2026 (hoje em migração do banco para o Neon) |
+| Deploy em nuvem | ✅ | RKF Bank, publicado em 03/11/2026 (banco migrado para o Neon em 21/12/2026) |
 | Inglês técnico | 🔄 | em andamento |
 | Mensageria e microsserviços | ⏳ | Outbox do comprovante pronto na branch `refactor/monolito-modular` (em revisão); falta o broker |
 

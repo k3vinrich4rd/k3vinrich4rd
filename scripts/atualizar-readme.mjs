@@ -123,7 +123,7 @@ function blocoChecklist() {
   }).join('\n');
   const recentes = ck.recentes.length ? `\n**✔️ Concluído recentemente** <sub>${ck.recentes.length} entregas</sub>\n${ck.recentes.map((r) => `- ✅ ${r}`).join('\n')}\n` : '';
   return `${recentes}
-**📜 Histórico do MVP do RKF Bank · projeto de portfólio (${ck.mvp.total && ck.mvp.feitos === ck.mvp.total ? 'concluído · banco em migração' : '31/10/2026'})** ${progresso(ck.mvp.feitos, ck.mvp.total)}
+**📜 Histórico do MVP do RKF Bank · projeto de portfólio (${ck.mvp.total && ck.mvp.feitos === ck.mvp.total ? 'concluído · no ar' : '31/10/2026'})** ${progresso(ck.mvp.feitos, ck.mvp.total)}
 
 ${mvp}
 

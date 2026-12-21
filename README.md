@@ -64,7 +64,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 ## 🚀 Projetos em destaque
 
-> Os dois projetos que melhor mostram como eu trabalho, ambos com código aberto, CI verde e testes rodando a cada PR. Os links de demonstração voltam quando terminar a migração do banco para o Neon.
+> Os dois projetos que melhor mostram como eu trabalho, ambos com código aberto, CI verde e testes rodando a cada PR. Os dois estão no ar (Vercel + Render + Neon): <a href="https://rkfbank.vercel.app">demonstração do RKF Bank</a> e <a href="https://barbearia-altas-horas.vercel.app">demonstração da Barbearia Altas Horas</a>. A API grátis do Render pode levar cerca de 1 minuto para acordar no primeiro acesso.
 
 <div align="center">
 <table>
@@ -72,7 +72,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/k3vinrich4rd/rkf_bank"><picture>
         <source media="(prefers-color-scheme: light)" srcset="assets/destaques/rkf-bank-claro.svg"/>
-        <img src="assets/destaques/rkf-bank-escuro.svg" width="100%" alt="RKF Bank, projeto de portfólio, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código."/>
+        <img src="assets/destaques/rkf-bank-escuro.svg" width="100%" alt="RKF Bank, projeto de portfólio, no ar: Vercel, Render e Neon (PostgreSQL). Há demonstração para testar. Ver o código."/>
       </picture></a>
       <br/>
       <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml/badge.svg?branch=develop" alt="CI do RKF Bank"/></a>
@@ -80,7 +80,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas"><picture>
         <source media="(prefers-color-scheme: light)" srcset="assets/destaques/barbearia-claro.svg"/>
-        <img src="assets/destaques/barbearia-escuro.svg" width="100%" alt="Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código."/>
+        <img src="assets/destaques/barbearia-escuro.svg" width="100%" alt="Barbearia Altas Horas, em beta e no ar: Vercel, Render e Neon (PostgreSQL), depois na Play Store. Há demonstração para testar. Ver o código."/>
       </picture></a>
       <br/>
       <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml/badge.svg?branch=main" alt="CI da Barbearia Altas Horas"/></a>
@@ -321,11 +321,11 @@ Acertou? Veja as outras perguntas no Quiz → [caderno/03-quiz.md](caderno/03-qu
 
 <br/>
 
-**🗳️ Enquete de 1 clique:** o que você quer ver primeiro depois da migração para o Neon?
+**🗳️ Enquete de 1 clique:** o que você quer ver primeiro agora que os dois projetos estão no ar?
 
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Demo%20do%20RKF%20Bank%20no%20ar"><img src="https://img.shields.io/badge/%F0%9F%8F%A6%20Demo%20do%20RKF%20Bank%20no%20ar-B45309?style=for-the-badge" alt="Votar: Demo do RKF Bank no ar"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Tour%20guiado%20do%20RKF%20Bank"><img src="https://img.shields.io/badge/%F0%9F%8F%A6%20Tour%20guiado%20do%20RKF%20Bank-B45309?style=for-the-badge" alt="Votar: Tour guiado do RKF Bank"/></a>
 <a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Barbearia%20com%20agendamento%20real"><img src="https://img.shields.io/badge/%F0%9F%92%88%20Barbearia%20com%20agendamento%20real-3A75B0?style=for-the-badge" alt="Votar: Barbearia com agendamento real"/></a>
-<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Post%20contando%20a%20migra%C3%A7%C3%A3o"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20Post%20contando%20a%20migra%C3%A7%C3%A3o-2B5F8F?style=for-the-badge" alt="Votar: Post contando a migração"/></a>
+<a href="https://github.com/k3vinrich4rd/k3vinrich4rd/issues/new?template=voto.yml&title=%5Bvoto%5D%20Post%20contando%20como%20foi%20pro%20ar"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20Post%20contando%20como%20foi%20pro%20ar-2B5F8F?style=for-the-badge" alt="Votar: Post contando como foi pro ar"/></a>
 
 </div>
 

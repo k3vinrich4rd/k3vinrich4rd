@@ -7,7 +7,7 @@
 # 📓 Caderno de estudos do Kevin
 
 <sub>O que não cabe no perfil: o método de estudo, a régua Júnior → Pleno, um quiz para treinar e a história completa dos projetos.<br/>
-🚧 RKF Bank e Barbearia Altas Horas estão migrando o banco para o Neon: os links de demonstração podem ficar fora do ar até o fim da migração.</sub>
+🟢 RKF Bank e Barbearia Altas Horas estão no ar (Vercel + Render + Neon), migrados para o Neon em 21/12/2026. A API grátis do Render pode levar cerca de 1 minuto para acordar.</sub>
 
 <p align="center"><b>▰▱▱▱▱ Página 1 de 5</b> · próxima: <a href="01-como-eu-estudo.md">Como eu estudo →</a></p>
 
