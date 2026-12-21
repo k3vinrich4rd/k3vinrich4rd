@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-21",
   "regua": {
     "praticadas": 13,
     "total": 15,
@@ -104,7 +104,7 @@
     "Mensageria e microsserviços"
   ],
   "rkf": {
-    "testes": 360,
+    "testes": 368,
     "checklist": {
       "gantt": "```mermaid\ngantt\n    title Do MVP ao Pleno\n    dateFormat YYYY-MM-DD\n    axisFormat %d/%m\n    section MVP\n    Semana 2 - cliente e conta        :done,    s2, 2026-10-12, 7d\n    Semana 3 - movimentações          :done,    s3, 2026-10-19, 7d\n    Semana 4 - testar e fechar        :done,    s4, 2026-10-26, 4d\n    MVP concluído (PR #76)            :milestone, done, m1, 2026-10-29, 0d\n    section Pleno\n    Flyway                            :done,    f1, 2026-10-15, 2d\n    Spring Security + JWT             :done,    f2, 2026-10-16, 2d\n    Testcontainers                    :done,    f3, 2026-10-20, 4d\n    Swagger                           :done,    f6, 2026-10-21, 3d\n    Fim do N+1 (LAZY e EntityGraph)   :done,    f7, 2026-10-29, 1d\n    Monólito modular (em revisão)     :active,  f8, 2026-10-29, 3d\n    Mensageria (broker no Outbox)     :         f5, after f8, 10d\n```",
       "agora": [
@@ -567,6 +567,15 @@
       }
     },
     {
+      "nome": "Camadas × Hexagonal × Clean",
+      "area": "Arquitetura",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
       "nome": "Clean Architecture",
       "area": "Arquitetura",
       "status": "andamento",
@@ -582,6 +591,15 @@
       "passos": {
         "feitos": 0,
         "total": 0
+      }
+    },
+    {
+      "nome": "Design Patterns",
+      "area": "Arquitetura",
+      "status": "estudando",
+      "passos": {
+        "feitos": 0,
+        "total": 3
       }
     },
     {
@@ -609,6 +627,15 @@
       "passos": {
         "feitos": 0,
         "total": 3
+      }
+    },
+    {
+      "nome": "Kafka",
+      "area": "Arquitetura",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
       }
     },
     {
@@ -900,6 +927,15 @@
       }
     },
     {
+      "nome": "PL-SQL e Oracle",
+      "area": "Dados",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
       "nome": "PostgreSQL",
       "area": "dados",
       "status": "andamento",
@@ -927,6 +963,15 @@
       }
     },
     {
+      "nome": "SQL × NoSQL",
+      "area": "Dados",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
       "nome": "Subconsultas",
       "area": "dados",
       "status": "andamento",
@@ -938,6 +983,15 @@
     {
       "nome": "Transações no SQL",
       "area": "dados",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
+      "nome": "Trigger de banco × JOIN FETCH",
+      "area": "Dados",
       "status": "andamento",
       "passos": {
         "feitos": 0,
@@ -999,6 +1053,15 @@
       }
     },
     {
+      "nome": "Kubernetes",
+      "area": "devops",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
       "nome": "OWASP",
       "area": "devops",
       "status": "andamento",
@@ -1010,6 +1073,15 @@
     {
       "nome": "Redocly",
       "area": "devops",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
+      "nome": "Terraform",
+      "area": "DevOps",
       "status": "andamento",
       "passos": {
         "feitos": 0,
@@ -1041,6 +1113,24 @@
       "passos": {
         "feitos": 1,
         "total": 4
+      }
+    },
+    {
+      "nome": "Arquitetura híbrida - LLM + modelo preditivo",
+      "area": "IA",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
+      "nome": "Avaliação de modelos - matriz de confusão, F1, Kappa",
+      "area": "IA",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
       }
     },
     {
@@ -1089,6 +1179,33 @@
       }
     },
     {
+      "nome": "IA para devs - visão geral",
+      "area": "IA",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
+      "nome": "IA, ML e Deep Learning - generativa × preditiva",
+      "area": "IA",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
+      "nome": "Java moderno para IA - Virtual Threads e Records",
+      "area": "IA",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
       "nome": "LLM",
       "area": "IA",
       "status": "andamento",
@@ -1099,6 +1216,24 @@
     },
     {
       "nome": "MCP",
+      "area": "IA",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
+      "nome": "Modelos preditivos - classificação × regressão",
+      "area": "IA",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
+      "nome": "ONNX e ONNX Runtime em Java",
       "area": "IA",
       "status": "andamento",
       "passos": {
@@ -1278,6 +1413,15 @@
       }
     },
     {
+      "nome": "SOLID",
+      "area": "Java",
+      "status": "estudando",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
       "nome": "Value Object",
       "area": "java",
       "status": "praticado",
@@ -1343,6 +1487,15 @@
     {
       "nome": "JOIN e JOIN FETCH",
       "area": "spring",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
+      "nome": "JPA - guia de desempenho (LAZY, N+1, fetch)",
+      "area": "Spring",
       "status": "andamento",
       "passos": {
         "feitos": 0,
@@ -1657,8 +1810,8 @@
     }
   ],
   "biblioteca": {
-    "notas": 175,
-    "comSem": 61,
+    "notas": 197,
+    "comSem": 77,
     "sessoes": [
       "IA, Spring e LGPD",
       "Java e seu universo"
@@ -1866,6 +2019,18 @@
                 "status": "praticado"
               },
               {
+                "nome": "SQL × NoSQL",
+                "status": "andamento"
+              },
+              {
+                "nome": "PL-SQL e Oracle",
+                "status": "andamento"
+              },
+              {
+                "nome": "Kafka",
+                "status": "andamento"
+              },
+              {
                 "nome": "Arquiteturas de software",
                 "status": "praticado"
               },
@@ -1943,6 +2108,10 @@
               },
               {
                 "nome": "AWS",
+                "status": "andamento"
+              },
+              {
+                "nome": "Kubernetes",
                 "status": "andamento"
               }
             ]
@@ -2039,6 +2208,39 @@
               {
                 "nome": "Agentes e IA aplicada",
                 "status": "praticado"
+              }
+            ]
+          },
+          {
+            "nome": "⑦ IA preditiva e Java moderno (novo, dez/2026)",
+            "notas": [
+              {
+                "nome": "IA, ML e Deep Learning - generativa × preditiva",
+                "status": "referencia"
+              },
+              {
+                "nome": "Modelos preditivos - classificação × regressão",
+                "status": "referencia"
+              },
+              {
+                "nome": "Avaliação de modelos - matriz de confusão, F1, Kappa",
+                "status": "referencia"
+              },
+              {
+                "nome": "Arquitetura híbrida - LLM + modelo preditivo",
+                "status": "referencia"
+              },
+              {
+                "nome": "ONNX e ONNX Runtime em Java",
+                "status": "referencia"
+              },
+              {
+                "nome": "Java moderno para IA - Virtual Threads e Records",
+                "status": "referencia"
+              },
+              {
+                "nome": "📰 O que um dev Java precisa aprender a partir de 2027 (post LinkedIn)",
+                "status": "referencia"
               }
             ]
           }
@@ -2227,44 +2429,44 @@
     "diasDiario30": 24,
     "recentes": [
       {
-        "nome": "@Query e query methods",
+        "nome": "📰 O que um dev Java precisa aprender a partir de 2027 (post LinkedIn)",
+        "area": "IA",
+        "criado": "2026-12-10"
+      },
+      {
+        "nome": "Arquitetura híbrida - LLM + modelo preditivo",
+        "area": "IA",
+        "criado": "2026-12-10"
+      },
+      {
+        "nome": "Avaliação de modelos - matriz de confusão, F1, Kappa",
+        "area": "IA",
+        "criado": "2026-12-10"
+      },
+      {
+        "nome": "Camadas × Hexagonal × Clean",
+        "area": "Arquitetura",
+        "criado": "2026-12-10"
+      },
+      {
+        "nome": "IA para devs - visão geral",
+        "area": "IA",
+        "criado": "2026-12-10"
+      },
+      {
+        "nome": "IA, ML e Deep Learning - generativa × preditiva",
+        "area": "IA",
+        "criado": "2026-12-10"
+      },
+      {
+        "nome": "Java moderno para IA - Virtual Threads e Records",
+        "area": "IA",
+        "criado": "2026-12-10"
+      },
+      {
+        "nome": "JPA - guia de desempenho (LAZY, N+1, fetch)",
         "area": "Spring",
-        "criado": "2026-11-27"
-      },
-      {
-        "nome": "Consultas nativas",
-        "area": "Spring",
-        "criado": "2026-11-27"
-      },
-      {
-        "nome": "Entidade e consulta orientada a objeto",
-        "area": "Spring",
-        "criado": "2026-11-27"
-      },
-      {
-        "nome": "GROUP BY, HAVING e agregações",
-        "area": "Dados",
-        "criado": "2026-11-27"
-      },
-      {
-        "nome": "Índices",
-        "area": "Dados",
-        "criado": "2026-11-27"
-      },
-      {
-        "nome": "JOIN e JOIN FETCH",
-        "area": "Spring",
-        "criado": "2026-11-27"
-      },
-      {
-        "nome": "JOINs · INNER, LEFT e RIGHT",
-        "area": "Dados",
-        "criado": "2026-11-27"
-      },
-      {
-        "nome": "Paginação com Pageable",
-        "area": "Spring",
-        "criado": "2026-11-27"
+        "criado": "2026-12-10"
       }
     ]
   }

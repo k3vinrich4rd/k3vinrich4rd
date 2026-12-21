@@ -51,7 +51,7 @@
     <text class="t" x="24" y="82">Barbearia Altas Horas</text>
     <text class="s" x="24" y="106">Beta · depois na web e na Play Store</text>
     <text class="m" x="24" y="128">Agenda online da barbearia do meu pai</text>
-    <text class="m" x="24" y="146">Modulith · EXCLUDE no PostgreSQL · 1.000+ testes</text>
+    <text class="m" x="24" y="146">Modulith · EXCLUDE no PostgreSQL · 1.641 testes</text>
     <rect x="20" y="170" width="360" height="50" rx="10" fill="#E76F00" fill-opacity=".12" stroke="#E76F00" stroke-opacity=".6"/>
     <text x="32" y="190" font-size="13" class="giro-emoji">🔄</text>
     <text class="st" x="52" y="190">Banco de dados indo para o Neon.</text>

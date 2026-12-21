@@ -14,13 +14,13 @@ const PROJETOS = {
     // cor própria de cada projeto: RKF Bank = azul Java, Barbearia = laranja Java
     cor: { escuro: ['#6FA3C7', '#3A75B0'], claro: ['#2B5F8F', '#2B5F8F'] },
     tag: 'PORTFÓLIO', titulo: 'RKF Bank', sub: 'Projeto de portfólio · banco digital',
-    linhas: ['Banco simulado: sem clientes nem dinheiro real', 'Idempotência · lock otimista · JWT · 360 testes'],
+    linhas: ['Banco simulado: sem clientes nem dinheiro real', 'Idempotência · lock otimista · JWT · 368 testes'],
     aria: 'RKF Bank, projeto de portfólio, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.',
   },
   barbearia: {
     cor: { escuro: ['#F89820', '#E76F00'], claro: ['#B45309', '#B45309'] },
     tag: 'BETA', titulo: 'Barbearia Altas Horas', sub: 'Beta · depois na web e na Play Store',
-    linhas: ['Agenda online da barbearia do meu pai', 'Modulith · EXCLUDE no PostgreSQL · 1.000+ testes'],
+    linhas: ['Agenda online da barbearia do meu pai', 'Modulith · EXCLUDE no PostgreSQL · 1.641 testes'],
     aria: 'Barbearia Altas Horas, em beta e depois na web e na Play Store, em migração: o banco de dados está indo para o Neon e os links de teste voltam depois. Ver o código.',
   },
 };
