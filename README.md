@@ -235,16 +235,16 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`c9ca15a`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/c9ca15ae0f87875ec46a3acac33967202e8dec89) fix(contrato): convite aceita nome e WhatsApp; cancelamento responde o e | há 32 min |
+| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`c7667fd`](https://github.com/k3vinrich4rd/rkf_bank/commit/c7667fdebfa0c11de62f724e0cd921841531862e) docs(readme): 414 testes (368 API + 46 site) e banco no Neon | há 8 min |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`c9ca15a`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/c9ca15ae0f87875ec46a3acac33967202e8dec89) fix(contrato): convite aceita nome e WhatsApp; cancelamento responde o e | há 43 min |
 | 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`42b722f`](https://github.com/k3vinrich4rd/rkf_bank/commit/42b722fc686c12853df9784be9765b375cdc8ccd) docs(banco): guia de corte agora para o Neon (variáveis, ADMIN, sem cópi | há 4 h |
 | 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`d44e446`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/d44e4467135ab5f1e0ff5d804ecd003a0e21b22f) fix(frontend): estabiliza o E2E do catálogo de 22 serviços | há 4 h |
-| 🔧 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`78ba29f`](https://github.com/k3vinrich4rd/rkf_bank/commit/78ba29f78e1593a1da6b10eb7dc79b78819b7337) chore: mantém o fim de linha original do mvnw.cmd | há 11 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 19 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 21/12 às 12:13</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 21/12 às 12:24</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
