@@ -193,7 +193,7 @@ export function svgTrilha(dados, T = ESCURO) {
   </style>
   <rect width="${W}" height="${H}" rx="16" fill="${T.fundo}" stroke="${T.borda}"/>
   <text x="24" y="34" style="font: 800 18px ${SANS}" fill="${T.texto}">🗺️ Trilha de estudos</text>
-  <text x="${W - 24}" y="34" text-anchor="end" style="font: 400 12.5px ${SANS}" fill="${T.apagado}">${barras.length} em andamento · ${(dados?.naFila ?? []).length} na fila · ${concluidos.length} concluídos</text>
+  <text x="${W - 24}" y="34" text-anchor="end" style="font: 400 12.5px ${SANS}" fill="${T.apagado}">${barras.length} começados · ${(dados?.naFila ?? []).length} na fila · ${concluidos.length} concluídos</text>
 ${faixaBarras}
   ${caminhos}
 ${estacoes}
@@ -263,7 +263,7 @@ export function blocoCursos(dados) {
   const fila = naOrdem(dados?.naFila);
   const ok = dados?.concluidos ?? [];
   partes.push(`<details>
-<summary><b>📊 Todos os cursos, com a porcentagem de cada um</b> · ${cursos.length} em andamento, ${fila.length} na fila, ${ok.length} concluídos</summary>
+<summary><b>📊 Todos os cursos, com a porcentagem de cada um</b> · ${cursos.length} começados, ${fila.length} na fila, ${ok.length} concluídos</summary>
 <br/>
 
 | Curso | Plataforma | Aulas | Progresso | Situação |

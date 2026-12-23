@@ -61,6 +61,18 @@
         }
       ],
       "tema": "Spring"
+    },
+    {
+      "id": "udemy-spring-boot-expert",
+      "nome": "Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS",
+      "plataforma": "Udemy",
+      "tema": "Spring",
+      "progresso": 17,
+      "aulas": {
+        "feitas": 65,
+        "total": 381
+      },
+      "situacao": "pausado"
     }
   ],
   "naFila": [
@@ -206,19 +218,10 @@
       "progresso": 0
     },
     {
-      "nome": "Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS",
-      "plataforma": "Udemy",
-      "aulas": 381,
-      "tema": "Spring",
-      "progresso": 0,
-      "ignorarPlataforma": "Kevin não começou (23/12/2026); a Udemy mostra 17% por 65 aulas marcadas antes",
-      "prioridade": 17
-    },
-    {
       "nome": "Formação Inteligência Artificial: Do Zero ao Avançado",
       "tema": "IA",
       "inscrito": "2026-11",
-      "prioridade": 18,
+      "prioridade": 17,
       "progresso": 0,
       "aulas": 94,
       "plataforma": "Udemy"
@@ -232,7 +235,7 @@
       "selo": true,
       "tema": "IA",
       "gratuito": true,
-      "prioridade": 19,
+      "prioridade": 18,
       "progresso": 0
     },
     {
@@ -244,7 +247,7 @@
       "selo": false,
       "tema": "IA",
       "gratuito": true,
-      "prioridade": 20,
+      "prioridade": 19,
       "progresso": 0
     },
     {
@@ -256,7 +259,7 @@
       "selo": false,
       "tema": "IA",
       "gratuito": true,
-      "prioridade": 21,
+      "prioridade": 20,
       "progresso": 0
     },
     {
@@ -268,7 +271,7 @@
       "selo": false,
       "tema": "IA",
       "gratuito": true,
-      "prioridade": 22,
+      "prioridade": 21,
       "progresso": 0
     },
     {
@@ -280,7 +283,7 @@
       "selo": true,
       "tema": "IA",
       "gratuito": true,
-      "prioridade": 23,
+      "prioridade": 22,
       "progresso": 0
     },
     {
@@ -292,7 +295,7 @@
       "selo": true,
       "tema": "IA",
       "gratuito": true,
-      "prioridade": 24,
+      "prioridade": 23,
       "progresso": 0
     },
     {
@@ -304,7 +307,7 @@
       "selo": true,
       "tema": "IA",
       "gratuito": true,
-      "prioridade": 25,
+      "prioridade": 24,
       "progresso": 0
     },
     {
@@ -316,7 +319,7 @@
       "selo": true,
       "tema": "IA",
       "gratuito": true,
-      "prioridade": 26,
+      "prioridade": 25,
       "progresso": 0
     }
   ],
