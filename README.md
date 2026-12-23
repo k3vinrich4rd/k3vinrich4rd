@@ -134,7 +134,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 **📦 Últimas entregas**
 
 - 💈 **Barbearia Altas Horas:** beta em reta final (painel e últimos ajustes), depois na web e na Play Store
-- 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 21/12/2026
+- 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 23/12/2026
 - ✅ **RKF Bank:** Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações (29/10/2026)
 - 🔨 Em aberto no RKF Bank: Revisar a branch `refactor/monolito-modular`
 - 🎯 Foco de estudo: **inglês**, e agora também **Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code)**
@@ -148,7 +148,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/trilha-de-estudos-claro.svg"/>
-  <img src="assets/trilha-de-estudos.svg" width="100%" alt="Trilha de estudos animada. Curso atual: Java Spring Professional, 63%, 4 de 6 capítulos concluídos. Próximas paradas por tema: Arquitetura (3), Mensageria (2), Cloud e DevOps (7), IA (10), Spring (4). O mesmo conteúdo está em texto logo abaixo."/>
+  <img src="assets/trilha-de-estudos.svg" width="100%" alt="Trilha de estudos animada. Curso atual: Java Spring Professional, 63%, 4 de 6 capítulos concluídos. Próximas paradas por tema: Arquitetura (3), Mensageria (2), Cloud e DevOps (7), IA (10), Spring (3). O mesmo conteúdo está em texto logo abaixo."/>
 </picture>
 </div>
 
@@ -181,19 +181,46 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 <sub>90 de 142 aulas assistidas</sub>
 
-**🔄 Também em andamento:** Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS (Udemy, 17%)
+<details>
+<summary><b>📊 Todos os cursos, com a porcentagem de cada um</b> · 2 começados, 25 na fila, 3 concluídos</summary>
+<br/>
 
-**📌 Na fila, por tema (matriculado, ainda não comecei):**
+| Curso | Plataforma | Aulas | Progresso | Situação |
+|---|---|:-:|:-:|---|
+| [Java Spring Professional](https://devsuperior.club/courses/5) | DevSuperior | 142 | 63% | 🔄 em andamento |
+| Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS | Udemy | 381 | 17% | ⏸️ pausado |
+| [Java Spring Expert](https://devsuperior.club/courses/6) | DevSuperior | 206 | 0% | 🌱 na fila · Spring |
+| DOCKER Completo do Zero ao Avançado | Udemy | 72 | 0% | ☁️ na fila · Cloud e DevOps |
+| Arquitetura Hexagonal/Ports and Adapters NA PRÁTICA | Udemy | 33 | 0% | 🏛️ na fila · Arquitetura |
+| Ultimate AWS Certified Cloud Practitioner CLF-C02 | Udemy | 276 | 0% | ☁️ na fila · Cloud e DevOps |
+| Claude Code do Zero ao avançado, MCP, Skills, hooks, Rules | Udemy | 41 | 0% | 🤖 na fila · IA |
+| Apache Kafka para iniciantes | Udemy | 36 | 0% | 📨 na fila · Mensageria |
+| Spring Boot + Kafka: Arquitetura Completa de Microservices | Udemy | 77 | 0% | 📨 na fila · Mensageria |
+| Arquitetura de Microsserviços: Padrão Saga Orquestrado | Udemy | 66 | 0% | 🏛️ na fila · Arquitetura |
+| Kubernetes: Do Básico ao Avançado | Udemy | 147 | 0% | ☁️ na fila · Cloud e DevOps |
+| Criando microsserviços em Java com AWS ECS Fargate e AWS CDK | Udemy | 121 | 0% | ☁️ na fila · Cloud e DevOps |
+| Terraform - Do Básico ao Avançado | Udemy | 80 | 0% | ☁️ na fila · Cloud e DevOps |
+| AWS, na prática! | Udemy | 245 | 0% | ☁️ na fila · Cloud e DevOps |
+| [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) | DevSuperior | 17 | 0% | ☁️ na fila · Cloud e DevOps |
+| [Análise de Requisitos Expert](https://devsuperior.club/courses/10) | DevSuperior | 50 | 0% | 🏛️ na fila · Arquitetura |
+| [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) | DevSuperior | 11 | 0% | 🌱 na fila · Spring |
+| [Java Spring Reference](https://devsuperior.club/courses/7) | DevSuperior | 151 | 0% | 🌱 na fila · Spring |
+| Formação Inteligência Artificial: Do Zero ao Avançado | Udemy | 94 | 0% | 🤖 na fila · IA |
+| [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action) | Claude Academy | 9 | 0% | 🤖 na fila · IA |
+| [The AI-native SDLC playbook](https://academy.claude.com/courses/the-ai-native-sdlc-playbook) | Claude Academy | 14 | 0% | 🤖 na fila · IA |
+| [Introduction to subagents](https://academy.claude.com/courses/introduction-to-subagents) | Claude Academy | 4 | 0% | 🤖 na fila · IA |
+| [Introduction to agent skills](https://academy.claude.com/courses/introduction-to-agent-skills) | Claude Academy | 6 | 0% | 🤖 na fila · IA |
+| [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) | Claude Academy | 10 | 0% | 🤖 na fila · IA |
+| [Tool use with the Messages API](https://academy.claude.com/courses/tool-use-with-the-messages-api) | Claude Academy | 9 | 0% | 🤖 na fila · IA |
+| [Model Context Protocol: Advanced topics](https://academy.claude.com/courses/model-context-protocol-advanced-topics) | Claude Academy | 11 | 0% | 🤖 na fila · IA |
+| [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) | Claude Academy | 4 | 0% | 🤖 na fila · IA |
+| Java COMPLETO Programação Orientada a Objetos + Projetos | Udemy | 408 | 100% | ✅ concluído |
+| Kotlin e Spring do ZERO ao Avançado | Udemy | 106 | 100% | ✅ concluído |
+| Algoritmo e Lógica de Programação do Absoluto ZERO! | Udemy | 165 | 100% | ✅ concluído |
 
-- 🏛️ **Arquitetura:** [Análise de Requisitos Expert](https://devsuperior.club/courses/10) (DevSuperior, 50 aulas) · Arquitetura Hexagonal/Ports and Adapters NA PRÁTICA (Udemy) · Arquitetura de Microsserviços: Padrão Saga Orquestrado (Udemy)
-- 📨 **Mensageria:** Apache Kafka para iniciantes (Udemy) · Spring Boot + Kafka: Arquitetura Completa de Microservices (Udemy)
-- ☁️ **Cloud e DevOps:** [Bônus Estudo de caso CI/CD AWS e Github Actions](https://devsuperior.club/courses/12) (DevSuperior, 17 aulas) · DOCKER Completo do Zero ao Avançado (Udemy) · Ultimate AWS Certified Cloud Practitioner CLF-C02 · AWS, na prática! · Criando microsserviços em Java com AWS ECS Fargate e AWS CDK (Udemy) · Kubernetes: Do Básico ao Avançado (Udemy) · Terraform - Do Básico ao Avançado
-- 🤖 **IA:** [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action) (Claude Academy, 9 aulas) · [The AI-native SDLC playbook](https://academy.claude.com/courses/the-ai-native-sdlc-playbook) (Claude Academy, 14 aulas) · [Introduction to subagents](https://academy.claude.com/courses/introduction-to-subagents) (Claude Academy, 4 aulas) · [Introduction to agent skills](https://academy.claude.com/courses/introduction-to-agent-skills) (Claude Academy, 6 aulas) · [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) (Claude Academy, 10 aulas) · [Tool use with the Messages API](https://academy.claude.com/courses/tool-use-with-the-messages-api) (Claude Academy, 9 aulas) · [Model Context Protocol: Advanced topics](https://academy.claude.com/courses/model-context-protocol-advanced-topics) (Claude Academy, 11 aulas) · [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) (Claude Academy, 4 aulas) · Claude Code do Zero ao avançado, MCP, Skills, hooks, Rules (Udemy) · Formação Inteligência Artificial: Do Zero ao Avançado
-- 🌱 **Spring:** [Java Spring Expert](https://devsuperior.club/courses/6) (DevSuperior, 206 aulas) · [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) (DevSuperior, 11 aulas) · [Java Spring Reference](https://devsuperior.club/courses/7) (DevSuperior, 151 aulas)
+</details>
 
-**✅ Concluídos:** Kotlin e Spring do ZERO ao Avançado · Algoritmo e Lógica de Programação do Absoluto ZERO!
-
-<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 2026-12-21.</sub>
+<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 23/12/2026.</sub>
 <!-- AUTO:cursos:END -->
 
 </details>
@@ -244,7 +271,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 23/12 às 08:58</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 23/12 às 09:08</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
