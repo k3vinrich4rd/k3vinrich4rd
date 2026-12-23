@@ -148,7 +148,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/trilha-de-estudos-claro.svg"/>
-  <img src="assets/trilha-de-estudos.svg" width="100%" alt="Trilha de estudos animada. Curso atual: Java Spring Professional, 63%, 4 de 6 capítulos concluídos. Próximas paradas por tema: Arquitetura (3), Mensageria (2), Cloud e DevOps (7), IA (10), Spring (3). O mesmo conteúdo está em texto logo abaixo."/>
+  <img src="assets/trilha-de-estudos.svg" width="100%" alt="Trilha de estudos animada. Curso atual: Java Spring Professional, 63%, 4 de 6 capítulos concluídos. Próximas paradas por tema: Arquitetura (3), Mensageria (2), Cloud e DevOps (7), IA (10), Spring (4). O mesmo conteúdo está em texto logo abaixo."/>
 </picture>
 </div>
 
@@ -182,13 +182,12 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <sub>90 de 142 aulas assistidas</sub>
 
 <details>
-<summary><b>📊 Todos os cursos, com a porcentagem de cada um</b> · 2 começados, 25 na fila, 3 concluídos</summary>
+<summary><b>📊 Todos os cursos, com a porcentagem de cada um</b> · 1 em andamento, 26 na fila, 3 concluídos</summary>
 <br/>
 
 | Curso | Plataforma | Aulas | Progresso | Situação |
 |---|---|:-:|:-:|---|
 | [Java Spring Professional](https://devsuperior.club/courses/5) | DevSuperior | 142 | 63% | 🔄 em andamento |
-| Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS | Udemy | 381 | 17% | ⏸️ pausado |
 | [Java Spring Expert](https://devsuperior.club/courses/6) | DevSuperior | 206 | 0% | 🌱 na fila · Spring |
 | DOCKER Completo do Zero ao Avançado | Udemy | 72 | 0% | ☁️ na fila · Cloud e DevOps |
 | Arquitetura Hexagonal/Ports and Adapters NA PRÁTICA | Udemy | 33 | 0% | 🏛️ na fila · Arquitetura |
@@ -205,6 +204,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | [Análise de Requisitos Expert](https://devsuperior.club/courses/10) | DevSuperior | 50 | 0% | 🏛️ na fila · Arquitetura |
 | [Java Spring Tópicos Avançados](https://devsuperior.club/courses/63) | DevSuperior | 11 | 0% | 🌱 na fila · Spring |
 | [Java Spring Reference](https://devsuperior.club/courses/7) | DevSuperior | 151 | 0% | 🌱 na fila · Spring |
+| Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS | Udemy | 381 | 0% | 🌱 na fila · Spring |
 | Formação Inteligência Artificial: Do Zero ao Avançado | Udemy | 94 | 0% | 🤖 na fila · IA |
 | [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action) | Claude Academy | 9 | 0% | 🤖 na fila · IA |
 | [The AI-native SDLC playbook](https://academy.claude.com/courses/the-ai-native-sdlc-playbook) | Claude Academy | 14 | 0% | 🤖 na fila · IA |
@@ -263,15 +263,15 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
 | 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`63e826e`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/63e826e6a7afc5195660e27efb0480fbbb46dcc2) test(e2e): liga o A302 ao teste do clique na categoria | ontem |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`b3036a2`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/b3036a2a4aa6d2071b03673ab4f151b89f9dcf7f) fix(painel): ajuda dos campos sempre visível, o formulário não pula e o  | ontem |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`b3036a2`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/b3036a2a4aa6d2071b03673ab4f151b89f9dcf7f) fix(painel): ajuda dos campos sempre visível, o formulário não pula e o  | há 2 dias |
 | 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`c7667fd`](https://github.com/k3vinrich4rd/rkf_bank/commit/c7667fdebfa0c11de62f724e0cd921841531862e) docs(readme): 414 testes (368 API + 46 site) e banco no Neon | há 2 dias |
 | 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`42b722f`](https://github.com/k3vinrich4rd/rkf_bank/commit/42b722fc686c12853df9784be9765b375cdc8ccd) docs(banco): guia de corte agora para o Neon (variáveis, ADMIN, sem cópi | há 2 dias |
-| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 20 dias |
+| 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 21 dias |
 | ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 23/12 às 09:26</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 23/12 às 11:17</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
