@@ -954,6 +954,15 @@
       }
     },
     {
+      "nome": "SQL e JPQL · prática lado a lado",
+      "area": "dados",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 8
+      }
+    },
+    {
       "nome": "SQL e MySQL",
       "area": "Dados",
       "status": "praticado",
@@ -1810,8 +1819,8 @@
     }
   ],
   "biblioteca": {
-    "notas": 197,
-    "comSem": 77,
+    "notas": 198,
+    "comSem": 78,
     "sessoes": [
       "IA, Spring e LGPD",
       "Java e seu universo"
@@ -2429,6 +2438,11 @@
     "diasDiario30": 25,
     "recentes": [
       {
+        "nome": "SQL e JPQL · prática lado a lado",
+        "area": "Dados",
+        "criado": "2026-12-23"
+      },
+      {
         "nome": "📰 O que um dev Java precisa aprender a partir de 2027 (post LinkedIn)",
         "area": "IA",
         "criado": "2026-12-10"
@@ -2461,11 +2475,6 @@
       {
         "nome": "Java moderno para IA - Virtual Threads e Records",
         "area": "IA",
-        "criado": "2026-12-10"
-      },
-      {
-        "nome": "JPA - guia de desempenho (LAZY, N+1, fetch)",
-        "area": "Spring",
         "criado": "2026-12-10"
       }
     ]
