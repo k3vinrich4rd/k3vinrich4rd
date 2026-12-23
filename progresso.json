@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-23",
   "regua": {
     "praticadas": 13,
     "total": 15,
@@ -81,7 +81,7 @@
       {
         "nome": "Deploy em nuvem",
         "status": "praticada",
-        "evidencia": "RKF Bank em produção: site na Vercel, API no Render e PostgreSQL no Neon, R$ 0 (no ar desde 03/11/2026; banco no Neon desde 21/12/2026)",
+        "evidencia": "RKF Bank em produção: site na Vercel, API no Render e MySQL no Aiven, R$ 0 (03/11/2026)",
         "proximo": false
       },
       {
@@ -2426,7 +2426,7 @@
         ]
       }
     ],
-    "diasDiario30": 24,
+    "diasDiario30": 25,
     "recentes": [
       {
         "nome": "📰 O que um dev Java precisa aprender a partir de 2027 (post LinkedIn)",
