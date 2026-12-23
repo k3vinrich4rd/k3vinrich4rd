@@ -133,11 +133,11 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:agora:START -->
 **📦 Últimas entregas**
 
-- 💈 **Barbearia Altas Horas:** beta em reta final (painel e últimos ajustes), depois na web e na Play Store
+- 💈 **Barbearia Altas Horas:** beta no ar na web; próximo passo, a Play Store
 - 🎓 **Java Spring Professional:** 63% (90 de 142 aulas), lido na plataforma em 23/12/2026
 - ✅ **RKF Bank:** Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações (29/10/2026)
 - 🔨 Em aberto no RKF Bank: Revisar a branch `refactor/monolito-modular`
-- 🎯 Foco de estudo: **inglês**, e agora também **Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code)**
+- 🎯 Foco de estudo: **Java Spring Professional** (capítulo atual: Login e controle de acesso); depois, Java Spring Expert, DOCKER Completo do Zero ao Avançado, Arquitetura Hexagonal/Ports and Adapters NA PRÁTICA
 <!-- AUTO:agora:END -->
 
 <details open>
@@ -271,7 +271,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 23/12 às 11:17</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 23/12 às 11:19</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
