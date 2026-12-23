@@ -1,8 +1,8 @@
 # Mantém o RKF Bank em produção acordado.
-# Por quê: o Render Free dorme a API após 15 min sem uso e a Aiven desliga o MySQL gratuito
-# quando ele fica muito tempo sem conexão ("Inactive free service powered off", 04/11/2026).
+# Por quê: o Render Free dorme a API após 15 min sem uso e a subida fria leva
+# minutos. O banco fica no Neon (PostgreSQL) desde 21/12/2026: suspende sem uso e acorda na primeira conexão.
 # A cada 3 horas este job chama /actuator/health: a API acorda e conecta no banco.
-# Se falhar (ex.: banco desligado), o job fica vermelho e o GitHub manda e-mail ao Kevin.
+# Se falhar (ex.: banco fora do ar), o job fica vermelho e o GitHub manda e-mail ao Kevin.
 name: Manter RKF Bank no ar
 
 on:
@@ -42,5 +42,5 @@ jobs:
             fi
             sleep 30
           done
-          echo "::error::$API não respondeu UP. Veja se o MySQL na Aiven está 'Powered off' (console.aiven.io) e os logs no Render."
+          echo "::error::$API não respondeu UP. Veja o projeto rkf-bank no Neon (console.neon.tech) e os logs no Render."
           exit 1
