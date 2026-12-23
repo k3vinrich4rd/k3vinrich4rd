@@ -27,7 +27,7 @@
       {
         "nome": "Transações e concorrência",
         "status": "praticada",
-        "evidencia": "RKF Bank (+ idempotência com `Idempotency-Key`, PR #35; `ConcorrenciaMySqlTest` no MySQL real; threads virtuais, PR #77)",
+        "evidencia": "RKF Bank (+ idempotência com `Idempotency-Key`, PR #35; `ConcorrenciaPostgresTest` no PostgreSQL real; threads virtuais, PR #77)",
         "proximo": false
       },
       {
@@ -75,13 +75,13 @@
       {
         "nome": "Testes de integração com banco real",
         "status": "praticada",
-        "evidencia": "RKF Bank (7 testes no MySQL 8.4 real com `@ServiceConnection`: migrações, fluxo bancário e concorrência; rodam no CI; PR #60, na main em 25/10/2026)",
+        "evidencia": "RKF Bank (10 testes no PostgreSQL 17 real com `@ServiceConnection`: migrações, fluxo bancário e concorrência; rodam no CI; PR #60, na main em 25/10/2026)",
         "proximo": false
       },
       {
         "nome": "Deploy em nuvem",
         "status": "praticada",
-        "evidencia": "RKF Bank em produção: site na Vercel, API no Render e MySQL no Aiven, R$ 0 (03/11/2026)",
+        "evidencia": "RKF Bank em produção: site na Vercel, API no Render e PostgreSQL no Neon, R$ 0 (no ar desde 03/11/2026; Neon desde 21/12/2026)",
         "proximo": false
       },
       {

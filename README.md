@@ -47,7 +47,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 - 🛠️ **Java · Spring Boot · JPA/Hibernate · PostgreSQL · JUnit/Mockito · Testcontainers · Docker · GitHub Actions**
 - 🧪 **Provas, não promessas:** [RKF Bank](#projetos) (368 testes) e [Barbearia Altas Horas](#projetos) (1.641 testes), os dois com o banco no Neon desde 21/12.
 - 📍 Osasco/SP · PcD · **remoto, presencial ou híbrido · início imediato** · vaga Júnior ou Pleno em backend Java
-- 📚 **Estudando agora:** Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code), [veja a trilha](#estudando)
+- 📚 **Estudando agora:** Java Spring Professional (login e controle de acesso com Spring Security). **Na fila:** Docker, Arquitetura Hexagonal, AWS e Kafka, [veja a trilha](#estudando)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
