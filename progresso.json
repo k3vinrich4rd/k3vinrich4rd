@@ -882,6 +882,15 @@
       }
     },
     {
+      "nome": "DynamoDB",
+      "area": "dados",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
       "nome": "Flyway",
       "area": "dados",
       "status": "praticado",
@@ -1494,6 +1503,15 @@
       }
     },
     {
+      "nome": "Hibernate",
+      "area": "spring",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
+      }
+    },
+    {
       "nome": "JOIN e JOIN FETCH",
       "area": "spring",
       "status": "andamento",
@@ -1819,8 +1837,8 @@
     }
   ],
   "biblioteca": {
-    "notas": 199,
-    "comSem": 78,
+    "notas": 213,
+    "comSem": 79,
     "sessoes": [
       "IA, Spring e LGPD",
       "Java e seu universo"
@@ -2438,44 +2456,44 @@
     "diasDiario30": 25,
     "recentes": [
       {
+        "nome": "🏋️ Treino · Arquitetura",
+        "area": "🏋️ Treinos",
+        "criado": "2026-12-23"
+      },
+      {
+        "nome": "🏋️ Treino · DevOps e Nuvem",
+        "area": "🏋️ Treinos",
+        "criado": "2026-12-23"
+      },
+      {
+        "nome": "🏋️ Treino · IA para dev Java",
+        "area": "🏋️ Treinos",
+        "criado": "2026-12-23"
+      },
+      {
         "nome": "🏋️ Treino · Java",
         "area": "🏋️ Treinos",
         "criado": "2026-12-23"
       },
       {
-        "nome": "SQL e JPQL · prática lado a lado",
-        "area": "Dados",
+        "nome": "🏋️ Treino · JPA e Dados",
+        "area": "🏋️ Treinos",
         "criado": "2026-12-23"
       },
       {
-        "nome": "📰 O que um dev Java precisa aprender a partir de 2027 (post LinkedIn)",
-        "area": "IA",
-        "criado": "2026-12-10"
+        "nome": "🏋️ Treino · Segurança",
+        "area": "🏋️ Treinos",
+        "criado": "2026-12-23"
       },
       {
-        "nome": "Arquitetura híbrida - LLM + modelo preditivo",
-        "area": "IA",
-        "criado": "2026-12-10"
+        "nome": "🏋️ Treino · Spring e API REST",
+        "area": "🏋️ Treinos",
+        "criado": "2026-12-23"
       },
       {
-        "nome": "Avaliação de modelos - matriz de confusão, F1, Kappa",
-        "area": "IA",
-        "criado": "2026-12-10"
-      },
-      {
-        "nome": "Camadas × Hexagonal × Clean",
-        "area": "Arquitetura",
-        "criado": "2026-12-10"
-      },
-      {
-        "nome": "IA para devs - visão geral",
-        "area": "IA",
-        "criado": "2026-12-10"
-      },
-      {
-        "nome": "IA, ML e Deep Learning - generativa × preditiva",
-        "area": "IA",
-        "criado": "2026-12-10"
+        "nome": "🏋️ Treino · Testes",
+        "area": "🏋️ Treinos",
+        "criado": "2026-12-23"
       }
     ]
   }
