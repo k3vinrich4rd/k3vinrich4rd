@@ -1819,7 +1819,7 @@
     }
   ],
   "biblioteca": {
-    "notas": 198,
+    "notas": 199,
     "comSem": 78,
     "sessoes": [
       "IA, Spring e LGPD",
@@ -2438,6 +2438,11 @@
     "diasDiario30": 25,
     "recentes": [
       {
+        "nome": "🏋️ Treino · Java",
+        "area": "🏋️ Treinos",
+        "criado": "2026-12-23"
+      },
+      {
         "nome": "SQL e JPQL · prática lado a lado",
         "area": "Dados",
         "criado": "2026-12-23"
@@ -2469,11 +2474,6 @@
       },
       {
         "nome": "IA, ML e Deep Learning - generativa × preditiva",
-        "area": "IA",
-        "criado": "2026-12-10"
-      },
-      {
-        "nome": "Java moderno para IA - Virtual Threads e Records",
         "area": "IA",
         "criado": "2026-12-10"
       }
