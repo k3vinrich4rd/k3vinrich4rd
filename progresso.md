@@ -1,5 +1,5 @@
 ---
-atualizado: 2026-12-22
+atualizado: 2026-12-23
 fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 ---
 # Progresso do Kevin
@@ -10,16 +10,16 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 
 | | Projeto | Último commit | Data |
 |:-:|---|---|---|
-| 📦 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`63e826e`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/63e826e6a7afc5195660e27efb0480fbbb46dcc2) test(e2e): liga o A302 ao teste do clique na categoria | 21/12/2026 |
-| 📦 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`c7667fd`](https://github.com/k3vinrich4rd/rkf_bank/commit/c7667fdebfa0c11de62f724e0cd921841531862e) docs(readme): 414 testes (368 API + 46 site) e banco no Neon | 21/12/2026 |
-| 📦 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | 02/12/2026 |
+| 📦 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`b1fde7d`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/b1fde7d992087644111673e8def70c46a9e3b504) docs(sdd): trilha curta para bug, regra de perguntar ou supor e ação de agente c | 23/12/2026 |
+| 📦 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`f5e55bf`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/f5e55bf0c4f9cbab9460bb45f60e0599166623c6) ci: compila todo o código com JDK 25 | 23/12/2026 |
+| 📦 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`7faa3c8`](https://github.com/k3vinrich4rd/rkf_bank/commit/7faa3c82ea0dcb3b51ef4f433fd789d064e7469a) fix(config): API e Docker com o mesmo usuário padrão do banco local | 23/12/2026 |
 | 📦 | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`13b4f67`](https://github.com/k3vinrich4rd/lk-bank/commit/13b4f674c3f453a38fa23eab0183fa6e2b6e753c) docs: guia de leitura do repositório | 02/12/2026 |
-| 📦 | [`l3A_l3B_`](https://github.com/k3vinrich4rd/l3A_l3B_) | [`23894a3`](https://github.com/k3vinrich4rd/l3A_l3B_/commit/23894a305518dea2061a9244af0866e1ab4d62d3) docs: guia de leitura do repositório | 02/12/2026 |
-| 📦 | [`intensivao-java-spring`](https://github.com/k3vinrich4rd/intensivao-java-spring) | [`dfc967d`](https://github.com/k3vinrich4rd/intensivao-java-spring/commit/dfc967d17362c450dcc8e34f77cf26f96cb9e2ad) docs: guia de leitura do repositório | 02/12/2026 |
-| 📦 | [`gado-control`](https://github.com/k3vinrich4rd/gado-control) | [`33c02cb`](https://github.com/k3vinrich4rd/gado-control/commit/33c02cbcd02cca8a7f597d64b4fe0621f068c497) docs: guia de leitura do repositório | 02/12/2026 |
 | 📦 | [`desafio-devsuperior-modelo-orm`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) | [`778dc81`](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm/commit/778dc8144201567738ed329a48bea4885f80a467) docs: guia de leitura do repositório | 02/12/2026 |
+| 📦 | [`desafio-devsuperior-componentes-injecao-dependencia`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) | [`a6f65e5`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia/commit/a6f65e56b1b868ce1799f52d7696a4c6b5c627f2) docs: guia de leitura do repositório | 02/12/2026 |
+| 📦 | [`BookMarket`](https://github.com/k3vinrich4rd/BookMarket) | [`01d1480`](https://github.com/k3vinrich4rd/BookMarket/commit/01d1480eb935971ad5e04cf7977bd035ee13bce1) docs: guia de leitura do repositório | 02/12/2026 |
+| 📦 | [`cpf-utils`](https://github.com/k3vinrich4rd/cpf-utils) | [`664c4f0`](https://github.com/k3vinrich4rd/cpf-utils/commit/664c4f02c74492d8e520af9514600e4e2f7bee4c) docs(readme): adiciona Por que existe e O que aprendi | 09/11/2026 |
 
-<sub>🤖 Atualizado em 22/12/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
+<sub>🤖 Atualizado em 23/12/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
 
 ## 🎯 Metas (Java + AWS + IA, em conjunto)
 
@@ -52,4 +52,4 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 
 ## 📓 Diário de hoje
 
-[diario/2026-12-22.md](https://github.com/k3vinrich4rd/k3vinrich4rd/blob/main/diario/2026-12-22.md) · fonte: github
+[diario/2026-12-23.md](https://github.com/k3vinrich4rd/k3vinrich4rd/blob/main/diario/2026-12-23.md) · fonte: github
