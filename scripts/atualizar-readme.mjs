@@ -37,6 +37,14 @@ function blocoStatus() {
 
 const dataBr = (iso) => String(iso ?? '').replace(/^(\d{4})-(\d{2})-(\d{2}).*$/, '$3/$2/$1');
 
+// Foco de estudo lido de cursos.json: só o curso em andamento é "foco"; os outros entram como próximos da fila.
+const capituloAtual = (curso) => {
+  const cap = (curso.capitulos ?? []).find((c) => c.feitas < c.total);
+  return cap ? ` (capítulo atual: ${cap.nome})` : '';
+};
+const proximosCursos = (dados) => [...(dados.naFila ?? [])]
+  .sort((a, b) => (a.prioridade ?? 999) - (b.prioridade ?? 999)).slice(0, 3).map((c) => c.nome).join(', ');
+
 /** "Últimas entregas": o que fechou por último (curso, projetos) e o que está aberto agora, tudo vindo dos arquivos versionados. */
 function blocoAgora() {
   const abertos = (ck.agora ?? []).filter((i) => !i.feito).map((i) => i.texto.replace(/\s*[—(].*$/, '').replace(/^⏫\s*/, '').trim());
@@ -44,11 +52,11 @@ function blocoAgora() {
   const cursos = JSON.parse(ler(path.join(RAIZ, 'cursos.json')) ?? '{}');
   const curso = (cursos.cursos ?? [])[0];
   const linhas = [
-    '- 💈 **Barbearia Altas Horas:** beta em reta final (painel e últimos ajustes), depois na web e na Play Store',
+    '- 💈 **Barbearia Altas Horas:** beta no ar na web; próximo passo, a Play Store',
     curso && `- 🎓 **${curso.nome}:** ${curso.progresso}% (${curso.aulas.feitas} de ${curso.aulas.total} aulas), lido na plataforma em ${dataBr(cursos.atualizado)}`,
     fechado && `- ✅ **RKF Bank:** ${fechado.replace(/ — (\d{4}-\d{2}-\d{2})$/, (_, d) => ` (${dataBr(d)})`)}`,
     ...abertos.slice(0, 2).map((t) => `- 🔨 Em aberto no RKF Bank: ${t}`),
-    `- 🎯 Foco de estudo: **${apelido(p.foco)}**, e agora também **Arquitetura Hexagonal, Kafka/mensageria, Docker e Kubernetes, AWS e IA (Claude Code)**`,
+    curso && `- 🎯 Foco de estudo: **${curso.nome}**${capituloAtual(curso)}; depois, ${proximosCursos(cursos)}`,
   ].filter(Boolean);
   return `**📦 Últimas entregas**\n\n${linhas.join('\n')}`;
 }
@@ -403,7 +411,7 @@ const agoraBrasilia = () =>
 
 /** Calendário de contribuições pela página pública do perfil (não precisa de token). */
 async function calendario() {
-  const r = await fetch(`https://github.com/users/${USUARIO}/contributions`, { headers: { 'User-Agent': 'perfil-k3vinrich4rd' } });
+  const r = await fetch(`https://github.com/users/${USUARIO}/contributions`, { headers: { 'User-Agent': 'readme-updater' } });
   if (!r.ok) throw new Error(`calendário: HTTP ${r.status}`);
   const html = await r.text();
   const datas = Object.fromEntries([...html.matchAll(/data-date="(\d{4}-\d{2}-\d{2})" id="(contribution-day-component-\d+-\d+)" data-level="(\d)"/g)]
