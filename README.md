@@ -262,16 +262,16 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`9189c40`](https://github.com/k3vinrich4rd/rkf_bank/commit/9189c40cca7d93d55d57e22ebfbb453776cf4f44) docs(deploy): guia de publicação atualizado do Aiven para o Neon | há 3 h |
+| 🔧 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`f5e55bf`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/f5e55bf0c4f9cbab9460bb45f60e0599166623c6) ci: compila todo o código com JDK 25 | há 44 min |
+| 📝 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`7e020f1`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/7e020f1464e3b3045bb607099474ae4aa431dc5c) docs: manual de consulta com README por capítulo e cola de sintaxe | há 44 min |
+| 🐛 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`7faa3c8`](https://github.com/k3vinrich4rd/rkf_bank/commit/7faa3c82ea0dcb3b51ef4f433fd789d064e7469a) fix(config): API e Docker com o mesmo usuário padrão do banco local | há 54 min |
+| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`9189c40`](https://github.com/k3vinrich4rd/rkf_bank/commit/9189c40cca7d93d55d57e22ebfbb453776cf4f44) docs(deploy): guia de publicação atualizado do Aiven para o Neon | há 4 h |
 | 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`63e826e`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/63e826e6a7afc5195660e27efb0480fbbb46dcc2) test(e2e): liga o A302 ao teste do clique na categoria | há 2 dias |
 | 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`b3036a2`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/b3036a2a4aa6d2071b03673ab4f151b89f9dcf7f) fix(painel): ajuda dos campos sempre visível, o formulário não pula e o  | há 2 dias |
-| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`c7667fd`](https://github.com/k3vinrich4rd/rkf_bank/commit/c7667fdebfa0c11de62f724e0cd921841531862e) docs(readme): 414 testes (368 API + 46 site) e banco no Neon | há 2 dias |
 | 📝 | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`aa44da4`](https://github.com/k3vinrich4rd/minicurso/commit/aa44da4a1fcbf3a6ab95e9001360d52062388d58) docs: guia de leitura do repositório | há 21 dias |
-| ♻️ | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`88d5076`](https://github.com/k3vinrich4rd/lk-bank/commit/88d5076807eeecc996451f6db29f2de84a5e8122) refactor: mudanÃca do nome do titular da conta na classe teste | 08/08/2025 |
-| • | [`lk-bank`](https://github.com/k3vinrich4rd/lk-bank) | [`a27570d`](https://github.com/k3vinrich4rd/lk-bank/commit/a27570da8fc61967cccfa86d1addf24e8d0ade36) erfactor: altera assinatura do método transferir em ContaService | 08/08/2025 |
 | • | [`minicurso`](https://github.com/k3vinrich4rd/minicurso) | [`c8af70e`](https://github.com/k3vinrich4rd/minicurso/commit/c8af70e1a8bdbe0c4de86b210abb2cfadd75f287) implementar metodo para gerar valor aleatorio | 15/01/2022 |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 23/12 às 14:29</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 23/12 às 15:24</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
