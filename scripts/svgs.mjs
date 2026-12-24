@@ -37,8 +37,8 @@ const BOTAO = '#8A97A8';
 const METAL = '#E6EDF3'; // armação do óculos, brinco e piercing
 
 /**
- * Avatar vetorial do Kevin: homem negro, cabelo na máquina 1, bigode e barbicha, óculos de armação visível, brinco de
- * argola, piercing na sobrancelha e camisa social branca (colarinho e 3 botões). Sem nenhum roxo.
+ * Avatar vetorial do Kevin: homem negro, cabelo na máquina 1, bigode e barbicha, óculos de armação visível, brincos de
+ * argola nas duas orelhas, piercing na sobrancelha e camisa social branca (colarinho e 3 botões). Sem nenhum roxo.
  * Desenhado numa caixa de 100x120; `escala` e a posição (canto superior esquerdo) vêm de fora.
  * Com `acenar`, o braço direito acena; com `andar`, o corpo balança como quem caminha.
  */
@@ -64,8 +64,9 @@ export function avatar(x, y, escala = 1, { acenar = false, andar = false } = {})
       <circle cx="50" cy="100" r="1.6" fill="${BOTAO}"/><circle cx="50" cy="108" r="1.6" fill="${BOTAO}"/><circle cx="50" cy="116" r="1.6" fill="${BOTAO}"/>
       <circle cx="28" cy="46" r="5.5" fill="${PELE_SOMBRA}"/>
       <circle cx="72" cy="46" r="5.5" fill="${PELE_SOMBRA}"/>
-      <!-- brinco: argola pequena no lóbulo da orelha esquerda -->
+      <!-- brincos: uma argola pequena no lóbulo de cada orelha -->
       <circle cx="28" cy="53.6" r="2.7" fill="none" stroke="#A9B3C1" stroke-width="1.4"/>
+      <circle cx="72" cy="53.6" r="2.7" fill="none" stroke="#A9B3C1" stroke-width="1.4"/>
       <ellipse cx="50" cy="44" rx="22" ry="25" fill="${PELE}"/>
       <!-- cabelo na máquina 1: sombra fina e rente, acompanhando o formato do crânio -->
       <path d="M28.5 40 C27 24 37 19.5 50 19.5 C63 19.5 73 24 71.5 40 C69 31 61 28.5 50 28.5 C39 28.5 31 31 28.5 40 Z" fill="${CABELO}" opacity=".88"/>
