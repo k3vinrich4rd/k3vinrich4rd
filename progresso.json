@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23",
+  "atualizado": "2026-12-24",
   "regua": {
     "praticadas": 13,
     "total": 15,
@@ -699,6 +699,15 @@
       "passos": {
         "feitos": 0,
         "total": 2
+      }
+    },
+    {
+      "nome": "Monólito × Monólito modular",
+      "area": "Arquitetura",
+      "status": "andamento",
+      "passos": {
+        "feitos": 0,
+        "total": 0
       }
     },
     {
@@ -1837,8 +1846,8 @@
     }
   ],
   "biblioteca": {
-    "notas": 213,
-    "comSem": 79,
+    "notas": 215,
+    "comSem": 80,
     "sessoes": [
       "IA, Spring e LGPD",
       "Java e seu universo"
@@ -2301,6 +2310,10 @@
                 "status": "praticado"
               },
               {
+                "nome": "Monólito × Monólito modular",
+                "status": "praticado"
+              },
+              {
                 "nome": "Spring Modulith",
                 "status": "praticado"
               },
@@ -2456,6 +2469,11 @@
     "diasDiario30": 25,
     "recentes": [
       {
+        "nome": "Monólito × Monólito modular",
+        "area": "Arquitetura",
+        "criado": "2026-12-24"
+      },
+      {
         "nome": "🏋️ Treino · Arquitetura",
         "area": "🏋️ Treinos",
         "criado": "2026-12-23"
@@ -2487,11 +2505,6 @@
       },
       {
         "nome": "🏋️ Treino · Spring e API REST",
-        "area": "🏋️ Treinos",
-        "criado": "2026-12-23"
-      },
-      {
-        "nome": "🏋️ Treino · Testes",
         "area": "🏋️ Treinos",
         "criado": "2026-12-23"
       }
