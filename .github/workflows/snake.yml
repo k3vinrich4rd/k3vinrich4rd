@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
       - name: Gerar SVGs da cobrinha
         uses: Platane/snk/svg-only@v3
         with:
@@ -34,6 +36,15 @@ jobs:
 
       - name: Juntar os arquivos
         run: cp profile-3d-contrib/*.svg dist/
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Gerar o painel (ofensiva, 3D e cobrinha)
+        run: node scripts/painel.mjs "$GITHUB_REPOSITORY_OWNER" dist/snake-dark.svg dist/painel.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publicar na branch output
         uses: crazy-max/ghaction-github-pages@v4
