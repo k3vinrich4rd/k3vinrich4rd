@@ -8,13 +8,14 @@ import { RAIZ, ler, escrever, substituirBloco, xml, semDemo } from './lib.mjs';
 import * as svg from './svgs.mjs';
 import { aplicar as aplicarVisuais } from './visuais.mjs';
 import { blocoCursos } from './cursos.mjs';
-import { svgBanner as bannerSvg, svgRumoAoPleno as rumoSvg } from './banner.mjs';
+import { TESTES_TOTAL, svgBanner as bannerSvg, svgRumoAoPleno as rumoSvg } from './banner.mjs';
 
 const USUARIO = 'k3vinrich4rd';
 const usarApi = process.argv.includes('--api');
 const p = JSON.parse(ler(path.join(RAIZ, 'progresso.json')));
 const { regua, rkf, historico = [] } = p;
 const ck = rkf.checklist;
+const cursoAtual = JSON.parse(ler(path.join(RAIZ, 'cursos.json'))).cursos[0];
 const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
 const badge = (rotulo, valor, cor, extra = '') =>
   `<img src="https://img.shields.io/static/v1?label=${encodeURIComponent(rotulo)}&message=${encodeURIComponent(valor)}&color=${cor}&labelColor=161B22&style=flat-square${extra}" alt="${rotulo}: ${valor}"/>`;
@@ -23,15 +24,11 @@ const barra = (a, b, n = 12) => '█'.repeat(Math.round((a / (b || 1)) * n)).pad
 // ---------- blocos que dependem só do progresso.json ----------
 
 function blocoStatus() {
-  // MVP zerado passa a impressão de parado: enquanto nada fechou, o badge mostra as entregas recentes.
-  const mvp = ck.mvp.feitos
-    ? badge('MVP', `${ck.mvp.feitos}/${ck.mvp.total}`, '2B5F8F')
-    : badge('Entregas recentes', `${ck.recentes.length} ✔`, '2B5F8F');
   return [
-    badge('Régua Pleno', `${regua.praticadas}/${regua.total}`, 'B45309'),
-    badge('Testes RKF Bank (portfólio)', `${rkf.testes} ✔`, '3A75B0', '&logo=junit5&logoColor=white'),
-    mvp,
-    badge('Foco agora', apelido(p.foco), 'A85400'),
+    badge('Sistemas no ar', '2', 'B45309'),
+    badge('Testes nos 2 projetos', `${TESTES_TOTAL} ✔`, '3A75B0', '&logo=junit5&logoColor=white'),
+    badge('Curso atual', `${cursoAtual.progresso}%`, '2B5F8F'),
+    badge('Foco agora', cursoAtual.nome, 'A85400'),
   ].join('\n');
 }
 
@@ -100,7 +97,7 @@ function blocoRecrutador() {
 | Projeto de portfólio? | **[RKF Bank](https://github.com/${USUARIO}/rkf_bank)** · banco digital com Spring Boot 4, Java 25, PostgreSQL (Neon), **${rkf.testes} testes**, CI e logs rastreáveis · no ar desde 21/12 (Vercel + Render + Neon) |
 | Construindo agora? | **[Barbearia Altas Horas](https://github.com/${USUARIO}/barbearia-altas-horas)**: a agenda online da barbearia do meu pai, com pagamento antecipado (Pix simulado no beta) e horário duplicado barrado no próprio PostgreSQL · 🔄 **beta em reta final (painel e últimos ajustes), depois na web e na Play Store (release #246 de 21/12/2026)**: fatias 1 a 18 na main, 8 módulos no Spring Modulith, 799 testes no backend, 561 no front e 281 E2E (1.641 no total, CI de 21/12, 0 falhas), 3 jeitos de marcar (o terceiro com horários livres pelo WhatsApp), horários em hora cheia e limite de datas com aviso, feita com Spec-Driven Development, RAG + MCP + Tool Calling e 13 agentes de IA · próximo: produção com pagamento real e Play Store · [abrir a agenda](https://barbearia-altas-horas.vercel.app) · [ver o projeto](#️-barbearia-altas-horas--beta-no-ar) |
 | Stack principal? | Java · Spring Boot · JPA/Hibernate · MySQL/PostgreSQL · MongoDB · JUnit/Mockito · Docker · GitHub Actions |
-| O que está estudando? | ${p.trilha.map(apelido).join(' → ')} |
+| O que está estudando? | ${cursoAtual.nome} (${cursoAtual.progresso}%); depois, Docker, Hexagonal, Kafka, AWS, Kubernetes e Terraform |
 | Contato? | [LinkedIn](https://www.linkedin.com/in/kevinrichard-java/) · [kevinrichardve@gmail.com](mailto:kevinrichardve@gmail.com) |`;
 }
 
@@ -258,7 +255,7 @@ function svgRumoAoPleno() {
 }
 
 function svgBanner() {
-  return bannerSvg({ regua, rkf, ck, trilha: p.trilha.slice(0, 3).map(apelido).join(' → ') });
+  return bannerSvg({ curso: cursoAtual });
 }
 
 function atualizarTerminal(svg) {
@@ -627,7 +624,7 @@ const estudos = p.estudos ?? [];
 const classeKevin = /## 🚀 Sobre mim[\s\S]*?```java\n([\s\S]*?)\n```/.exec(readme)?.[1].split('\n') ?? [];
 
 const arquivosSvg = {
-  'historia.svg': svg.historia({ testes: rkf.testes, praticadas: regua.praticadas, total: regua.total, foco: apelido(p.foco) }),
+  'historia.svg': svg.historia({ testes: rkf.testes, praticadas: regua.praticadas, total: regua.total, foco: cursoAtual.nome }),
   'numeros.svg': svg.numeros([
     [anoAtual - 2022, 'anos codando', 'desde o Catalisa, em 2022', '#F89820'],
     [totalRepos, 'repositórios', 'de exercícios a projetos reais', '#2496ED'],

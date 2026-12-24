@@ -6,11 +6,11 @@
 import { xml } from './lib.mjs';
 import { ESCURO as C, SANS, MONO, assinatura, texturaTech, finalizar } from './tema.mjs';
 
-const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+// shortcut: total arredondado à mão (RKF Bank + Barbearia), revisar quando passar de 3.000.
+export const TESTES_TOTAL = '2.000+';
 
-/** @param {{regua: object, rkf: {testes: number}, ck: object, trilha: string}} d  `trilha` já vem resumida ("JPA → testes → ..."). */
-export function svgBanner({ regua, rkf, ck, trilha }) {
-  const pctPleno = pct(regua.praticadas, regua.total);
+/** @param {{curso: {nome: string, progresso: number}}} d  curso em andamento, de cursos.json. */
+export function svgBanner({ curso }) {
   const tx = texturaTech(1200, 400, C, 'bn', { trechos: 6, grade: false });
   const tokens = ['@Transactional', '@Version', 'git push origin develop', 'HTTP 201 Created', 'SELECT * FROM tb_conta', '@DataJpaTest', 'X-Request-Id', 'mvn verify', 'docker compose up', '@RestController', 'BigDecimal saldo', 'Spring Boot 4'];
   const flutuantes = tokens.map((t, i) => {
@@ -22,17 +22,17 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
     ['nível', 'Junior → Pleno', ''],
     ['ex-empresa', 'Zup Innovation · 2022–2026', ''],
     ['stack', 'Java 25 · Spring Boot 4', ''],
-    ['projeto', 'RKF Bank · projeto de portfólio', ''],
-    ['testes', `${rkf.testes} ✔ BUILD SUCCESS`, 'ok'],
-    ['modelo', 'remoto · presencial · híbrido', ''],
-    ['foco', trilha, 'cy'],
+    ['projetos', 'RKF Bank · Barbearia Altas Horas', ''],
+    ['testes', `${TESTES_TOTAL} ✔ BUILD SUCCESS`, 'ok'],
+    ['foco', curso.nome, 'cy'],
+    ['depois', 'Docker · Hexagonal · Kafka · AWS', ''],
+    ['', 'Kubernetes · Terraform', ''],
   ];
   const termo = linhas.map(([k, v, c], i) =>
-    `<text x="24" y="${92 + i * 25}" class="mono ln" style="animation-delay:${(1.2 + i * 0.35).toFixed(2)}s"><tspan class="key">${xml(k)}</tspan><tspan x="114" class="${c || 'val'}">${xml(v)}</tspan></text>`).join('\n      ');
-  const yBarra = 92 + linhas.length * 25;
+    `<text x="24" y="${92 + i * 22}" class="mono ln" style="animation-delay:${(1.2 + i * 0.35).toFixed(2)}s"><tspan class="key">${xml(k)}</tspan><tspan x="114" class="${c || 'val'}">${xml(v)}</tspan></text>`).join('\n      ');
+  const yBarra = 92 + linhas.length * 22;
   const atraso = (1.2 + linhas.length * 0.35).toFixed(2);
-  const mvp = ck.mvp.feitos ? `${ck.mvp.feitos}/${ck.mvp.total}` : String(ck.recentes.length);
-  const rotulo = `Kevin Richard, desenvolvedor Java backend. Ex-Zup Innovation (2022–2026, serviço para o Itaú). 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. Régua Pleno ${regua.praticadas} de ${regua.total}, ${rkf.testes} testes no RKF Bank, projeto de portfólio.`;
+  const rotulo = `Kevin Richard, desenvolvedor Java backend. Ex-Zup Innovation (2022–2026, serviço para o Itaú). 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. 2 sistemas no ar (RKF Bank e Barbearia Altas Horas), mais de 2.000 testes. Foco: ${curso.nome}, ${curso.progresso}% concluído.`;
   return finalizar(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="${xml(rotulo)}">
   <!-- Gerado por scripts/atualizar-readme.mjs (scripts/banner.mjs) a partir de progresso.json. Não edite à mão. -->
   <defs>
@@ -96,14 +96,14 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
 
     <g class="entra" style="animation-delay:1.1s">
       <rect x="40" y="302" width="170" height="58" rx="10" fill="${C.cartao}" stroke="${C.borda}"/>
-      <text x="56" y="328" font-size="22" font-weight="800" fill="${C.ciano}">${regua.praticadas}/${regua.total}</text>
-      <text x="56" y="348" font-size="12" fill="${C.apagado}">competências de Pleno</text>
+      <text x="56" y="328" font-size="22" font-weight="800" fill="${C.ciano}">2</text>
+      <text x="56" y="348" font-size="12" fill="${C.apagado}">sistemas no ar</text>
       <rect x="222" y="302" width="170" height="58" rx="10" fill="${C.cartao}" stroke="${C.borda}"/>
-      <text x="238" y="328" font-size="22" font-weight="800" fill="${C.verde}">${rkf.testes}</text>
-      <text x="238" y="348" font-size="12" fill="${C.apagado}">testes no RKF (portfólio)</text>
+      <text x="238" y="328" font-size="22" font-weight="800" fill="${C.verde}">${TESTES_TOTAL}</text>
+      <text x="238" y="348" font-size="12" fill="${C.apagado}">testes nos 2 projetos</text>
       <rect x="404" y="302" width="170" height="58" rx="10" fill="${C.cartao}" stroke="${C.borda}"/>
-      <text x="420" y="328" font-size="22" font-weight="800" fill="${C.laranja}">${mvp}</text>
-      <text x="420" y="348" font-size="12" fill="${C.apagado}">${ck.mvp.feitos ? 'entregas do MVP' : 'entregas recentes'}</text>
+      <text x="420" y="328" font-size="22" font-weight="800" fill="${C.laranja}">${curso.progresso}%</text>
+      <text x="420" y="348" font-size="12" fill="${C.apagado}">do curso atual de Spring</text>
     </g>
   </g>
 
@@ -118,10 +118,10 @@ export function svgBanner({ regua, rkf, ck, trilha }) {
       ${termo}
     </g>
     <g class="ln" style="animation-delay:${atraso}s">
-      <text x="24" y="${yBarra + 4}" class="mono key">pleno</text>
+      <text x="24" y="${yBarra + 4}" class="mono key">curso</text>
       <rect x="114" y="${yBarra - 9}" width="270" height="14" rx="7" fill="${C.trilho}"/>
-      <rect x="114" y="${yBarra - 9}" width="${Math.round((270 * pctPleno) / 100)}" height="14" rx="7" fill="url(#prog)" class="enche"/>
-      <text x="394" y="${yBarra + 4}" class="mono cy">${pctPleno}%</text>
+      <rect x="114" y="${yBarra - 9}" width="${Math.round((270 * curso.progresso) / 100)}" height="14" rx="7" fill="url(#prog)" class="enche"/>
+      <text x="394" y="${yBarra + 4}" class="mono cy">${curso.progresso}%</text>
     </g>
     <text x="24" y="${yBarra + 36}" class="mono ln" style="animation-delay:${(Number(atraso) + 0.6).toFixed(2)}s"><tspan fill="${C.ciano}" font-weight="bold">➜ </tspan><tspan fill="${C.docker}">~ </tspan><tspan class="cursor" fill="${C.texto}">▌</tspan></text>
   </g>
