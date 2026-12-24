@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="262" viewBox="0 0 400 262" role="img" aria-label="RKF Bank, projeto de portfólio, no ar: Vercel, Render e Neon (PostgreSQL). Há demonstração para testar. Ver o código.">
   <title>RKF Bank, projeto de portfólio, no ar</title>
   <desc>RKF Bank, projeto de portfólio, no ar: Vercel, Render e Neon (PostgreSQL). Há demonstração para testar. Ver o código.</desc>
-  <!-- Gerado por scripts/destaques.mjs (tema claro). Não edite à mão. -->
+  <!-- Gerado por scripts/destaques.mjs. Não edite à mão. -->
   <defs>
-    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F8FA"/></linearGradient>
-    <linearGradient id="giro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2B5F8F"/><stop offset=".35" stop-color="#2B5F8F"/><stop offset=".55" stop-color="#D0D7DE"/><stop offset=".8" stop-color="#D0D7DE"/><stop offset="1" stop-color="#2B5F8F"/></linearGradient>
-    <linearGradient id="varre" x1="0" x2="1"><stop offset="0" stop-color="#2B5F8F" stop-opacity="0"/><stop offset=".5" stop-color="#2B5F8F" stop-opacity=".9"/><stop offset="1" stop-color="#2B5F8F" stop-opacity="0"/></linearGradient>
-    <pattern id="dt-grade" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#2B5F8F" stroke-opacity="0.05" stroke-width="1"/></pattern>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0F1C"/><stop offset="1" stop-color="#16264A"/></linearGradient>
+    <linearGradient id="giro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset=".35" stop-color="#22D3EE"/><stop offset=".55" stop-color="#1E293B"/><stop offset=".8" stop-color="#1E293B"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+    <linearGradient id="varre" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE" stop-opacity=".9"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+    <pattern id="poste" width="14" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="14" height="8" fill="#0A0A0A"/><rect width="7" height="8" fill="#fff"/></pattern>
     <clipPath id="anel"><path clip-rule="evenodd" d="M16 0 H384 A16 16 0 0 1 400 16 V246 A16 16 0 0 1 384 262 H16 A16 16 0 0 1 0 246 V16 A16 16 0 0 1 16 0 Z M18.5 2.5 H381.5 A16 16 0 0 1 397.5 18.5 V243.5 A16 16 0 0 1 381.5 259.5 H18.5 A16 16 0 0 1 2.5 243.5 V18.5 A16 16 0 0 1 18.5 2.5 Z"/></clipPath>
     <clipPath id="miolo"><path d="M18.5 2.5 H381.5 A16 16 0 0 1 397.5 18.5 V243.5 A16 16 0 0 1 381.5 259.5 H18.5 A16 16 0 0 1 2.5 243.5 V18.5 A16 16 0 0 1 18.5 2.5 Z"/></clipPath>
   </defs>
   <style>
-    .t { font: 800 26px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #1F2328; }
-    .s { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #1F2328; }
-    .m { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #59636E; }
-    .tag { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.4px; fill: #2B5F8F; }
-    .cta { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #2B5F8F; }
-    .pill { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: .8px; fill: #1A7F37; }
-    .st { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #1F2328; }
+    .t { font: 800 26px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F1F5F9; }
+    .s { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F1F5F9; }
+    .m { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #A3B2C7; }
+    .tag { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.4px; fill: #22D3EE; }
+    .cta { font: 700 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #22D3EE; }
+    .pill { font: 700 10.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: .8px; fill: #3FB950; }
+    .st { font: 400 12.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #F1F5F9; }
     .dot { animation: p 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
     .gira { animation: r 12s linear infinite; transform-box: view-box; transform-origin: 200px 131px; }
     .giro-emoji { animation: r 3s linear infinite; transform-box: fill-box; transform-origin: center; }
@@ -35,24 +35,19 @@
     }
   </style>
   <path d="M16 0 H384 A16 16 0 0 1 400 16 V246 A16 16 0 0 1 384 262 H16 A16 16 0 0 1 0 246 V16 A16 16 0 0 1 16 0 Z" fill="url(#fundo)"/>
-  <g clip-path="url(#miolo)"><g aria-hidden="true">
-    <rect width="400" height="262" fill="url(#dt-grade)"/>
-    <g fill="none" stroke="#B45309" stroke-opacity="0.05" stroke-width="1.5"><path d="M220 40 H280 L320 0 H360"/><path d="M260 100 H320 L360 140 H380"/><path d="M220 160 H280 L320 120 H380"/><path d="M260 240 H320 L360 280 H380"/></g>
-    <g fill="#B45309" fill-opacity="0.05"><circle cx="220" cy="40" r="3"/><circle cx="360" cy="0" r="3"/><circle cx="260" cy="100" r="3"/><circle cx="380" cy="140" r="3"/><circle cx="220" cy="160" r="3"/><circle cx="380" cy="120" r="3"/><circle cx="260" cy="240" r="3"/><circle cx="380" cy="280" r="3"/></g>
-    <g font-family="Consolas, 'Fira Code', 'JetBrains Mono', Menlo, monospace" font-size="12" fill="#1F2328" fill-opacity="0.05"><text x="20" y="28">$ docker compose up -d</text><text x="71" y="125">HTTP/1.1 201 Created</text><text x="122" y="222">FROM eclipse-temurin:25</text></g>
-  </g></g>
   <g clip-path="url(#miolo)"><rect class="varre" x="0" y="2.5" width="400" height="3" fill="url(#varre)"/></g>
   <g clip-path="url(#anel)"><rect class="gira" x="-200" y="-200" width="800" height="662" fill="url(#giro)"/></g>
-  <circle class="dot" cx="30" cy="30" r="5" fill="#2B5F8F"/>
+  <circle class="dot" cx="30" cy="30" r="5" fill="#22D3EE"/>
   <text class="tag" x="44" y="34">PORTFÓLIO</text>
-  <rect x="294" y="18" width="86" height="24" rx="12" fill="#1A7F37" fill-opacity=".10" stroke="#1A7F37" stroke-opacity=".8"/>
+  <rect x="294" y="18" width="86" height="24" rx="12" fill="#3FB950" fill-opacity=".16" stroke="#3FB950" stroke-opacity=".8"/>
   <text class="pill" x="305" y="34">🟢 NO AR</text>
+  <g transform="translate(300 62) rotate(12)" aria-hidden="true"><rect width="80" height="50" rx="6" fill="#1D3F86" stroke="#3B82F6"/><g fill="none" stroke="#3B82F6" stroke-opacity=".7"><path d="M40 0Q46 30 80 38"/><path d="M48 0Q54 24 80 30"/><path d="M56 0Q61 18 80 22"/></g><rect x="8" y="18" width="12" height="9" rx="2" fill="#E3C98A"/><text x="8" y="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="8" font-weight="700" fill="#F1F5F9">RKF</text><text x="8" y="42" font-family="Consolas, monospace" font-size="7" fill="#F1F5F9">•••• 0731</text></g>
   <g class="in">
     <text class="t" x="24" y="82">RKF Bank</text>
     <text class="s" x="24" y="106">Projeto de portfólio · banco digital</text>
     <text class="m" x="24" y="128">Banco simulado: sem clientes nem dinheiro real</text>
     <text class="m" x="24" y="146">Idempotência · lock otimista · JWT · 368 testes</text>
-    <rect x="20" y="170" width="360" height="50" rx="10" fill="#2B5F8F" fill-opacity=".07" stroke="#2B5F8F" stroke-opacity=".6"/>
+    <rect x="20" y="170" width="360" height="50" rx="10" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".6"/>
     <text x="32" y="190" font-size="13">🚀</text>
     <text class="st" x="52" y="190">No ar: Vercel + Render + Neon</text>
     <text class="st" x="52" y="208">(PostgreSQL). Demonstração pelo README.</text>

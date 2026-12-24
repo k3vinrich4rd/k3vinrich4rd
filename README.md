@@ -50,6 +50,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 - 📚 **Estudando agora:** Java Spring Professional (login e controle de acesso com Spring Security). **Na fila:** Docker, Arquitetura Hexagonal, AWS e Kafka, [veja a trilha](#estudando)
 
 <p align="center">
+<a href="https://k3vinrich4rd.github.io/portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-ver%20site-B45309?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio: ver o site"/></a>
 <a href="https://www.linkedin.com/in/kevinrichard-java/"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Richard-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:kevinrichardve@gmail.com?subject=Oportunidade%20-%20Java%20Backend"><img src="https://img.shields.io/badge/E--mail-falar%20comigo-2B5F8F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 <a href="assets/curriculo/Kevin-Richard-Curriculo-Java-Backend.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-3A75B0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"/></a>
@@ -70,18 +71,12 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/k3vinrich4rd/rkf_bank"><picture>
-        <source media="(prefers-color-scheme: light)" srcset="assets/destaques/rkf-bank-claro.svg"/>
-        <img src="assets/destaques/rkf-bank-escuro.svg" width="100%" alt="RKF Bank, projeto de portfólio, no ar: Vercel, Render e Neon (PostgreSQL). Há demonstração para testar. Ver o código."/>
-      </picture></a>
+      <a href="https://github.com/k3vinrich4rd/rkf_bank"><img src="assets/destaques/rkf-bank.svg" width="100%" alt="RKF Bank, projeto de portfólio, no ar: Vercel, Render e Neon (PostgreSQL). Há demonstração para testar. Ver o código."/></a>
       <br/>
       <a href="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/rkf_bank/actions/workflows/backend-ci.yml/badge.svg?branch=develop" alt="CI do RKF Bank"/></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas"><picture>
-        <source media="(prefers-color-scheme: light)" srcset="assets/destaques/barbearia-claro.svg"/>
-        <img src="assets/destaques/barbearia-escuro.svg" width="100%" alt="Barbearia Altas Horas, em beta e no ar: Vercel, Render e Neon (PostgreSQL), depois na Play Store. Há demonstração para testar. Ver o código."/>
-      </picture></a>
+      <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas"><img src="assets/destaques/barbearia.svg" width="100%" alt="Barbearia Altas Horas, em beta e no ar: Vercel, Render e Neon (PostgreSQL), depois na Play Store. Há demonstração para testar. Ver o código."/></a>
       <br/>
       <a href="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml"><img src="https://github.com/k3vinrich4rd/barbearia-altas-horas/actions/workflows/backend-ci.yml/badge.svg?branch=main" alt="CI da Barbearia Altas Horas"/></a>
     </td>
@@ -102,9 +97,19 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,docker,githubactions,git,maven,aws&theme=dark" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Docker, GitHub Actions, Git, Maven e AWS"/> <img src="assets/icones/datadog.svg" width="48" height="48" alt="Datadog"/> <img src="assets/icones/splunk.svg" width="48" height="48" alt="Splunk"/>
+<table>
+  <tr><th align="left">Área</th><th></th><th align="left">No trabalho</th><th align="left">Nos meus projetos</th></tr>
+  <tr><td><b>Backend</b></td><td nowrap><img src="https://skillicons.dev/icons?i=java,spring,hibernate&theme=dark" height="40" alt="Java, Spring e Hibernate"/></td><td><kbd>Java 11 · 15 · 17 · 21 · 25</kbd> <kbd>Spring Boot</kbd> <kbd>APIs REST</kbd></td><td><kbd>Java 25</kbd> <kbd>Spring Boot 4</kbd> <kbd>Spring Security</kbd> <kbd>JWT</kbd> <kbd>JPA/Hibernate</kbd> <kbd>Spring Modulith</kbd></td></tr>
+  <tr><td><b>Dados</b></td><td nowrap><img src="https://skillicons.dev/icons?i=postgres,dynamodb,mysql&theme=dark" height="40" alt="PostgreSQL, DynamoDB e MySQL"/> <img src="assets/icones/oracle.svg" width="40" height="40" alt="Oracle"/></td><td><kbd>DynamoDB</kbd> <kbd>Oracle</kbd> <kbd>PostgreSQL</kbd> <kbd>Athena</kbd></td><td><kbd>PostgreSQL</kbd> <kbd>MySQL</kbd> <kbd>Flyway</kbd></td></tr>
+  <tr><td><b>Testes</b></td><td nowrap><img src="assets/icones/junit.svg" width="40" height="40" alt="JUnit"/></td><td><kbd>JUnit</kbd> <kbd>Mockito</kbd> <kbd>Testes automatizados</kbd> <kbd>Testes regressivos</kbd> <kbd>TAAC</kbd></td><td><kbd>JUnit 5</kbd> <kbd>Mockito</kbd> <kbd>Testcontainers</kbd></td></tr>
+  <tr><td><b>Entrega</b></td><td nowrap><img src="https://skillicons.dev/icons?i=docker,githubactions,git,maven&theme=dark" height="40" alt="Docker, GitHub Actions, Git e Maven"/></td><td><kbd>Docker</kbd> <kbd>Dockerfile</kbd> <kbd>Maven</kbd> <kbd>Git Flow</kbd> <kbd>CI/CD</kbd></td><td><kbd>Docker</kbd> <kbd>GitHub Actions</kbd> <kbd>Maven</kbd></td></tr>
+  <tr><td><b>AWS</b></td><td nowrap><img src="https://skillicons.dev/icons?i=aws&theme=dark" height="40" alt="AWS"/></td><td><kbd>SQS</kbd> <kbd>SNS</kbd> <kbd>Lambda</kbd> <kbd>S3</kbd> <kbd>ECS</kbd> <kbd>CloudWatch</kbd></td><td>—</td></tr>
+  <tr><td><b>Observabilidade</b></td><td nowrap><img src="assets/icones/datadog.svg" width="40" height="40" alt="Datadog"/> <img src="assets/icones/splunk.svg" width="40" height="40" alt="Splunk"/></td><td><kbd>Datadog</kbd> <kbd>Splunk</kbd></td><td>—</td></tr>
+</table>
 
 <sub>📈 <b>Observabilidade</b> · vivência profissional: construí dashboards no Datadog para acompanhar a saúde e o desempenho das aplicações e conduzi consultas de logs no Splunk para rastrear comportamentos e apoiar a investigação de falhas.</sub>
+
+<sub>🎚️ <b>Meu nível</b> em AWS, DynamoDB, Oracle, Athena, Datadog e Splunk: de iniciante a intermediário, com uso prático no trabalho.</sub>
 
 </div>
 
@@ -240,20 +245,10 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <img src="https://streak-stats.demolab.com/?user=k3vinrich4rd&theme=dark&hide_border=true&background=0D1117&ring=F89820&fire=E76F00&currStreakNum=F89820&currStreakLabel=F89820&sideNums=6FA3C7&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Ofensiva de código no GitHub" width="49%"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=k3vinrich4rd&theme=github_dark&title_color=F89820&text_color=C9D1D9&bg_color=0d1117&border_color=30363d&icon_color=5382A1&chart_color=F89820" alt="Estatísticas do GitHub" width="49%"/>
 
-<!-- Contribuições mês a mês ao longo do ano. -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=k3vinrich4rd&theme=github_dark&title_color=F89820&text_color=C9D1D9&bg_color=0d1117&border_color=30363d&icon_color=5382A1&chart_color=3A75B0" alt="Contribuições no GitHub mês a mês" width="100%"/>
-
-<!-- Pulso gerado por scripts/svgs.mjs: dias seguidos e contribuições em 7 e 30 dias. -->
-<img src="assets/pulso.svg" width="100%" alt="Pulso das últimas semanas: dias seguidos, contribuições em 7 e 30 dias e último commit"/>
+<!-- Painel gerado por scripts/painel.mjs no workflow .github/workflows/snake.yml (branch "output"). -->
+<img src="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/painel.svg" width="100%" alt="Meu ano em código: dias seguidos, contribuições em 7 dias, 30 dias e 12 meses, gráfico 3D das contribuições e a cobrinha comendo os commits"/>
 
 </div>
-
-<!-- A cobrinha é gerada pelo workflow .github/workflows/snake.yml (branch "output"). -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/k3vinrich4rd/k3vinrich4rd/output/snake-dark.svg" alt="Cobrinha comendo o meu gráfico de commits" />
-</picture>
 
 <details>
 <summary><b>⚡ Meus últimos commits</b></summary>
