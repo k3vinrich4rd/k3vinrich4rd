@@ -78,7 +78,7 @@
     <text x="220" y="132" class="titulo">Rumo ao Pleno</text>
     <text x="222" y="178" class="linha"><tspan fill="#6FA3C7">▸ </tspan>13 de 15 competências de Pleno praticadas</text>
     <text x="222" y="208" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Ex-Zup Innovation (2022–2026), serviço para o Itaú</text>
-    <text x="222" y="238" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Próximo passo: inglês</text>
+    <text x="222" y="238" class="linha"><tspan fill="#6FA3C7">▸ </tspan>Próximo passo: Java Spring Professional</text>
   </g>
   <line x1="110" y1="318" x2="1090" y2="318" stroke="#30363D" stroke-width="3"/>
   <line x1="110" y1="318" x2="1090" y2="318" stroke="url(#marca)" stroke-width="3" class="rastro"/>
