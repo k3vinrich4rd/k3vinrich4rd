@@ -1,5 +1,5 @@
 ---
-atualizado: 2026-12-24
+atualizado: 2026-12-25
 fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 ---
 # Progresso do Kevin
@@ -19,7 +19,7 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 | 📦 | [`desafio-devsuperior-componentes-injecao-dependencia`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia) | [`a6f65e5`](https://github.com/k3vinrich4rd/desafio-devsuperior-componentes-injecao-dependencia/commit/a6f65e56b1b868ce1799f52d7696a4c6b5c627f2) docs: guia de leitura do repositório | 02/12/2026 |
 | 📦 | [`BookMarket`](https://github.com/k3vinrich4rd/BookMarket) | [`01d1480`](https://github.com/k3vinrich4rd/BookMarket/commit/01d1480eb935971ad5e04cf7977bd035ee13bce1) docs: guia de leitura do repositório | 02/12/2026 |
 
-<sub>🤖 Atualizado em 24/12/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
+<sub>🤖 Atualizado em 25/12/2026 (horário de Brasília) pela rotina diária (<code>scripts/rodar-diario.sh</code>) · branch padrão e <code>develop</code></sub>
 
 ## 🎯 Metas (Java + AWS + IA, em conjunto)
 
@@ -52,4 +52,4 @@ fonte: https://github.com/k3vinrich4rd/k3vinrich4rd
 
 ## 📓 Diário de hoje
 
-[diario/2026-12-24.md](https://github.com/k3vinrich4rd/k3vinrich4rd/blob/main/diario/2026-12-24.md) · fonte: github
+[diario/2026-12-25.md](https://github.com/k3vinrich4rd/k3vinrich4rd/blob/main/diario/2026-12-25.md) · fonte: revisao
