@@ -10,8 +10,8 @@
           "nome": "Java Spring Professional",
           "plataforma": "DevSuperior",
           "url": "https://devsuperior.club/courses/5/lessons?lessonId=248",
-          "percentual": 68,
-          "atualizado": "2026-12-23",
+          "percentual": 70,
+          "atualizado": "2026-12-26",
           "capitulos": [
             {
               "nome": "Componentes e injeção de dependência",
@@ -35,7 +35,7 @@
             },
             {
               "nome": "Login e controle de acesso",
-              "feitas": 7,
+              "feitas": 9,
               "total": 34
             },
             {
