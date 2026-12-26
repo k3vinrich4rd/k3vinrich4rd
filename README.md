@@ -127,7 +127,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:status:START -->
 <img src="https://img.shields.io/static/v1?label=Sistemas%20no%20ar&message=2&color=B45309&labelColor=161B22&style=flat-square" alt="Sistemas no ar: 2"/>
 <img src="https://img.shields.io/static/v1?label=Testes%20nos%202%20projetos&message=2.000%2B%20%E2%9C%94&color=3A75B0&labelColor=161B22&style=flat-square&logo=junit5&logoColor=white" alt="Testes nos 2 projetos: 2.000+ ✔"/>
-<img src="https://img.shields.io/static/v1?label=Curso%20atual&message=68%25&color=2B5F8F&labelColor=161B22&style=flat-square" alt="Curso atual: 68%"/>
+<img src="https://img.shields.io/static/v1?label=Curso%20atual&message=70%25&color=2B5F8F&labelColor=161B22&style=flat-square" alt="Curso atual: 70%"/>
 <img src="https://img.shields.io/static/v1?label=Foco%20agora&message=Java%20Spring%20Professional&color=A85400&labelColor=161B22&style=flat-square" alt="Foco agora: Java Spring Professional"/>
 <!-- AUTO:status:END -->
 
@@ -139,7 +139,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 **📦 Últimas entregas**
 
 - 💈 **Barbearia Altas Horas:** beta no ar na web; próximo passo, a Play Store
-- 🎓 **Java Spring Professional:** 68% (97 de 142 aulas), lido na plataforma em 23/12/2026
+- 🎓 **Java Spring Professional:** 70% (99 de 142 aulas), lido na plataforma em 26/12/2026
 - ✅ **RKF Bank:** Release develop → main (PR #76, mergeado pelo Renan): TDD na `Conta`, threads virtuais, fim do N+1, contas por cliente só para o ADMIN, README com skills, diagnóstico e anotações (29/10/2026)
 - 🔨 Em aberto no RKF Bank: Revisar a branch `refactor/monolito-modular`
 - 🎯 Foco de estudo: **Java Spring Professional** (capítulo atual: Login e controle de acesso); depois, Java Spring Expert, DOCKER Completo do Zero ao Avançado, Arquitetura Hexagonal/Ports and Adapters NA PRÁTICA
@@ -153,7 +153,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/trilha-de-estudos-claro.svg"/>
-  <img src="assets/trilha-de-estudos.svg" width="100%" alt="Trilha de estudos animada. Curso atual: Java Spring Professional, 68%, 4 de 6 capítulos concluídos. Próximas paradas por tema: Arquitetura (3), Mensageria (2), Cloud e DevOps (7), IA (10), Spring (3). O mesmo conteúdo está em texto logo abaixo."/>
+  <img src="assets/trilha-de-estudos.svg" width="100%" alt="Trilha de estudos animada. Curso atual: Java Spring Professional, 70%, 4 de 6 capítulos concluídos. Próximas paradas por tema: Arquitetura (3), Mensageria (2), Cloud e DevOps (7), IA (10), Spring (3). O mesmo conteúdo está em texto logo abaixo."/>
 </picture>
 </div>
 
@@ -161,13 +161,13 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/progresso-68%25-B45309?style=for-the-badge&labelColor=161B22" alt="progresso: 68%"/>
+<img src="https://img.shields.io/badge/progresso-70%25-B45309?style=for-the-badge&labelColor=161B22" alt="progresso: 70%"/>
 <img src="https://img.shields.io/badge/cap%C3%ADtulos%20conclu%C3%ADdos-4%20de%206-2B5F8F?style=for-the-badge&labelColor=161B22" alt="capítulos concluídos: 4 de 6"/>
 <img src="https://img.shields.io/badge/desafios%20entregues-4%20de%205-3A75B0?style=for-the-badge&labelColor=161B22" alt="desafios entregues: 4 de 5"/>
 
 </div>
 
-<sub>① Componentes e injeção de dependência ✅ 14/14 · ② Modelo de domínio e ORM ✅ 15/15 · ③ API REST, camadas, CRUD, exceções, validações ✅ 23/23 · ④ JPA, consultas SQL e JPQL ✅ 38/38 · ⑤ Login e controle de acesso 🔄 7/34 · ⑥ Homologação e implantação com CI/CD 📅 0/18</sub>
+<sub>① Componentes e injeção de dependência ✅ 14/14 · ② Modelo de domínio e ORM ✅ 15/15 · ③ API REST, camadas, CRUD, exceções, validações ✅ 23/23 · ④ JPA, consultas SQL e JPQL ✅ 38/38 · ⑤ Login e controle de acesso 🔄 9/34 · ⑥ Homologação e implantação com CI/CD 📅 0/18</sub>
 
 <details>
 <summary><b>Ver capítulos em tabela</b> · acessível para leitor de tela</summary>
@@ -179,12 +179,12 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 | 2 | Modelo de domínio e ORM | 15/15 | 2h17 | ✅ concluído | [Sistema de eventos](https://github.com/k3vinrich4rd/desafio-devsuperior-modelo-orm) no H2 e o modelo do [DSCommerce](https://github.com/k3vinrich4rd/JAVA-SPRING-PROFESSIONAL-MODELO-DE-DOMINIO-ORM) |
 | 3 | API REST, camadas, CRUD, exceções, validações | 23/23 | 3h14 | ✅ concluído | [CRUD de clientes](https://github.com/k3vinrich4rd/desafio-devsuperior-crud-clientes) com **10/10** no checklist de correção |
 | 4 | JPA, consultas SQL e JPQL | 38/38 | 6h52 | ✅ concluído | [Consulta vendas](https://github.com/k3vinrich4rd/desafio-consulta-vendas): relatório paginado + sumário por vendedor com JPQL |
-| 5 | Login e controle de acesso | 7/34 | 4h53 | 🔄 em andamento | DSCommerce completo com login (OAuth2 + JWT) e pedidos |
+| 5 | Login e controle de acesso | 9/34 | 4h53 | 🔄 em andamento | DSCommerce completo com login (OAuth2 + JWT) e pedidos |
 | 6 | Homologação e implantação com CI/CD | 0/18 | 2h09 | 📅 a começar | Perfis dev/prod, PostgreSQL no Docker e deploy com CI/CD |
 
 </details>
 
-<sub>97 de 142 aulas assistidas</sub>
+<sub>99 de 142 aulas assistidas</sub>
 
 <details>
 <summary><b>📊 Todos os cursos, com a porcentagem de cada um</b> · 2 começados, 25 na fila, 3 concluídos</summary>
@@ -192,7 +192,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 | Curso | Plataforma | Aulas | Progresso | Situação |
 |---|---|:-:|:-:|---|
-| [Java Spring Professional](https://devsuperior.club/courses/5) | DevSuperior | 142 | 68% | 🔄 em andamento |
+| [Java Spring Professional](https://devsuperior.club/courses/5) | DevSuperior | 142 | 70% | 🔄 em andamento |
 | Spring Boot Expert: JPA, REST, JWT, OAuth2 com Docker e AWS | Udemy | 381 | 17% | ⏸️ pausado |
 | [Java Spring Expert](https://devsuperior.club/courses/6) | DevSuperior | 206 | 0% | 🌱 na fila · Spring |
 | DOCKER Completo do Zero ao Avançado | Udemy | 72 | 0% | ☁️ na fila · Cloud e DevOps |
@@ -225,7 +225,7 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 
 </details>
 
-<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 23/12/2026.</sub>
+<sub>🤖 Progresso lido da plataforma do curso pela minha automação em 26/12/2026.</sub>
 <!-- AUTO:cursos:END -->
 
 </details>
@@ -257,16 +257,16 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
+| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`f3962bb`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/f3962bb917052bef1928c9b63e44d608982daf50) test(e2e): espera a checagem do convite de WhatsApp | há 2 dias |
 | 📝 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`e9fc56b`](https://github.com/k3vinrich4rd/portfolio/commit/e9fc56b3e0ada690df28b3c9fea3e942aaaeedb2) docs: tecnologias com GitHub, Git Flow, JPA/Hibernate e JDBC | há 2 dias |
 | 🐛 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`d47fbf7`](https://github.com/k3vinrich4rd/portfolio/commit/d47fbf7e84f41e24579062b9db6baad8e7b503d2) fix: texto sempre legível durante a animação e ícones da faixa | há 2 dias |
 | 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`67e8bb6`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/67e8bb61994efde61d985683337c41bd708800b1) test(front): espera o foco voltar ao botão Alterar WhatsApp | há 2 dias |
-| 📝 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`a6b1138`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/a6b11382d5a6efa2cd20e5cfb7e8135e9aaffb84) docs: resultado de 23/12 no guia de testes e na linha do tempo | há 2 dias |
 | 🔧 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`f5e55bf`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/f5e55bf0c4f9cbab9460bb45f60e0599166623c6) ci: compila todo o código com JDK 25 | há 3 dias |
 | 📝 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`7e020f1`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/7e020f1464e3b3045bb607099474ae4aa431dc5c) docs: manual de consulta com README por capítulo e cola de sintaxe | há 3 dias |
 | 🐛 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`7faa3c8`](https://github.com/k3vinrich4rd/rkf_bank/commit/7faa3c82ea0dcb3b51ef4f433fd789d064e7469a) fix(config): API e Docker com o mesmo usuário padrão do banco local | há 3 dias |
 | 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`9189c40`](https://github.com/k3vinrich4rd/rkf_bank/commit/9189c40cca7d93d55d57e22ebfbb453776cf4f44) docs(deploy): guia de publicação atualizado do Aiven para o Neon | há 3 dias |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 26/12 às 09:23</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 26/12 às 09:37</sub>
 <!-- AUTO:atividade:END -->
 
 </details>

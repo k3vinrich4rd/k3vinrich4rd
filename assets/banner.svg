@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Kevin Richard, desenvolvedor Java backend. Ex-Zup Innovation (2022–2026, serviço para o Itaú). 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. 2 sistemas no ar (RKF Bank e Barbearia Altas Horas), mais de 2.000 testes. Foco: Java Spring Professional, 68% concluído.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Kevin Richard, desenvolvedor Java backend. Ex-Zup Innovation (2022–2026, serviço para o Itaú). 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. 2 sistemas no ar (RKF Bank e Barbearia Altas Horas), mais de 2.000 testes. Foco: Java Spring Professional, 70% concluído.">
   <title>Kevin Richard, desenvolvedor Java backend</title>
-  <desc>Kevin Richard, desenvolvedor Java backend. Ex-Zup Innovation (2022–2026, serviço para o Itaú). 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. 2 sistemas no ar (RKF Bank e Barbearia Altas Horas), mais de 2.000 testes. Foco: Java Spring Professional, 68% concluído.</desc>
+  <desc>Kevin Richard, desenvolvedor Java backend. Ex-Zup Innovation (2022–2026, serviço para o Itaú). 4+ anos de experiência, aberto a propostas remotas, presenciais ou híbridas, com início imediato. 2 sistemas no ar (RKF Bank e Barbearia Altas Horas), mais de 2.000 testes. Foco: Java Spring Professional, 70% concluído.</desc>
   <!-- Gerado por scripts/atualizar-readme.mjs (scripts/banner.mjs) a partir de progresso.json. Não edite à mão. -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset=".55" stop-color="#10151C"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
@@ -94,7 +94,7 @@
       <text x="238" y="328" font-size="22" font-weight="800" fill="#3FB950">2.000+</text>
       <text x="238" y="348" font-size="12" fill="#8B949E">testes nos 2 projetos</text>
       <rect x="404" y="302" width="170" height="58" rx="10" fill="#161B22" stroke="#30363D"/>
-      <text x="420" y="328" font-size="22" font-weight="800" fill="#F89820">68%</text>
+      <text x="420" y="328" font-size="22" font-weight="800" fill="#F89820">70%</text>
       <text x="420" y="348" font-size="12" fill="#8B949E">do curso atual de Spring</text>
     </g>
   </g>
@@ -119,8 +119,8 @@
     <g class="ln" style="animation-delay:4.00s">
       <text x="24" y="272" class="mono key">curso</text>
       <rect x="114" y="259" width="270" height="14" rx="7" fill="#21262D"/>
-      <rect x="114" y="259" width="184" height="14" rx="7" fill="url(#prog)" class="enche"/>
-      <text x="394" y="272" class="mono cy">68%</text>
+      <rect x="114" y="259" width="189" height="14" rx="7" fill="url(#prog)" class="enche"/>
+      <text x="394" y="272" class="mono cy">70%</text>
     </g>
     <text x="24" y="304" class="mono ln" style="animation-delay:4.60s"><tspan fill="#6FA3C7" font-weight="bold">➜ </tspan><tspan fill="#2496ED">~ </tspan><tspan class="cursor" fill="#E6EDF3">▌</tspan></text>
   </g>
