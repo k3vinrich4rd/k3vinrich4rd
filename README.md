@@ -257,16 +257,16 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
+| ♻️ | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`d7fe7ce`](https://github.com/k3vinrich4rd/rkf_bank/commit/d7fe7ceca97978e528f411b5a85683e84a52a130) refactor(seed): cria os dois logins de visitante em um comando so | há 6 h |
+| 🐛 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`1a062d7`](https://github.com/k3vinrich4rd/rkf_bank/commit/1a062d70cb98a551f861f75072878a17583d4aab) fix(seguranca): tira do seed o hash da senha de visitante | há 2 dias |
 | 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`f3962bb`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/f3962bb917052bef1928c9b63e44d608982daf50) test(e2e): espera a checagem do convite de WhatsApp | há 2 dias |
 | 📝 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`e9fc56b`](https://github.com/k3vinrich4rd/portfolio/commit/e9fc56b3e0ada690df28b3c9fea3e942aaaeedb2) docs: tecnologias com GitHub, Git Flow, JPA/Hibernate e JDBC | há 2 dias |
 | 🐛 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`d47fbf7`](https://github.com/k3vinrich4rd/portfolio/commit/d47fbf7e84f41e24579062b9db6baad8e7b503d2) fix: texto sempre legível durante a animação e ícones da faixa | há 2 dias |
-| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`67e8bb6`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/67e8bb61994efde61d985683337c41bd708800b1) test(front): espera o foco voltar ao botão Alterar WhatsApp | há 2 dias |
+| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`67e8bb6`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/67e8bb61994efde61d985683337c41bd708800b1) test(front): espera o foco voltar ao botão Alterar WhatsApp | há 3 dias |
 | 🔧 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`f5e55bf`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/f5e55bf0c4f9cbab9460bb45f60e0599166623c6) ci: compila todo o código com JDK 25 | há 3 dias |
 | 📝 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`7e020f1`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/7e020f1464e3b3045bb607099474ae4aa431dc5c) docs: manual de consulta com README por capítulo e cola de sintaxe | há 3 dias |
-| 🐛 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`7faa3c8`](https://github.com/k3vinrich4rd/rkf_bank/commit/7faa3c82ea0dcb3b51ef4f433fd789d064e7469a) fix(config): API e Docker com o mesmo usuário padrão do banco local | há 3 dias |
-| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`9189c40`](https://github.com/k3vinrich4rd/rkf_bank/commit/9189c40cca7d93d55d57e22ebfbb453776cf4f44) docs(deploy): guia de publicação atualizado do Aiven para o Neon | há 3 dias |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 26/12 às 09:37</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 26/12 às 15:21</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
