@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="18" viewBox="0 0 240 18" role="img" aria-label="Java: 68%">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="18" viewBox="0 0 240 18" role="img" aria-label="Java: 70%">
   <title>Java</title>
-  <desc>Java: 68%</desc>
+  <desc>Java: 70%</desc>
 <defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#E76F00"/><stop offset="1" stop-color="#3A75B0"/></linearGradient></defs>
 <style>
 .b { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: enche 1.4s cubic-bezier(.2,.8,.2,1) .2s forwards; }
@@ -11,6 +11,6 @@
     }
   </style>
 <rect x="0.5" y="0.5" width="239" height="17" rx="8.5" fill="#161B22" stroke="#30363D"/>
-<rect class="b" x="2" y="2" width="160" height="14" rx="7" fill="url(#m)"/>
-<text x="120" y="13" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="700" fill="#E6EDF3" stroke="#0D1117" stroke-width="3" paint-order="stroke" stroke-linejoin="round">68%</text>
+<rect class="b" x="2" y="2" width="165" height="14" rx="7" fill="url(#m)"/>
+<text x="120" y="13" text-anchor="middle" font-family="Segoe UI,Ubuntu,sans-serif" font-size="11" font-weight="700" fill="#E6EDF3" stroke="#0D1117" stroke-width="3" paint-order="stroke" stroke-linejoin="round">70%</text>
 </svg>
