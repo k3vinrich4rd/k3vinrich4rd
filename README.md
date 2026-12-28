@@ -257,16 +257,16 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| ♻️ | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`d7fe7ce`](https://github.com/k3vinrich4rd/rkf_bank/commit/d7fe7ceca97978e528f411b5a85683e84a52a130) refactor(seed): cria os dois logins de visitante em um comando so | ontem |
-| 🐛 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`1a062d7`](https://github.com/k3vinrich4rd/rkf_bank/commit/1a062d70cb98a551f861f75072878a17583d4aab) fix(seguranca): tira do seed o hash da senha de visitante | há 3 dias |
-| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`f3962bb`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/f3962bb917052bef1928c9b63e44d608982daf50) test(e2e): espera a checagem do convite de WhatsApp | há 3 dias |
-| 📝 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`e9fc56b`](https://github.com/k3vinrich4rd/portfolio/commit/e9fc56b3e0ada690df28b3c9fea3e942aaaeedb2) docs: tecnologias com GitHub, Git Flow, JPA/Hibernate e JDBC | há 3 dias |
-| 🐛 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`d47fbf7`](https://github.com/k3vinrich4rd/portfolio/commit/d47fbf7e84f41e24579062b9db6baad8e7b503d2) fix: texto sempre legível durante a animação e ícones da faixa | há 3 dias |
+| ♻️ | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`d7fe7ce`](https://github.com/k3vinrich4rd/rkf_bank/commit/d7fe7ceca97978e528f411b5a85683e84a52a130) refactor(seed): cria os dois logins de visitante em um comando so | há 2 dias |
+| 🐛 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`1a062d7`](https://github.com/k3vinrich4rd/rkf_bank/commit/1a062d70cb98a551f861f75072878a17583d4aab) fix(seguranca): tira do seed o hash da senha de visitante | há 4 dias |
+| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`f3962bb`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/f3962bb917052bef1928c9b63e44d608982daf50) test(e2e): espera a checagem do convite de WhatsApp | há 4 dias |
+| 📝 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`e9fc56b`](https://github.com/k3vinrich4rd/portfolio/commit/e9fc56b3e0ada690df28b3c9fea3e942aaaeedb2) docs: tecnologias com GitHub, Git Flow, JPA/Hibernate e JDBC | há 4 dias |
+| 🐛 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`d47fbf7`](https://github.com/k3vinrich4rd/portfolio/commit/d47fbf7e84f41e24579062b9db6baad8e7b503d2) fix: texto sempre legível durante a animação e ícones da faixa | há 4 dias |
 | 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`67e8bb6`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/67e8bb61994efde61d985683337c41bd708800b1) test(front): espera o foco voltar ao botão Alterar WhatsApp | há 4 dias |
 | 🔧 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`f5e55bf`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/f5e55bf0c4f9cbab9460bb45f60e0599166623c6) ci: compila todo o código com JDK 25 | há 4 dias |
 | 📝 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`7e020f1`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/7e020f1464e3b3045bb607099474ae4aa431dc5c) docs: manual de consulta com README por capítulo e cola de sintaxe | há 4 dias |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 27/12 às 20:13</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 28/12 às 00:54</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
