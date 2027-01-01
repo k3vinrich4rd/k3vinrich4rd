@@ -257,16 +257,16 @@ Construo APIs REST em **Java e Spring Boot** com foco em testes automatizados, i
 <!-- AUTO:atividade:START -->
 | | Repositório | Commit | Quando |
 |:-:|---|---|---|
-| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`41778c7`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/41778c7fa5e748070392b7e08dec9e8bfacfc8d9) test(e2e): nome acessível como o navegador calcula e erro com code | há 4 dias |
-| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`f5977b9`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/f5977b9a64b738751b43e31f26c3012785eeaea1) fix(front): ajustes de tela da issue 226 e textos públicos só do cliente | há 4 dias |
-| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`3c538d8`](https://github.com/k3vinrich4rd/rkf_bank/commit/3c538d80468eeeb09d63ca19a99a7d02f373c4c3) docs: textos públicos só com o fluxo de cliente | há 4 dias |
+| 🧪 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`41778c7`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/41778c7fa5e748070392b7e08dec9e8bfacfc8d9) test(e2e): nome acessível como o navegador calcula e erro com code | há 5 dias |
+| 🐛 | [`barbearia-altas-horas`](https://github.com/k3vinrich4rd/barbearia-altas-horas) | [`f5977b9`](https://github.com/k3vinrich4rd/barbearia-altas-horas/commit/f5977b9a64b738751b43e31f26c3012785eeaea1) fix(front): ajustes de tela da issue 226 e textos públicos só do cliente | há 5 dias |
+| 📝 | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`3c538d8`](https://github.com/k3vinrich4rd/rkf_bank/commit/3c538d80468eeeb09d63ca19a99a7d02f373c4c3) docs: textos públicos só com o fluxo de cliente | há 5 dias |
 | ♻️ | [`rkf_bank`](https://github.com/k3vinrich4rd/rkf_bank) | [`d7fe7ce`](https://github.com/k3vinrich4rd/rkf_bank/commit/d7fe7ceca97978e528f411b5a85683e84a52a130) refactor(seed): cria os dois logins de visitante em um comando so | há 6 dias |
 | 📝 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`e9fc56b`](https://github.com/k3vinrich4rd/portfolio/commit/e9fc56b3e0ada690df28b3c9fea3e942aaaeedb2) docs: tecnologias com GitHub, Git Flow, JPA/Hibernate e JDBC | há 8 dias |
 | 🐛 | [`portfolio`](https://github.com/k3vinrich4rd/portfolio) | [`d47fbf7`](https://github.com/k3vinrich4rd/portfolio/commit/d47fbf7e84f41e24579062b9db6baad8e7b503d2) fix: texto sempre legível durante a animação e ícones da faixa | há 8 dias |
 | 🔧 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`f5e55bf`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/f5e55bf0c4f9cbab9460bb45f60e0599166623c6) ci: compila todo o código com JDK 25 | há 9 dias |
 | 📝 | [`Curso-Java_Nelio-Alves`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves) | [`7e020f1`](https://github.com/k3vinrich4rd/Curso-Java_Nelio-Alves/commit/7e020f1464e3b3045bb607099474ae4aa431dc5c) docs: manual de consulta com README por capítulo e cola de sintaxe | há 9 dias |
 
-<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 01/01 às 04:01</sub>
+<sub>✨ feat · 🐛 fix · 🧪 test · 📝 docs · 🔧 chore/build/ci · ♻️ refactor &nbsp;|&nbsp; 🤖 atualizado sozinho pelo GitHub Actions a cada 6 horas · 01/01 às 16:55</sub>
 <!-- AUTO:atividade:END -->
 
 </details>
